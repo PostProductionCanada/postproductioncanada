@@ -326,6 +326,16 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;colo
 </ul></div>
 <p class="note">Source: <a href="https://variety.com/2026/biz/news/surveyed-ace-editors-using-ai-avid-data-finds-1236947004" target="_blank" rel="noopener">Variety</a>.</p>
 
+<h2 id="ccai">How working professionals rate AI tools: the CCAI Impact Visualizer</h2>
+<p>The Creators Coalition on AI is a cross-industry group for film and television, with members from guilds including the DGA, SAG-AFTRA, WGA, PGA and IATSE. It publishes a tool that scores AI tools against specific jobs, from 0 (does not touch the job) to 5 (could do the whole job). The scores come from working professionals. It is version 1, it is not specific to Canada, and the scores are self-reported, so treat it as a snapshot, not a measurement.</p>
+<div class="box"><ul>
+<li>Editor: 45 of 65 tools are scored and 20 more are flagged for further research. AI Automated Editing is scored 3, meaning it can do one or more core tasks. Speech recognition, synthetic voice, text-to-video, music generation and AI-generated shot coverage are among those scored 2, meaning they have changed how editors work.</li>
+<li>Colorist: 53 of 65 tools are scored and 12 are flagged. AI Style Transfer, Color Matching and Rotoscoping Automation are each scored 3. 26 tools are scored as having no impact.</li>
+<li>Post Production Supervisor: only 34 of 65 tools are scored and 31 are flagged. Rotoscoping Automation is the highest at 3.</li>
+<li>A flag means more research is needed before a number can be given. It is not a zero.</li>
+</ul></div>
+<p class="note">Source: <a href="https://impact.creatorscoalitionai.com" target="_blank" rel="noopener">Creators Coalition on AI, AI Impact Visualizer</a> (version 1, CC BY 4.0).</p>
+
 <h2 id="resolve">DaVinci Resolve Studio: the latest</h2>
 <p>Resolve 21.1 added AI assistant integration, and 21.1.2 is the newest point release. Here is a reading list of reviews, release notes and videos.</p>
 <h3>Articles and release notes</h3>
