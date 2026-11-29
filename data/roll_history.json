@@ -1,67 +1,4 @@
 {
- "2026-11-16": {
-  "date": "2026-11-16",
-  "day": "MON NOV 16",
-  "items": [
-   {
-    "title": "New York Closes In on California as Top US Production State – California Answers With $1 Billion Tax Credit Plan",
-    "url": "https://www.cined.com/new-york-closes-in-on-california-as-top-us-production-state-california-answers-with-1-billion-tax-credit-plan/",
-    "source": "CineD",
-    "category": "gear",
-    "prov": [],
-    "canada": false,
-    "date": "Nov 16"
-   },
-   {
-    "title": "ASUS XG Core RX 9060 XT LP: specs and price",
-    "url": "https://www.redsharknews.com/asus-xg-core-radeon-rx-9060-xt-lp-egpu",
-    "source": "RedShark News",
-    "category": "story",
-    "prov": [],
-    "canada": false,
-    "date": "Nov 16"
-   },
-   {
-    "title": "Memory Costs Hit Canon, FUJIFILM, Nikon and Sony – Canon Plans Price Increases From 2027",
-    "url": "https://www.cined.com/memory-costs-hit-canon-fujifilm-nikon-and-sony-canon-plans-price-increases-from-2027/",
-    "source": "CineD",
-    "category": "gear",
-    "prov": [],
-    "canada": false,
-    "date": "Nov 16"
-   },
-   {
-    "title": "Beeble SwitchX 3.0: new features and availability",
-    "url": "https://www.redsharknews.com/beeble-switchx-3-0-dynamic-backgrounds-references",
-    "source": "RedShark News",
-    "category": "story",
-    "prov": [],
-    "canada": false,
-    "date": "Nov 16"
-   },
-   {
-    "title": "Inside Gaza wins best documentary at Montreal’s Cinemania film festival",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUkhaNHZIa3RiS2dQQWsxWjRpZHJGczVBU1ZfQUlGVFFYcUFWUTJBTWdfaUkzbkVvRkxhQ3hrRjd0WnhhS00yOG9JNWJkV2U3UUY0eU5mTFpIVlluSm9tNTF5WFBQRmhSX3lMdC1LR0JxYlh0eVd0QzhQcmZHc1pKWS0zTUpPNXVWVHVmRExOY3UwbGREdGZ3RzhndUlNNGVBS0VFdFJrR0t2Y3JKNWxYX2pqQW9LN3g0cGc?oc=5",
-    "source": "The Straits Times",
-    "category": "canada",
-    "prov": [
-     "QC"
-    ],
-    "canada": true,
-    "date": "Nov 16"
-   },
-   {
-    "title": "The Testaments, Small Achievable Goals lead 2026 DGC Awards winners",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQnd1RW9USk1CRk1rMlNlUGY4WV95OVhDNGNwN1FOMXdpRVRGT2RERG5aZ1ZSWGs5eFBoVzdXc3VpeHNXeWU1UnJLZGZzNkNWU3FXemJ2cXdreWI0OTRJUlpkQnpxczJhZFlWLTdQNnVBdkx0bmtONEZLdU5PM0hVOFhMbHJUSkJBMzRSdmVzYkpwbmpILWJRdmZMcWdBUQ?oc=5",
-    "source": "Broadcast Dialogue",
-    "category": "business",
-    "prov": [],
-    "canada": true,
-    "date": "Nov 16"
-   }
-  ],
-  "reconstructed": true
- },
  "2026-11-17": {
   "date": "2026-11-17",
   "day": "TUE NOV 17",
@@ -764,6 +701,73 @@
     "prov": [],
     "canada": true,
     "date": "Nov 26"
+   }
+  ],
+  "reconstructed": false
+ },
+ "2026-11-28": {
+  "date": "2026-11-28",
+  "compiled": "8:02 AM ET",
+  "day": "SAT NOV 28",
+  "items": [
+   {
+    "title": "Canon EOS R5 C at Its Lowest Price of the Year on Amazon for Cyber Monday",
+    "url": "https://ymcinema.com/2026/11/28/canon-eos-r5-c-at-its-lowest-price-of-the-year-on-amazon-for-cyber-monday/",
+    "source": "YMCinema",
+    "category": "gear",
+    "prov": [],
+    "canada": false,
+    "date": "Nov 28"
+   },
+   {
+    "title": "Member Spotlight: Sara Garth",
+    "url": "https://csc.ca/member-spotlight-sara-garth/?utm_source=rss&utm_medium=rss&utm_campaign=member-spotlight-sara-garth",
+    "source": "Canadian Society of Cinematographers",
+    "category": "canada",
+    "prov": [],
+    "canada": true,
+    "date": "Nov 27"
+   },
+   {
+    "title": "Photo gallery: 2026 WIFT+ Crystal Awards gala",
+    "url": "https://playbackonline.ca/2026/11/27/photo-gallery-2026-wift-crystal-awards-gala/",
+    "source": "Playback",
+    "category": "canada",
+    "prov": [
+     "ON"
+    ],
+    "canada": true,
+    "date": "Nov 27"
+   },
+   {
+    "title": "RESO names six delegates for Asia TV Forum & Market",
+    "url": "https://playbackonline.ca/2026/11/27/reso-names-six-delegates-for-asia-tv-forum-market/",
+    "source": "Playback",
+    "category": "canada",
+    "prov": [
+     "BC",
+     "ON"
+    ],
+    "canada": true,
+    "date": "Nov 27"
+   },
+   {
+    "title": "‘Canada’s Drag Race’ Season 7, Episode 2 recap: Designing (other) women",
+    "url": "https://xtramagazine.com/culture/canadas-drag-race-season-7-episode-2-recap-285655",
+    "source": "Xtra Magazine",
+    "category": "story",
+    "prov": [],
+    "canada": true,
+    "date": "Nov 27"
+   },
+   {
+    "title": "Actra SX Erectile Support: A Closer Look at This Supplement Option - View XV9wZM2Q7",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU2xWdUlqSEVOakdaSGgwZFdkQVFlSmh4M0xBN2xjQ1F6SnVlOHM4TmgzekRTSjNYazFEMG16WFk2elRJM05EN0thX2J4dmNRZW12YmFpM3ViMlNwbnJnSkZuU1BUNklIWWsyTGxDdGJqUmVWNGVBZnZnOTF6YTdqRERLM1d3TWotalhMWjYySFEtUTl0MlRCakJ6Skh3YjJHdmlTOVktS2RRTElDMUJwdmVqMlFXb2cwNUJoY21lX2xfRktXTGJuLS01UENpbG1JOHY5MDkxdUJNQQ?oc=5",
+    "source": "Tuniscope",
+    "category": "business",
+    "prov": [],
+    "canada": true,
+    "date": "Nov 27"
    }
   ],
   "reconstructed": false
