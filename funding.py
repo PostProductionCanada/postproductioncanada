@@ -16,6 +16,11 @@ POLICY_OPTIONS = "https://policyoptions.irpp.org/2026/11/canadian-content-fundin
 TELEFILM_FB = "https://www.facebook.com/telefilmcanada"
 CMF_SITE = "https://cmf-fmc.ca/"
 TELEFILM_SITE = "https://telefilm.ca/en"
+CCC_RELEASE = ("https://www.canada.ca/en/canadian-heritage/news/2026/11/government-of-canada-launches-consultations-on-the-canada-creative-credit-"
+               "to-support-artists-and-creators-foster-artistic-production-and-encourage-.html")
+CCC_GUIDE = "https://www.canada.ca/en/canadian-heritage/corporate/public-consultations/creative-credit/discussion-guide.html"
+CCC_PAGE = "https://www.canada.ca/en/canadian-heritage/corporate/public-consultations/creative-credit.html"
+BUDGET_CH4 = "https://budget.canada.ca/2026/report-rapport/chap4-en.html"
 
 # (recipient, what the backgrounder says it will do, amount as printed)
 ALLOC = [
@@ -31,6 +36,7 @@ ALLOC = [
 # What changed: newest first. Add a line only after reading the page it links to, and only if it bears on post, Visual Effects or animation.
 # (date as shown, what happened, link label, url)
 CHANGES = [
+    ("Nov 27, 2026.", "Canadian Heritage launched consultations on the Canada Creative Credit, a proposed tax credit for artists on up to $45,000 of qualifying income. The online questionnaire is open until January 15, 2027.", "Canadian Heritage news release", CCC_RELEASE),
     ("Nov 24, 2026.", "Policy Options published an analysis of the $600 million. It reports the minister's position that investment will be adjusted once the new CRTC rules are final, and its author says the full amount may not last.", "Policy Options", POLICY_OPTIONS),
     ("Nov 8, 2026.", "Canadian Heritage published how the $600 million is divided: seven recipients, led by $213.4M for the Canada Media Fund.", "Canadian Heritage backgrounder", BACKGROUNDER),
 ]
@@ -74,6 +80,26 @@ def money_section():
     )
 
 
+def creative_credit_section():
+    return (
+        '<h2 id="creative-credit">The Canada Creative Credit: proposed tax relief for self-employed artists</h2>'
+        '<p>Most of the credits on this page go to production companies. This one is different: it is a proposed tax credit for individual artists, and the government is asking for input now.</p>'
+        '<ul>'
+        '<li><b>What is proposed.</b> Budget 2026 says the credit is expected to be a non-refundable personal income tax credit that, combined with the Basic Personal Amount, '
+        'would provide tax recognition on up to $45,000 of annual qualifying net business income derived from original and creative artistic works. (' + lk("Budget 2026, chapter 4", BUDGET_CH4) + ')</li>'
+        '<li><b>When we will know more.</b> The budget announces the government\'s intention to consult, and says details will be announced in the Spring Economic Update 2027.</li>'
+        '<li><b>Have your say.</b> Canadian Heritage launched consultations on November 27, 2026. They run until January 2027, with in-person and virtual roundtables and an online questionnaire that is open until January 15, 2027. '
+        'Artists, organizations representing artists and the Canadian public are invited to take part. (' + lk("Canadian Heritage news release", CCC_RELEASE) + ') '
+        + lk("Consultation page", CCC_PAGE) + '</li>'
+        '<li><b>Employed artists.</b> The same news release lists removing the $1,000 cap on deductible work expenses for employed artists among Budget 2026\'s measures.</li>'
+        '</ul>'
+        '<div class="box warn"><h3>What is not settled for post</h3>'
+        '<p>The government has not said which kinds of work will count. The budget wording is "net business income", which is self-employed income, and how "original and creative artistic works" will be defined is open: '
+        'the first question in the discussion guide asks who should be eligible and how they should be identified. Nothing we have read says whether Editors, colourists, sound editors or Visual Effects artists will be covered. ('
+        + lk("Discussion guide", CCC_GUIDE) + ')</p></div>'
+    )
+
+
 def render(leaf, favicon, updated):
     head = sp.PAGE.split('<main class="wrap">')[0]
     head = head.replace("Status of the Artist and production by region — Post Production Canada", "Funding and Tax Credits — Post Production Canada")
@@ -84,7 +110,7 @@ def render(leaf, favicon, updated):
         '<h1>💰 Funding and Tax Credits</h1>'
         '<p class="lede">Where Canadian screen money comes from and where it lands. Researched from public sources, listed at the bottom. This is information, not legal or tax advice.</p>'
         '<p><a href="#agencies">Jump to the funding agencies directory ↓</a></p>'
-        + changes_box() + money_section() +
+        + changes_box() + money_section() + creative_credit_section() +
         agencies.section() +
         '<h2>Production tax credits, federal and by province</h2>'
         '<p>These credits go to production companies, not to individual Editors. They matter because they decide where work lands, and some target post directly: BC\'s DAVE credit covers post-production and VFX labour, and Saskatchewan adds a bonus for post done in-province.</p>'
@@ -96,6 +122,9 @@ def render(leaf, favicon, updated):
         '<p>For what a production gets back after credits are stacked, province by province, and where shoots are happening, see our <a href="status-of-the-artist.html">Status of the Artist page</a>.</p>'
         '<h2>Sources</h2><ul>'
         '<li>' + lk("Budget 2026 backgrounder on the $600 million (Canadian Heritage)", BACKGROUNDER) + '</li>'
+        '<li>' + lk("Government of Canada launches consultations on the Canada Creative Credit (Canadian Heritage)", CCC_RELEASE) + '</li>'
+        '<li>' + lk("Discussion guide for the Canada Creative Credit roundtables (Canadian Heritage)", CCC_GUIDE) + '</li>'
+        '<li>' + lk("Budget 2026, chapter 4: A strong and united Canada", BUDGET_CH4) + '</li>'
         '<li>' + lk("Ottawa outlines details of $600M for CanCon (Canadian Press, via Yahoo)", CP_YAHOO) + '</li>'
         '<li>' + lk("Weighing Ottawa\'s $600-million alternative to the Netflix tax (Policy Options)", POLICY_OPTIONS) + '</li>'
         '<li>' + lk("Telefilm Canada on Facebook", TELEFILM_FB) + '</li>'

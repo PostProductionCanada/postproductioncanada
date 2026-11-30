@@ -277,6 +277,10 @@ REST = [
 ]
 PAIRS += REST
 CHG = [
+    ("Nov 27, 2026.", "27 nov. 2026."),
+    ("Canadian Heritage launched consultations on the Canada Creative Credit, a proposed tax credit for artists on up to $45,000 of qualifying income. The online questionnaire is open until January 15, 2027. (",
+     "Patrimoine canadien a lancé des consultations sur le Crédit canadien pour la création, un crédit d'impôt proposé pour les artistes sur un revenu admissible pouvant atteindre 45 000 $. Le questionnaire en ligne est ouvert jusqu'au 15 janvier 2027. ("),
+    ("Canadian Heritage news release", "Communiqué de Patrimoine canadien (en anglais)"),
     ("🔔 What changed", "🔔 Ce qui a changé"),
     ("Funding and tax credit changes that matter to post, Visual Effects and animation, newest first. Each line links to the page we read.",
      "Les changements de financement et de crédits d'impôt qui touchent la postproduction, les effets visuels et l'animation, du plus récent au plus ancien. Chaque ligne renvoie à la page que nous avons lue."),
@@ -288,4 +292,31 @@ CHG = [
     ("Canadian Heritage backgrounder", "Document d'information de Patrimoine canadien"),
 ]
 PAIRS += CHG
+PAIRS += [
+    ("The Canada Creative Credit: proposed tax relief for self-employed artists", "Le Crédit canadien pour la création : allègement fiscal proposé pour les artistes à leur compte"),
+    ("Most of the credits on this page go to production companies. This one is different: it is a proposed tax credit for individual artists, and the government is asking for input now.",
+     "La plupart des crédits de cette page vont aux sociétés de production. Celui-ci est différent : c'est un crédit d'impôt proposé pour les artistes à titre individuel, et le gouvernement demande des commentaires dès maintenant."),
+    ("What is proposed.", "Ce qui est proposé."),
+    ("Budget 2026 says the credit is expected to be a non-refundable personal income tax credit that, combined with the Basic Personal Amount, would provide tax recognition on up to $45,000 of annual qualifying net business income derived from original and creative artistic works. (",
+     "Le budget de 2026 dit que ce crédit devrait prendre la forme d'un crédit d'impôt non remboursable sur le revenu des particuliers qui, combiné au montant personnel de base, permettrait de reconnaître sur le plan fiscal jusqu'à 45 000 $ par année de revenu net d'entreprise admissible tiré d'œuvres artistiques originales et créatives. ("),
+    ("Budget 2026, chapter 4", "Budget de 2026, chapitre 4 (en anglais)"),
+    ("When we will know more.", "Quand nous en saurons plus."),
+    ("The budget announces the government's intention to consult, and says details will be announced in the Spring Economic Update 2027.",
+     "Le budget annonce l'intention du gouvernement de consulter, et dit que des précisions seront données dans la Mise à jour économique du printemps de 2027."),
+    ("Have your say.", "Faites entendre votre voix."),
+    ("Canadian Heritage launched consultations on November 27, 2026. They run until January 2027, with in-person and virtual roundtables and an online questionnaire that is open until January 15, 2027. Artists, organizations representing artists and the Canadian public are invited to take part. (",
+     "Patrimoine canadien a lancé des consultations le 27 novembre 2026. Elles se poursuivent jusqu'en janvier 2027, avec des tables rondes en personne et virtuelles et un questionnaire en ligne ouvert jusqu'au 15 janvier 2027. Les artistes, les organisations qui les représentent et le public canadien sont invités à y participer. ("),
+    (") ", ") "),
+    ("Consultation page", "Page des consultations (en anglais)"),
+    ("Employed artists.", "Artistes salariés."),
+    ("The same news release lists removing the $1,000 cap on deductible work expenses for employed artists among Budget 2026's measures.",
+     "Le même communiqué compte, parmi les mesures du budget de 2026, la suppression du plafond de 1 000 $ pour les dépenses de travail déductibles des artistes salariés."),
+    ("What is not settled for post", "Ce qui n'est pas réglé pour la postproduction"),
+    ("The government has not said which kinds of work will count. The budget wording is \"net business income\", which is self-employed income, and how \"original and creative artistic works\" will be defined is open: the first question in the discussion guide asks who should be eligible and how they should be identified. Nothing we have read says whether Editors, colourists, sound editors or Visual Effects artists will be covered. (",
+     "Le gouvernement n'a pas dit quels types de travail seront admissibles. Le budget parle de « revenu net d'entreprise », c'est-à-dire de revenu de travail autonome, et la définition d'« œuvres artistiques originales et créatives » reste ouverte : la première question du guide de discussion demande qui devrait être admissible et comment l'identifier. Rien de ce que nous avons lu ne dit si les monteurs et monteuses, les coloristes, les monteurs et monteuses de son ou les artistes d'effets visuels seront couverts. ("),
+    ("Discussion guide", "Guide de discussion (en anglais)"),
+    ("Government of Canada launches consultations on the Canada Creative Credit (Canadian Heritage)", "Le gouvernement du Canada lance des consultations sur le Crédit canadien pour la création (Patrimoine canadien, en anglais)"),
+    ("Discussion guide for the Canada Creative Credit roundtables (Canadian Heritage)", "Guide de discussion pour les tables rondes sur le Crédit canadien pour la création (Patrimoine canadien, en anglais)"),
+    ("Budget 2026, chapter 4: A strong and united Canada", "Budget de 2026, chapitre 4 : Un Canada fort et uni (en anglais)"),
+]
 
