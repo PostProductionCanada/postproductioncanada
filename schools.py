@@ -17,7 +17,8 @@ REGIONS = [
         {"school": "Blackmagic Design certified training", "city": "Online and training centres", "kind": "Vendor training", "programs": [
             ("DaVinci Resolve certified training and the Colorist Guide", ["colour", "picture", "sound", "vfx"], "Blackmagic says it has over 100 training centres and 250 certified trainers worldwide, and publishes free official guides for the Color, Fairlight and Fusion pages. It does not list Canadian centres on that page, so ask it for one near you.", "https://www.blackmagicdesign.com/products/davinciresolve/training")]},
         {"school": "Campus VFX (formerly Lost Boys School of VFX)", "city": "Vancouver and Montréal", "kind": "Private", "programs": [
-            ("VFX Compositing (Nuke), Effects TD (Houdini), Digital Lighting (Katana)", ["vfx"], "Specialist VFX training from the school that began as Lost Boys in 2006. Vancouver offers 12-month diplomas on campus or online, plus a 4-month lighting certificate. Montréal programs are online. Check which are on offer now.", "https://campusvfx.com")]},
+            ("VFX Compositing (Nuke), Effects TD (Houdini), Digital Lighting (Katana)", ["vfx"], "Specialist VFX training from the school that began as Lost Boys in 2006. Vancouver offers 12-month diplomas on campus or online, plus a 4-month lighting certificate. Montréal programs are online. Check which are on offer now.", "https://campusvfx.com"),
+            ("VFX for Filmmakers (online, self-paced)", ["vfx"], "A short course for filmmakers, film students and the curious, open to anyone. It is pre-recorded and self-paced, with about 10 hours of training in Nuke and a screen burn-in project. Beginner-friendly. The program page lists the price as $599 CAD.", "https://campusvfx.com/vfx-for-filmmakers/")]},
     ]),
     ("Ontario", [
         {"school": "Humber Polytechnic", "city": "Toronto", "kind": "College", "programs": [

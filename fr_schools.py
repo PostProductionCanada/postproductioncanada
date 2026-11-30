@@ -43,6 +43,8 @@ PAIRS = [
     ("🇨🇦 📍 NS · Vancouver and Montréal · Private", "🇨🇦 📍 NS · Vancouver et Montréal · Privé"),
     ("VFX Compositing (Nuke)", "Compositing d'effets visuels (Nuke), TD d'effets (Houdini), éclairage numérique (Katana)"),
     ("Specialist VFX training from the school", "Formation spécialisée en effets visuels offerte par l'école née sous le nom de Lost Boys en 2006. Vancouver offre des diplômes de 12 mois sur le campus ou en ligne, ainsi qu'un certificat d'éclairage de 4 mois. Les programmes de Montréal sont en ligne. Vérifiez lesquels sont offerts actuellement."),
+    ("VFX for Filmmakers (online", "Effets visuels pour cinéastes (en ligne, à votre rythme)"),
+    ("A short course for filmmakers, film students", "Un court cours pour cinéastes, étudiants en cinéma et curieux, ouvert à tous. Il est préenregistré et se suit à son rythme, avec environ 10 heures de formation sur Nuke et un projet d'incrustation d'écran. Accessible aux débutants. La page du programme indique un prix de 599 $ CA."),
     ("🇨🇦 📍 ON · Toronto · College", "🇨🇦 📍 ON · Toronto · Collège"),
     ("Bachelor of Film and Media Production", "Baccalauréat en production cinématographique et médiatique"),
     ("Eight semesters covering directing", "Huit sessions couvrant la réalisation, le montage d'image et de son, la direction photo et la"),
