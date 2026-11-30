@@ -97,7 +97,7 @@ def render(leaf, favicon, updated):
               '<h3>UHD (3840 x 2160), estimated</h3>' + st_uhd +
               '<p class="note">The UHD table simply divides the HD hours by four, because UHD has four times the pixels. It is an estimate: check Apple\'s documentation for exact UHD rates.</p>'
               '<h2>What is not here yet</h2><p>Delivery codecs such as H.264 and H.265, and camera RAW formats, vary too much by camera and settings for a single chart, and we have not found sources we trust for them yet. '
-              'Tell us which you want next, and send any delivery spec you would like listed, at <a href="mailto:hello@postproductioncanada.ca?subject=Specs">hello@postproductioncanada.ca</a>.</p>')
+              'Tell us which you want next, and send any delivery spec you would like listed, at <a href="mailto:postproductioncanada@gmail.com?subject=Specs">postproductioncanada@gmail.com</a>.</p>')
     return topics._page(leaf, favicon, updated, "Delivery Specs and Tech",
                         "What is normal in Canadian delivery, video and audio, plus a codec chart and a storage chart for post.",
                         "📐 Delivery Specs and Tech", "What buyers actually ask for, the loudness targets, and how much drive you need.", body)

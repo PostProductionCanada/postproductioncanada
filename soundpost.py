@@ -50,7 +50,7 @@ def render(leaf, favicon, updated):
             'If something is out of date, or you know a Canadian sound editor, designer or mixer with a story worth telling, send it to us.</p>'
             '<h2>Canadian sound people</h2>' + _cards(PEOPLE)
             + '<h2>Reading</h2>' + _cards(READING)
-            + '<h2>Send us a name or a story</h2><p>Email <a href="mailto:hello@postproductioncanada.ca?subject=Sound">hello@postproductioncanada.ca</a> '
+            + '<h2>Send us a name or a story</h2><p>Email <a href="mailto:postproductioncanada@gmail.com?subject=Sound">postproductioncanada@gmail.com</a> '
               'with a link to the original and we will check it before it goes up.</p>')
     return topics._page(leaf, favicon, updated, "Sound & Emotion: sound editing and design in Canada",
                         "Canadian sound editors, designers and mixers, and the awards that celebrate their work.",

@@ -57,7 +57,7 @@ def render(leaf, favicon, updated):
             'Every name links out. This is a short list, not the full list: send us a Canadian composer to add.</p>'
             '<h2>Canadian screen composers</h2>' + cards
             + '<h2>The guild</h2>' + guild
-            + '<h2>Send us a composer</h2><p>Email <a href="mailto:hello@postproductioncanada.ca?subject=Composer">hello@postproductioncanada.ca</a> with a link and we will check it before it goes up.</p>')
+            + '<h2>Send us a composer</h2><p>Email <a href="mailto:postproductioncanada@gmail.com?subject=Composer">postproductioncanada@gmail.com</a> with a link and we will check it before it goes up.</p>')
     return topics._page(leaf, favicon, updated, "Canadian Screen Composers",
                         "Well-known Canadian film and television composers and what they do, with links.",
                         "🎼 Composers", "The Canadians who write the music for the screen.", body)

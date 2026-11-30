@@ -8,7 +8,7 @@ import topics, provinces
 
 e = html.escape
 AS_OF = "November 30, 2026"
-CONTACT = "hello@postproductioncanada.ca"
+CONTACT = "postproductioncanada@gmail.com"
 
 # Featured: the event where the industry meets policymakers. Facts from the CMPA's Prime Time page and its November 2026 email.
 FEATURED = {

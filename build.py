@@ -297,7 +297,7 @@ def fancy_footer(t, pre=""):
                      for (gl, its), c in zip([("🏠 Start", [("index.html", "🏠 Home"), ("contact.html", "✉️ Contact")])] + GROUPS, FOOT_COLORS))
            + '</div></div>'
            '<div class="fbox"><h4>Follow &amp; contact</h4><div class="flinks">' + L("feed.xml", "RSS feed") + L("contact.html", "Contact") + L("privacy.html", "Privacy")
-           + '<a href="mailto:hello@postproductioncanada.ca">hello@postproductioncanada.ca</a></div></div></div>'
+           + '<a href="mailto:postproductioncanada@gmail.com">postproductioncanada@gmail.com</a></div></div></div>'
            '<div class="fine">' + inner + '</div></div></footer>')
     return t[:m.start()] + new + t[m.end():]
 
@@ -453,7 +453,7 @@ def main():
     _ffr = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{SITE_URL}/fr-funding.html">', _ffr)
     _bfr = ('<div style="background:#14161a;color:#ffcc33;font:13px ui-sans-serif,-apple-system,sans-serif;padding:8px 16px;text-align:center">'
             'Traduction préliminaire, en cours de révision. Une erreur? '
-            '<a style="color:#ffcc33" href="mailto:hello@postproductioncanada.ca?subject=Traduction">Dites-le-nous</a>.</div>')
+            '<a style="color:#ffcc33" href="mailto:postproductioncanada@gmail.com?subject=Traduction">Dites-le-nous</a>.</div>')
     (OUT / "fr-funding.html").write_text(_ffr.replace("<body>", "<body>" + _bfr, 1), encoding="utf-8")
     import editors, shutil
     cce_items = sorted(fetch({"name": "CCE", "url": "https://cceditors.ca/feed/", "category": "picture"})[1], key=lambda i: i["date"], reverse=True)
@@ -576,7 +576,7 @@ def main():
                  "description": "Canadian post-production, editing, VFX, sound and screen-industry news, gathered in one free feed.",
                  "inLanguage": ["en-CA", "fr-CA"], "publisher": {"@id": SITE_URL + "/#org"}},
                 {"@type": "Organization", "@id": SITE_URL + "/#org", "name": "Post Production Canada", "url": SITE_URL + "/",
-                 "email": "hello@postproductioncanada.ca", "areaServed": {"@type": "Country", "name": "Canada"},
+                 "email": "postproductioncanada@gmail.com", "areaServed": {"@type": "Country", "name": "Canada"},
                  "knowsAbout": ["Post Production", "Film editing", "Visual Effects", "Sound editing", "Canadian screen industry"]}]}
             t = t.replace("</head>", '<script type="application/ld+json">' + json.dumps(_ld, ensure_ascii=False) + "</script></head>", 1)
             import fr as _fr
@@ -586,7 +586,7 @@ def main():
             t_fr = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{SITE_URL}/fr.html">', t_fr)
             _banner = ('<div style="background:#14161a;color:#ffcc33;font:13px ui-sans-serif,-apple-system,sans-serif;padding:8px 16px;text-align:center">'
                        'Version française en cours de rédaction. Les articles s\'affichent dans leur langue d\'origine, et les autres pages sont encore en anglais. '
-                       'Une erreur de traduction? <a style="color:#ffcc33" href="mailto:hello@postproductioncanada.ca?subject=Traduction">Dites-le-nous</a>.</div>')
+                       'Une erreur de traduction? <a style="color:#ffcc33" href="mailto:postproductioncanada@gmail.com?subject=Traduction">Dites-le-nous</a>.</div>')
             t_fr = t_fr.replace("<body>", "<body>" + _banner, 1) if "<body>" in t_fr else t_fr
             (OUT / "fr.html").write_text(t_fr, encoding="utf-8")
         if _rel in ("networking.html", "schools.html", "editors.html"):
@@ -606,7 +606,7 @@ def main():
             t_fr = t_fr.replace(f'<a href="{_frn}" hreflang="fr" lang="fr" title="Version française">FR</a>', f'<a href="{_rel}" hreflang="en" lang="en" title="English version">EN</a>', 1)
             t_fr = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{SITE_URL}/{_frn}">', t_fr)
             _b2 = ('<div style="background:#14161a;color:#ffcc33;font:13px ui-sans-serif,-apple-system,sans-serif;padding:8px 16px;text-align:center">'
-                   'Traduction préliminaire, en cours de révision. Une erreur? <a style="color:#ffcc33" href="mailto:hello@postproductioncanada.ca?subject=Traduction">Dites-le-nous</a>.</div>')
+                   'Traduction préliminaire, en cours de révision. Une erreur? <a style="color:#ffcc33" href="mailto:postproductioncanada@gmail.com?subject=Traduction">Dites-le-nous</a>.</div>')
             t_fr = t_fr.replace("<body>", "<body>" + _b2, 1)
             (OUT / _frn).write_text(t_fr, encoding="utf-8")
         f.write_text(t, encoding="utf-8")

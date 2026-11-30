@@ -184,7 +184,7 @@ PAIRS = [
     ("🎬 James Cameron: Canadian", "🎬 James Cameron : Canadien, mais pas une histoire d'école de cinéma canadienne"),
     ("Born in Kapuskasing, Ontario", "Né à Kapuskasing, en Ontario, Cameron a grandi près des chutes Niagara et a fréquenté la Stamford Collegiate. Sa famille a déménagé en Californie quand il avait 17 ans. Il s'est inscrit au Fullerton College en 1973 pour étudier la physique, est passé à l'anglais et est parti en 1974. Il a ensuite appris seul les effets spéciaux, en partie en lisant des thèses de cycles supérieurs dans une bibliothèque universitaire. Il a donc été scolarisé en Ontario, mais pas en cinéma."),
     ("Source: Wikipedia", "Source : Wikipedia"),
-    ("Know an alum we missed?", "Vous connaissez un ancien que nous avons manqué? Envoyez le nom et un lien à hello@postproductioncanada.ca. Les écussons de province sont des épingles, pas des emblèmes officiels."),
+    ("Know an alum we missed?", "Vous connaissez un ancien que nous avons manqué? Envoyez le nom et un lien à postproductioncanada@gmail.com. Les écussons de province sont des épingles, pas des emblèmes officiels."),
     ("Know a school or program that's missing?", "Vous connaissez une école ou un programme qui manque?"),
     ("Send us the name and we'll check", "Envoyez-nous le nom et nous vérifierons la page du programme avant de l'ajouter."),
 ]

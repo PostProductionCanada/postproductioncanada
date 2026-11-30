@@ -59,7 +59,7 @@ def render(leaf, favicon, updated):
             '<h2>Canadian cinematographers</h2>' + cards
             + '<h2>The society</h2>' + _cards(SOCIETY)
             + '<h2>DPs and Editors</h2><p>The image and the cut tell the story together. These guides are about getting the two crafts talking before the shoot, not after.</p>' + _cards(READING)
-            + '<h2>Send us a cinematographer</h2><p>Email <a href="mailto:hello@postproductioncanada.ca?subject=Cinematographer">hello@postproductioncanada.ca</a> with a link and we will check it before it goes up.</p>')
+            + '<h2>Send us a cinematographer</h2><p>Email <a href="mailto:postproductioncanada@gmail.com?subject=Cinematographer">postproductioncanada@gmail.com</a> with a link and we will check it before it goes up.</p>')
     return topics._page(leaf, favicon, updated, "Canadian Cinematographers",
                         "Well-known Canadian cinematographers, the Canadian Society of Cinematographers, and how DPs and Editors work together.",
                         "📷 Cinematographers", "The Canadians who photograph the screen.", body)

@@ -71,7 +71,7 @@ def render(leaf, favicon, updated):
               'That is our reading of two separate sources, not something either one says.</p></div>'
             + '<h2>The open question</h2><div class="box"><p>Where does the next generation learn storytelling?</p><ul>' + q + '</ul>'
               '<p>We do not have the answers, and we do not want to guess. If you are an Assistant Editor or an Editor, tell us what you are seeing. Anonymous is fine.</p>'
-              '<p><a class="btn" href="mailto:hello@postproductioncanada.ca?subject=Assistant%20Editors%20and%20AI">Send us your view →</a></p></div>'
+              '<p><a class="btn" href="mailto:postproductioncanada@gmail.com?subject=Assistant%20Editors%20and%20AI">Send us your view →</a></p></div>'
             + '<h2>Where people learn the job today</h2>' + _cards(PATHS))
     return topics._page(leaf, favicon, updated, "The Digital Assistant Editor",
                         "AI agents are taking on Assistant Editor tasks. What was announced, how the job works today, and where the next Editors will learn the craft.",

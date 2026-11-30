@@ -146,7 +146,7 @@ def ai_chart():
             'Read from the makers\' own pages on ' + e(AI_AS_OF) + ', except where a trade report is named. AI features change with nearly every release, so check the maker\'s page before you plan around one.</p>'
             '<div class="tw"><table><thead><tr><th>Editor</th><th>AI you can use now</th><th>Announced or previewed</th><th>Sources</th></tr></thead><tbody>' + rows + '</tbody></table></div>'
             '<p class="note" style="margin-top:10px">Lightworks is not in this chart because we did not check its AI features. Spot a missing feature or a newer announcement? Email '
-            '<a href="mailto:hello@postproductioncanada.ca?subject=Software%20AI">hello@postproductioncanada.ca</a> with the maker\'s page.</p>')
+            '<a href="mailto:postproductioncanada@gmail.com?subject=Software%20AI">postproductioncanada@gmail.com</a> with the maker\'s page.</p>')
 
 
 def _row(items):
@@ -176,12 +176,12 @@ def render(leaf, favicon, updated):
               'Versions and news were read from the makers\' own pages on ' + e(AS_OF) + '. Icons are simple emoji, not company logos.</p>'
             + '<h2>💻 A short history: from film to digital</h2><ol class="sw">' + hist + '</ol>'
             + '<div class="box"><b>About Lightworks.</b> It is often remembered as Canadian, but every source we found says it was created in the UK in 1989 and first appeared in a London facility in 1991. We could not find a source for a Canadian origin. If you have one, send it to '
-              '<a href="mailto:hello@postproductioncanada.ca?subject=Lightworks">hello@postproductioncanada.ca</a> and we will add it.</div>'
+              '<a href="mailto:postproductioncanada@gmail.com?subject=Lightworks">postproductioncanada@gmail.com</a> and we will add it.</div>'
             + '<h2 id="now">🎬 Picture editing</h2>' + _row(PICTURE)
             + ai_chart()
             + '<h2>🔊 Sound</h2>' + _row(SOUND)
             + '<h2>✨ Visual effects</h2><p class="note">🇨🇦 marks software with Canadian roots: Discreet Logic (Montréal), eyeon (Toronto), Side Effects (Toronto) and Alias (Toronto).</p>' + _row(VFX)
-            + '<h2>📺 Watch</h2><p class="note">Links open YouTube in a new tab. Nothing loads from YouTube until you click. Know a good video? Send it to hello@postproductioncanada.ca.</p>' + vids + videos.shelf()
+            + '<h2>📺 Watch</h2><p class="note">Links open YouTube in a new tab. Nothing loads from YouTube until you click. Know a good video? Send it to postproductioncanada@gmail.com.</p>' + vids + videos.shelf()
             + '<h2>🇨🇦 Made in Canada</h2><div class="box"><ul>'
               '<li><b>Discreet Logic, Montréal, 1991.</b> Flame, Inferno and Smoke, later bought by Autodesk.</li>'
               '<li><b>Softimage, Montréal.</b> The 3D company Discreet Logic\'s founder came from.</li>'
@@ -203,7 +203,7 @@ def render(leaf, favicon, updated):
               '<li>Learn for free: <a href="https://www.blackmagicdesign.com/event/davinci-resolve-online-seminars" target="_blank" rel="noopener">Blackmagic\'s online Resolve seminars</a>, the free tier of Resolve, and the free Media Composer First from Avid.</li>'
               '<li>Meet people: the <a href="networking.html">Networking page</a> lists CCE socials, talks and EditCon, and the CCE runs a mentorship program (see <a href="https://cceditors.ca" target="_blank" rel="noopener">cceditors.ca</a>).</li>'
               '<li>Know the VFX side: the ScreenSkills checklist above lists what a VFX Editor is expected to do, shot by shot.</li></ul></div>'
-            + '<p class="note">Something out of date or missing? Email <a href="mailto:hello@postproductioncanada.ca?subject=Software">hello@postproductioncanada.ca</a> with a link to the maker\'s page.</p>')
+            + '<p class="note">Something out of date or missing? Email <a href="mailto:postproductioncanada@gmail.com?subject=Software">postproductioncanada@gmail.com</a> with a link to the maker\'s page.</p>')
     return topics._page(leaf, favicon, updated, "Editing Software",
                         "A short history of editing software from film to digital, plus the main picture, sound and VFX tools, what is new in each, and the Canadian-made ones.",
                         "💻 Editing Software", "From film strips to timelines, and what each tool is doing now.", body)

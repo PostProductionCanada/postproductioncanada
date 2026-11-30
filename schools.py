@@ -146,7 +146,7 @@ def alumni_html():
             'So he was schooled in Ontario, but not in film.</p>'
             '<a href="https://en.wikipedia.org/wiki/James_Cameron" target="_blank" rel="noopener">Source: Wikipedia</a> · '
             '<a href="https://achievement.org/achiever/james-cameron" target="_blank" rel="noopener">Academy of Achievement</a></article>')
-    out += '<p class="note">Know an alum we missed? Send the name and a link to hello@postproductioncanada.ca. Province badges are pins, not official emblems.</p>'
+    out += '<p class="note">Know an alum we missed? Send the name and a link to postproductioncanada@gmail.com. Province badges are pins, not official emblems.</p>'
     return out
 
 

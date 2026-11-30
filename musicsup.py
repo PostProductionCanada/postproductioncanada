@@ -90,7 +90,7 @@ def render(leaf, favicon, updated):
             + '<h2>Reading</h2>' + _cards(READING)
             + '<p class="note">' + e(RELATED) + '</p>'
             '<h2>Send us a Canadian music supervisor story</h2><p>Know of an article, interview or event we missed? Email '
-            '<a href="mailto:hello@postproductioncanada.ca?subject=Music%20supervision">hello@postproductioncanada.ca</a> with a link to the original and we will check it first.</p>')
+            '<a href="mailto:postproductioncanada@gmail.com?subject=Music%20supervision">postproductioncanada@gmail.com</a> with a link to the original and we will check it first.</p>')
     return topics._page(leaf, favicon, updated, "Music Supervisors in Canada",
                         "Canada's music supervisors: the Guild of Music Supervisors, Canada, the Canadian Sync Awards, events and reading.",
                         "🎸 Music Supervisors in Canada", "The people who find, clear and place the songs in your cut.", body)

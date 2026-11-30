@@ -82,7 +82,7 @@ PAIRS = [
     ("The game engine used for real-time work", "Le moteur de jeu utilisé pour le travail en temps réel et la production virtuelle sur des plateaux à écrans DEL. C'est le grand nom du temps réel, pas du compositing traditionnel, où Nuke domine. Version non vérifiée cette fois-ci."),
     ("The layer-based compositor", "Le compositeur par calques qui va de pair avec Premiere."),
     ("📺 Watch", "📺 À regarder"),
-    ("Links open YouTube in a new tab.", "Les liens s'ouvrent dans YouTube dans un nouvel onglet. Rien n'est chargé depuis YouTube avant que vous cliquiez. Vous connaissez une bonne vidéo? Envoyez-la à hello@postproductioncanada.ca."),
+    ("Links open YouTube in a new tab.", "Les liens s'ouvrent dans YouTube dans un nouvel onglet. Rien n'est chargé depuis YouTube avant que vous cliquiez. Vous connaissez une bonne vidéo? Envoyez-la à postproductioncanada@gmail.com."),
     ("Official", "Officiel"),
     ("Ready to Edit is the agentic tool Avid previewed", "Ready to Edit est l'outil agentique qu'Avid a présenté en avant-première à l'IBC 2026; c'est donc le fabricant qui explique son propre outil."),
     ("Creator's opinion", "Opinion d'un créateur"),
