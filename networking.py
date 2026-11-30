@@ -7,7 +7,7 @@ import html
 import topics, provinces
 
 e = html.escape
-AS_OF = "November 19, 2026"
+AS_OF = "November 30, 2026"
 CONTACT = "hello@postproductioncanada.ca"
 
 # Featured: the event where the industry meets policymakers. Facts from the CMPA's Prime Time page and its November 2026 email.
@@ -28,10 +28,10 @@ FEATURED = {
 
 # (date text, title, where, who, url, note)
 EVENTS = [
-    ("Application deadline Nov 23, 2026; market March 23 to 25, 2027", "Series Mania 2027: Canada and Quebec are the Guests of Honour",
+    ("Market March 23 to 25, 2027", "Series Mania 2027: Canada and Quebec are the Guests of Honour",
      "Lille, France", "Series Mania, with Telefilm Canada and SODEC",
      "https://sodec.gouv.qc.ca/presence-internationale/series-mania/en",
-     "The Directors Guild of Canada announced that Canada and Quebec were selected as the 2027 Guests of Honour, with Telefilm and SODEC representatives in Lille to build partnerships. DGC National's newsletter lists the Series Mania Market Accelerator application with a deadline of Monday, November 23, 2026, and market dates of March 23 to 25, 2027. Apply through the form below. The 2026 festival ran March 20 to 27."),
+     "The Directors Guild of Canada announced that Canada and Quebec were selected as the 2027 Guests of Honour, with Telefilm and SODEC representatives in Lille to build partnerships. DGC National's newsletter listed the Series Mania Market Accelerator, with market dates of March 23 to 25, 2027; applications closed November 23, 2026. Playback's industry calendar lists the festival as March 19 to 26, 2027."),
     ("Register by Dec 4, 2026; market Feb 10 to 16, 2027", "Canada Pavilion at the European Film Market (EFM)",
      "Berlin, Germany", "Telefilm Canada",
      "https://telefilm.ca/en",
@@ -40,10 +40,6 @@ EVENTS = [
      "Cannes, France", "Telefilm Canada",
      "https://telefilm.ca/en",
      "Telefilm Canada's call for entry for Canadian short films, all genres, with a deadline to register through Telefilm of January 17, 2027."),
-    ("Nov 26, 2026, 7 p.m. AT", "NSCAD Public Lecture: Production Designer Tamara Deverell",
-     "Paul O'Regan Hall, Halifax Central Library · free, no registration", "NSCAD University, with DGC Maritimes",
-     "https://nscad.ca/pls/",
-     "A free public lecture by Production Designer Tamara Deverell of Cape Breton, who worked on Guillermo del Toro's Frankenstein. The details come from the DGC Maritimes newsletter of November 20, 2026; we could not yet find the listing on NSCAD's own page, so confirm before you go."),
     ("Dec 17, 2026", "NDD Market Accelerator seminar: how to bring your series to the international market",
      "Online", "DGC National",
      "https://www.dgc.ca",
@@ -52,32 +48,28 @@ EVENTS = [
      "Online", "DGC National",
      "https://www.dgc.ca",
      "The companion seminar for features, listed in DGC National's newsletter. Register through the DGC's email or website."),
-    ("Nov 20, 2026, 9 a.m. ET (14:00 GMT)", "DaVinci Resolve online seminar: Workflows from Camera to Delivery",
+    ("Jan 29, 2027, 9 a.m. ET (14:00 GMT)", "DaVinci Resolve online seminar: DaVinci Resolve for New Users",
      "Online, free", "Blackmagic Design",
      "https://www.blackmagicdesign.com/event/davinci-resolve-online-seminars",
-     "One of six free 90-minute seminars. Next: Nov 27 (AI tools), then Jan 29, Feb 19 and Feb 26, 2027 (Fairlight)."),
-    ("Nov 24, 2026, 1 p.m. ET", "Free Demo Reel Masterclass with Allan McKay",
-     "Online, free", "ActionVFX",
-     "https://www.actionvfx.com",
-     "A live webinar where VFX artists can submit a demo reel for live feedback from Allan McKay. Details come from ActionVFX's email to subscribers; we could not find a public listing, so register through ActionVFX. A related free two-hour talk, The New VFX Career Playbook, is meant to be watched before you submit."),
+     "A free 90-minute seminar for DaVinci Resolve 21. Then, all at 9 a.m. ET: Feb 19 (Creative Looks with AI Tools), Feb 26 (Fairlight Fundamentals for Video Editors), Mar 19 (Getting Started with Fusion Motion Graphics) and Mar 25, 2027 (Creativity from Photo to Video)."),
     ("Dec 1, 2026, 7 p.m. ET", "'Tis the Season to Make a MOW",
      "Online (Zoom)", "Canadian Cinema Editors",
      "https://cceditors.ca/events",
      "Editors Daria Ellerman, Saeed Vahidi and Arlein Wharf-Garcia on cutting holiday movies, often in midsummer."),
     ("Dec 2, 2026, 7 p.m.", "Edmonton Holiday Social", "RED STAR, 10534 Jasper Ave, Edmonton",
-     "Canadian Cinema Editors", "https://cceditors.ca/events", "Non-members welcome. Members get a first drink free; RSVP so you're on the list."),
+     "Canadian Cinema Editors", "https://cceditors.ca/events", "Non-members welcome. Members get a first drink free; RSVP so you're on the list. This social is no longer on the CCE listing, so confirm with CCE before you go."),
     ("Dec 3, 2026, 2 p.m. ET", "Telefilm Canada Annual Public Assembly",
      "Online, streamed on Telefilm Canada's YouTube channel", "Telefilm Canada",
      "https://broadcastdialogue.com/canadian-production-hits-10-17b-driven-by-foreign-services-telefilm-report/",
      "Broadcast Dialogue reports that CEO Julie Roy and Board Chair Sylvain Lafrance will answer industry questions and outline priorities for the coming fiscal year. The link goes to that report, which has the details; we have not yet found the listing on Telefilm's own site."),
-    ("Dec 3, 2026", "Toronto Holiday Social", "Paupers Pub, 539 Bloor St W, Toronto",
-     "Canadian Cinema Editors", "https://cceditors.ca/events", "Non-members welcome. RSVP on the CCE page."),
+    ("Dec 3, 2026, 6:30 p.m.", "Toronto Holiday Social", "Paupers Pub, 539 Bloor St W, Toronto",
+     "Canadian Cinema Editors", "https://cceditors.ca/events", "Non-members welcome. Members get a first drink free; RSVP on the CCE page. The CCE event page also shows Nov 30 in its date field, so confirm the date."),
     ("Dec 3, 2026", "Ottawa Holiday Social", "National Gallery of Canada, then Pubwells",
-     "Canadian Cinema Editors", "https://cceditors.ca/events", "Non-members welcome. RSVP on the CCE page."),
+     "Canadian Cinema Editors", "https://cceditors.ca/events", "Non-members welcome. RSVP on the CCE page. This social is no longer on the CCE listing, so confirm with CCE before you go."),
     ("Dec 4, 2026", "Calgary Holiday Social", "Veranda at the Stables, 200-2566 Flanders Ave",
-     "Canadian Cinema Editors", "https://cceditors.ca/events", "Non-members welcome. RSVP on the CCE page."),
+     "Canadian Cinema Editors", "https://cceditors.ca/events", "Non-members welcome. RSVP on the CCE page. This social is no longer on the CCE listing, so confirm with CCE before you go."),
     ("Dec 6, 2026", "Halifax Holiday Social", "Antojo Tacos, 1667 Argyle St, Halifax",
-     "Canadian Cinema Editors", "https://cceditors.ca/events", "Non-members welcome. RSVP on the CCE page."),
+     "Canadian Cinema Editors", "https://cceditors.ca/events", "Non-members welcome. RSVP on the CCE page. This social is no longer on the CCE listing, so confirm with CCE before you go."),
     ("2027, early in the year (dates not confirmed)", "EditCon 2027, the 10th annual",
      "Online, plus in-person events in several cities", "Canadian Cinema Editors",
      "https://cceditors.ca/sponsorship",
@@ -85,11 +77,10 @@ EVENTS = [
 ]
 
 # Extra action links on an event, keyed by its title: (label, url)
-EXTRA = {"Series Mania 2027: Canada and Quebec are the Guests of Honour": ("Apply to join the delegation (form)", "https://tally.so/r/WJO6pv")}
+EXTRA = {}
 
 # Festivals and markets across Canada: (province, name, city, dates, url). Dates from Playback's industry calendar.
 FESTIVALS = [
-    ("QC", "RIDM, Montreal International Documentary Festival", "Montréal", "Nov 19 to 29, 2026", "https://ridm.ca/en"),
     ("BC", "Whistler Film Festival", "Whistler", "Dec 2 to 6, 2026", "https://www.whistlerfilmfestival.com/"),
     ("ON", "Prime Time (Canadian Media Producers Association)", "Ottawa", "Jan 27 to 29, 2027", "https://cmpa.ca/prime-time/"),
     ("BC", "Victoria Film Festival", "Victoria", "Feb 5 to Mar 14, 2027", "https://film-fest-report.com/2027-film-festival-dates"),
@@ -110,6 +101,7 @@ FESTIVALS = [
 ]
 # Annual festivals that just ran, with next dates not posted yet when this page was built.
 WRAPPED = [
+    ("QC", "RIDM, Montreal International Documentary Festival", "Montréal", "2026 ran Nov 19 to 29; 2027 dates not posted", "https://ridm.ca/en"),
     ("ON", "Toronto International Film Festival (TIFF)", "Toronto", "2026 ran Sept 10 to 20; 2027 dates not found", "https://tiff.net"),
     ("BC", "Vancouver International Film Festival (VIFF)", "Vancouver", "2026 ran Oct 1 to 11; 2027 dates not posted", "https://viff.org/festival/viff-2026"),
     ("SK", "Regina International Film Festival and Awards (RIFFA)", "Regina", "2026 ran Aug 12 to 22; 2027 dates not posted", "https://riffa.ca"),
