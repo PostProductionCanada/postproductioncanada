@@ -97,6 +97,8 @@ PAIRS = [
     ("Colorist: 53 of 65 tools are scored", "Étalonneur : 53 des 65 outils sont notés et 12 sont signalés. AI Style Transfer, Color Matching et Rotoscoping Automation obtiennent chacun 3. 26 outils sont notés comme n'ayant aucun effet."),
     ("Post Production Supervisor: only 34 of 65", "Superviseur de postproduction : seulement 34 des 65 outils sont notés et 31 sont signalés. Rotoscoping Automation obtient la note la plus élevée, 3."),
     ("A flag means more research is needed", "Un signalement veut dire qu'il faut plus de recherche avant d'attribuer une note. Ce n'est pas un zéro."),
+    ("The coalition also publishes a glossary", "La coalition publie aussi un glossaire de près de 200 définitions de termes liés à l'IA, élaborées et ratifiées par des gens qui font du cinéma, de la télévision et du contenu. C'est un vocabulaire commun utile pour parler d'IA avec des producteurs, des clients ou un représentant syndical. Il se trouve sur la "),
+    ("coalition's home page", "page d'accueil de la coalition"),
     ("DaVinci Resolve Studio: the latest","DaVinci Resolve Studio : les dernières nouvelles"),
     ("Resolve 21.1 added AI assistant integration", "Resolve 21.1 a ajouté l'intégration d'assistants d'IA, et 21.1.2 est la plus récente version intermédiaire. Voici une liste de critiques, de notes de version et de vidéos (en anglais)."),
     ("Articles and release notes", "Articles et notes de version"),
