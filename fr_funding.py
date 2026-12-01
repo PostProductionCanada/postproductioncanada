@@ -290,6 +290,10 @@ CHG = [
     ("Canadian Heritage published how the $600 million is divided: seven recipients, led by $213.4M for the Canada Media Fund. (",
      "Patrimoine canadien a publié la répartition des 600 millions de dollars : sept bénéficiaires, avec le Fonds des médias du Canada en tête (213,4 M$). ("),
     ("Canadian Heritage backgrounder", "Document d'information de Patrimoine canadien"),
+    ("Sep 15, 2026.", "15 sept. 2026."),
+    ("The federal government proposed the Productivity Mega Deduction: an immediate write-off of the full cost of most depreciable equipment, including computers and software, bought on or after Sept 15, 2026. It is a proposal, not law. (",
+     "Le gouvernement fédéral a proposé la Mégadéduction à la productivité : une passation en charges immédiate du coût total de la plupart des biens amortissables, dont les ordinateurs et les logiciels, acquis à compter du 15 septembre 2026. C'est une proposition, pas une loi. ("),
+    ("Department of Finance backgrounder", "Document d'information du ministère des Finances (en anglais)"),
 ]
 PAIRS += CHG
 PAIRS += [
@@ -319,4 +323,26 @@ PAIRS += [
     ("Discussion guide for the Canada Creative Credit roundtables (Canadian Heritage)", "Guide de discussion pour les tables rondes sur le Crédit canadien pour la création (Patrimoine canadien, en anglais)"),
     ("Budget 2026, chapter 4: A strong and united Canada", "Budget de 2026, chapitre 4 : Un Canada fort et uni (en anglais)"),
 ]
-
+PAIRS += [
+    ("The Productivity Mega Deduction: writing off gear in the year you buy it", "La Mégadéduction à la productivité : déduire votre matériel dès l'année d'achat"),
+    ("This is a proposed change to business tax, not a screen program, but it bears on anyone who buys their own workstation, storage or software.",
+     "Il s'agit d'un changement proposé à la fiscalité des entreprises, pas d'un programme pour l'écran, mais il touche toute personne qui achète sa propre station de travail, son stockage ou ses logiciels."),
+    ("What is proposed.", "Ce qui est proposé."),
+    ("Normally the cost of equipment is deducted a slice at a time over several years. The Department of Finance proposes that most depreciable property be fully deducted in the year it becomes available for use, permanently, if it was acquired on or after September 15, 2026. (",
+     "Normalement, le coût du matériel se déduit par tranches sur plusieurs années. Le ministère des Finances propose que la plupart des biens amortissables soient entièrement déduits dans l'année où ils deviennent prêts à être mis en service, de façon permanente, s'ils ont été acquis à compter du 15 septembre 2026. ("),
+    ("What the government says is covered.", "Ce que le gouvernement dit couvrir."),
+    ("The Prime Minister's release lists software and computer equipment among the assets. Finance says all capital property under the capital cost allowance rules is eligible, except listed items such as certain buildings, licences and goodwill, and certain vehicles. (",
+     "Le communiqué du premier ministre cite les logiciels et le matériel informatique parmi les biens visés. Les Finances disent que tous les biens en immobilisations visés par les règles de déduction pour amortissement sont admissibles, sauf des éléments énumérés comme certains bâtiments, les licences et l'achalandage, et certains véhicules. ("),
+    ("Prime Minister's release", "Communiqué du premier ministre (en anglais)"),
+    ("Used gear.", "Matériel usagé."),
+    ("Used property qualifies only if neither you nor anyone you are not at arm's length with owned it before, and it was not transferred to you on a tax-deferred rollover.",
+     "Un bien usagé n'est admissible que si ni vous ni une personne avec qui vous avez un lien de dépendance ne l'avez déjà possédé, et s'il ne vous a pas été transféré à titre de roulement à imposition différée."),
+    ("Status.", "État du dossier."),
+    ("It is draft legislation. Finance has published draft proposals, but Parliament has not passed it.",
+     "Il s'agit d'un projet de loi. Les Finances ont publié des propositions législatives, mais le Parlement ne les a pas adoptées."),
+    ("What is not settled for freelancers", "Ce qui n'est pas réglé pour les travailleurs autonomes"),
+    ("Nothing we have read names editing workstations, colour monitors or other post gear. Finance also says rules would limit the ability of individuals, and partnerships with individual members, to create or increase a loss with the deduction. It does not spell out what that means for a self-employed Editor. Talk to an accountant before you plan a purchase around it.",
+     "Rien de ce que nous avons lu ne nomme les stations de montage, les moniteurs d'étalonnage ou d'autre matériel de postproduction. Les Finances disent aussi que des règles limiteraient la possibilité, pour les particuliers et les sociétés de personnes comptant des particuliers, de créer ou d'augmenter une perte avec cette déduction. Elles ne précisent pas ce que cela signifie pour un monteur ou une monteuse à son compte. Parlez à un comptable avant de planifier un achat en fonction de cette mesure."),
+    ("Government of Canada introduces new Productivity Mega Deduction (Department of Finance backgrounder)", "Le gouvernement du Canada présente la nouvelle Mégadéduction à la productivité (document d'information du ministère des Finances, en anglais)"),
+    ("Prime Minister Carney introduces new Productivity Mega Deduction (Prime Minister of Canada)", "Le premier ministre Carney présente la nouvelle Mégadéduction à la productivité (Premier ministre du Canada, en anglais)"),
+]

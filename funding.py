@@ -21,6 +21,8 @@ CCC_RELEASE = ("https://www.canada.ca/en/canadian-heritage/news/2026/11/governme
 CCC_GUIDE = "https://www.canada.ca/en/canadian-heritage/corporate/public-consultations/creative-credit/discussion-guide.html"
 CCC_PAGE = "https://www.canada.ca/en/canadian-heritage/corporate/public-consultations/creative-credit.html"
 BUDGET_CH4 = "https://budget.canada.ca/2026/report-rapport/chap4-en.html"
+PMD_FIN = "https://www.canada.ca/en/department-finance/news/2026/09/government-of-canada-introduces-new-productivity-mega-deduction-to-boost-canadas-advantage-as-the-most-competitive-g7-country-for-new-business-inve.html"
+PMD_PM = "https://www.pm.gc.ca/en/news/news-releases/2026/09/15/prime-minister-carney-introduces-new-productivity-mega-deduction"
 
 # (recipient, what the backgrounder says it will do, amount as printed)
 ALLOC = [
@@ -39,6 +41,7 @@ CHANGES = [
     ("Nov 27, 2026.", "Canadian Heritage launched consultations on the Canada Creative Credit, a proposed tax credit for artists on up to $45,000 of qualifying income. The online questionnaire is open until January 15, 2027.", "Canadian Heritage news release", CCC_RELEASE),
     ("Nov 24, 2026.", "Policy Options published an analysis of the $600 million. It reports the minister's position that investment will be adjusted once the new CRTC rules are final, and its author says the full amount may not last.", "Policy Options", POLICY_OPTIONS),
     ("Nov 8, 2026.", "Canadian Heritage published how the $600 million is divided: seven recipients, led by $213.4M for the Canada Media Fund.", "Canadian Heritage backgrounder", BACKGROUNDER),
+    ("Sep 15, 2026.", "The federal government proposed the Productivity Mega Deduction: an immediate write-off of the full cost of most depreciable equipment, including computers and software, bought on or after Sept 15, 2026. It is a proposal, not law.", "Department of Finance backgrounder", PMD_FIN),
 ]
 
 
@@ -100,6 +103,23 @@ def creative_credit_section():
     )
 
 
+def mega_deduction_section():
+    return (
+        '<h2 id="mega-deduction">The Productivity Mega Deduction: writing off gear in the year you buy it</h2>'
+        '<p>This is a proposed change to business tax, not a screen program, but it bears on anyone who buys their own workstation, storage or software.</p>'
+        '<ul>'
+        '<li><b>What is proposed.</b> Normally the cost of equipment is deducted a slice at a time over several years. The Department of Finance proposes that most depreciable property be fully deducted in the year it becomes available for use, permanently, '
+        'if it was acquired on or after September 15, 2026. (' + lk("Department of Finance backgrounder", PMD_FIN) + ')</li>'
+        '<li><b>What the government says is covered.</b> The Prime Minister\'s release lists software and computer equipment among the assets. Finance says all capital property under the capital cost allowance rules is eligible, except listed items such as certain buildings, licences and goodwill, and certain vehicles. (' + lk("Prime Minister's release", PMD_PM) + ')</li>'
+        '<li><b>Used gear.</b> Used property qualifies only if neither you nor anyone you are not at arm\'s length with owned it before, and it was not transferred to you on a tax-deferred rollover.</li>'
+        '<li><b>Status.</b> It is draft legislation. Finance has published draft proposals, but Parliament has not passed it.</li>'
+        '</ul>'
+        '<div class="box warn"><h3>What is not settled for freelancers</h3>'
+        '<p>Nothing we have read names editing workstations, colour monitors or other post gear. Finance also says rules would limit the ability of individuals, and partnerships with individual members, to create or increase a loss with the deduction. '
+        'It does not spell out what that means for a self-employed Editor. Talk to an accountant before you plan a purchase around it.</p></div>'
+    )
+
+
 def render(leaf, favicon, updated):
     head = sp.PAGE.split('<main class="wrap">')[0]
     head = head.replace("Status of the Artist and production by region — Post Production Canada", "Funding and Tax Credits — Post Production Canada")
@@ -110,7 +130,7 @@ def render(leaf, favicon, updated):
         '<h1>💰 Funding and Tax Credits</h1>'
         '<p class="lede">Where Canadian screen money comes from and where it lands. Researched from public sources, listed at the bottom. This is information, not legal or tax advice.</p>'
         '<p><a href="#agencies">Jump to the funding agencies directory ↓</a></p>'
-        + changes_box() + money_section() + creative_credit_section() +
+        + changes_box() + money_section() + creative_credit_section() + mega_deduction_section() +
         agencies.section() +
         '<h2>Production tax credits, federal and by province</h2>'
         '<p>These credits go to production companies, not to individual Editors. They matter because they decide where work lands, and some target post directly: BC\'s DAVE credit covers post-production and VFX labour, and Saskatchewan adds a bonus for post done in-province.</p>'
@@ -125,6 +145,8 @@ def render(leaf, favicon, updated):
         '<li>' + lk("Government of Canada launches consultations on the Canada Creative Credit (Canadian Heritage)", CCC_RELEASE) + '</li>'
         '<li>' + lk("Discussion guide for the Canada Creative Credit roundtables (Canadian Heritage)", CCC_GUIDE) + '</li>'
         '<li>' + lk("Budget 2026, chapter 4: A strong and united Canada", BUDGET_CH4) + '</li>'
+        '<li>' + lk("Government of Canada introduces new Productivity Mega Deduction (Department of Finance backgrounder)", PMD_FIN) + '</li>'
+        '<li>' + lk("Prime Minister Carney introduces new Productivity Mega Deduction (Prime Minister of Canada)", PMD_PM) + '</li>'
         '<li>' + lk("Ottawa outlines details of $600M for CanCon (Canadian Press, via Yahoo)", CP_YAHOO) + '</li>'
         '<li>' + lk("Weighing Ottawa\'s $600-million alternative to the Netflix tax (Policy Options)", POLICY_OPTIONS) + '</li>'
         '<li>' + lk("Telefilm Canada on Facebook", TELEFILM_FB) + '</li>'
