@@ -23,6 +23,9 @@ CCC_PAGE = "https://www.canada.ca/en/canadian-heritage/corporate/public-consulta
 BUDGET_CH4 = "https://budget.canada.ca/2026/report-rapport/chap4-en.html"
 PMD_FIN = "https://www.canada.ca/en/department-finance/news/2026/09/government-of-canada-introduces-new-productivity-mega-deduction-to-boost-canadas-advantage-as-the-most-competitive-g7-country-for-new-business-inve.html"
 PMD_PM = "https://www.pm.gc.ca/en/news/news-releases/2026/09/15/prime-minister-carney-introduces-new-productivity-mega-deduction"
+US_BILL = "https://www.congress.gov/bill/119th-congress/house-bill/10582/text"
+US_THR = "https://www.hollywoodreporter.com/business/business-news/congress-race-to-pass-a-massive-film-and-tv-tax-incentive-1236765612/"
+US_TPC = "https://taxpolicycenter.org/taxvox/should-federal-taxpayers-subsidize-hollywood-lessons-state-film-tax-credits"
 
 # (recipient, what the backgrounder says it will do, amount as printed)
 ALLOC = [
@@ -38,6 +41,7 @@ ALLOC = [
 # What changed: newest first. Add a line only after reading the page it links to, and only if it bears on post, Visual Effects or animation.
 # (date as shown, what happened, link label, url)
 CHANGES = [
+    ("Dec 2, 2026.", "The Hollywood Reporter says a U.S. federal film and TV tax credit bill still needs a legislative vehicle before Congress wraps up on Dec. 17 and 18. It is a U.S. proposal, not law, and its Visual Effects and post rules count only work done in the U.S.", "The Hollywood Reporter", US_THR),
     ("Nov 27, 2026.", "Canadian Heritage launched consultations on the Canada Creative Credit, a proposed tax credit for artists on up to $45,000 of qualifying income. The online questionnaire is open until January 15, 2027.", "Canadian Heritage news release", CCC_RELEASE),
     ("Nov 24, 2026.", "Policy Options published an analysis of the $600 million. It reports the minister's position that investment will be adjusted once the new CRTC rules are final, and its author says the full amount may not last.", "Policy Options", POLICY_OPTIONS),
     ("Nov 8, 2026.", "Canadian Heritage published how the $600 million is divided: seven recipients, led by $213.4M for the Canada Media Fund.", "Canadian Heritage backgrounder", BACKGROUNDER),
@@ -120,6 +124,23 @@ def mega_deduction_section():
     )
 
 
+def us_credit_section():
+    return (
+        '<h2 id="us-credit">A U.S. federal film and TV tax credit is before Congress</h2>'
+        '<p>Canadian post, Visual Effects and animation people often work on U.S. shows. A bill in Washington would pay producers to keep work in the United States. We read the bill text. It is a proposal, not law.</p>'
+        '<ul>'
+        '<li><b>What it is.</b> H.R. 10582, the Motion Picture, Television, and Entertainment Revitalization Act, introduced September 24, 2026 by Rep. Nathaniel Moran (R-TX). (' + lk("Bill text, Congress.gov", US_BILL) + ')</li>'
+        '<li><b>The credit.</b> 20% of pay for services performed in the United States, rising to as much as 30% with add-ons. The production must cost more than US$1 million, and 75% of its principal photography days must be in the U.S. It would apply to productions whose principal photography starts in a tax year beginning after December 31, 2026.</li>'
+        '<li><b>Visual Effects and post.</b> Productions that do not shoot 75% of their principal photography days in the U.S. get their own rules. Only pay for work performed in the U.S. counts, and at least 75% of the production\'s Visual Effects cost (or of its post cost) must be spent in the U.S. '
+        'The bill defines post as editing, Foley, ADR, sound editing, scoring and music editing, credits, soundtrack production and dubbing. Visual Effects have their own rule.</li>'
+        '<li><b>Where it stands.</b> The Hollywood Reporter says the bill had 86 House and 14 Senate co-sponsors when its Dec. 2 issue went to press, and still needs a legislative vehicle before Congress wraps up on Dec. 17 and 18. One advocate it quotes puts the odds of passing this year at 50%. (' + lk("The Hollywood Reporter", US_THR) + ')</li>'
+        '</ul>'
+        '<div class="box warn"><h3>What is not settled for Canada</h3>'
+        '<p>No source we read measures what this would mean for Canada. The Tax Policy Center says big productions are moving overseas, with places like Budapest, Prague and Vancouver standing in for American cities, and that the bill aims to bring them back. (' + lk("Tax Policy Center", US_TPC) + ') '
+        'Our own reading of the bill text is that work performed in Canada would not count toward the credit. That is our reading, not legal advice, and no Canadian source has confirmed it.</p></div>'
+    )
+
+
 def render(leaf, favicon, updated):
     head = sp.PAGE.split('<main class="wrap">')[0]
     head = head.replace("Status of the Artist and production by region — Post Production Canada", "Funding and Tax Credits — Post Production Canada")
@@ -130,7 +151,7 @@ def render(leaf, favicon, updated):
         '<h1>💰 Funding and Tax Credits</h1>'
         '<p class="lede">Where Canadian screen money comes from and where it lands. Researched from public sources, listed at the bottom. This is information, not legal or tax advice.</p>'
         '<p><a href="#agencies">Jump to the funding agencies directory ↓</a></p>'
-        + changes_box() + money_section() + creative_credit_section() + mega_deduction_section() +
+        + changes_box() + money_section() + creative_credit_section() + mega_deduction_section() + us_credit_section() +
         agencies.section() +
         '<h2>Production tax credits, federal and by province</h2>'
         '<p>These credits go to production companies, not to individual Editors. They matter because they decide where work lands, and some target post directly: BC\'s DAVE credit covers post-production and VFX labour, and Saskatchewan adds a bonus for post done in-province.</p>'
@@ -147,6 +168,9 @@ def render(leaf, favicon, updated):
         '<li>' + lk("Budget 2026, chapter 4: A strong and united Canada", BUDGET_CH4) + '</li>'
         '<li>' + lk("Government of Canada introduces new Productivity Mega Deduction (Department of Finance backgrounder)", PMD_FIN) + '</li>'
         '<li>' + lk("Prime Minister Carney introduces new Productivity Mega Deduction (Prime Minister of Canada)", PMD_PM) + '</li>'
+        '<li>' + lk("H.R. 10582, Motion Picture, Television, and Entertainment Revitalization Act, text (Congress.gov)", US_BILL) + '</li>'
+        '<li>' + lk("Congress Federal Film and TV Tax Credit: The Race to Pass Bill (The Hollywood Reporter)", US_THR) + '</li>'
+        '<li>' + lk("Should federal taxpayers subsidize Hollywood? (Tax Policy Center)", US_TPC) + '</li>'
         '<li>' + lk("Ottawa outlines details of $600M for CanCon (Canadian Press, via Yahoo)", CP_YAHOO) + '</li>'
         '<li>' + lk("Weighing Ottawa\'s $600-million alternative to the Netflix tax (Policy Options)", POLICY_OPTIONS) + '</li>'
         '<li>' + lk("Telefilm Canada on Facebook", TELEFILM_FB) + '</li>'
