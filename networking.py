@@ -91,6 +91,8 @@ FESTIVALS = [
     ("ON", "Canadian Film Fest", "Toronto", "Mar 30 to Apr 4, 2027", "https://www.canfilmfest.ca"),
     ("ON", "Hot Docs Festival", "Toronto", "Apr 23 to May 2, 2027", "https://hotdocs.ca/festivals/hot-docs-festival"),
     ("BC", "DOXA Documentary Film Festival", "Vancouver", "Apr 29 to May 9, 2027", "https://www.doxafestival.ca/"),
+    ("QC", "Les Sommets du cinéma d'animation", "Montréal", "May 3 to 8, 2027 · animation festival; Canadian film entries close Feb 5, 2027", "https://www.sommetsanimation.com"),
+    ("NS", "AFX, Animation Festival of Halifax", "Halifax", "May 2027, exact days not yet posted · animation festival; film entries close Feb 1, 2027", "https://www.anifx.ca"),
     ("QC", "Canadian Independent Film Festival", "Montréal", "May 21 to 23, 2027", "https://festhome.com/en/festival/canadian-independent-film-festival-ciff"),
     ("AB", "Banff World Media Festival", "Banff", "June 13 to 16, 2027 (Playback lists to June 17)", "https://banffmediafestival.playbackonline.ca/"),
     ("QC", "Fantasia International Film Festival", "Montréal", "July 15 to Aug 1, 2027", "https://fantasiafestival.com/en/"),
