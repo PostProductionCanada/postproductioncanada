@@ -97,6 +97,7 @@ def render(leaf, favicon, updated):
     shows = "".join('<article class="box"><h3><a href="' + e(u) + '" target="_blank" rel="noopener">' + e(n) + '</a></h3><div class="when">' + e(o) + '</div><p>' + e(t) + '</p></article>' for n, o, u, t in SHOWS)
     wins = "".join('<h2>' + e(k) + '</h2>' + table(v) for k, v in WIN.items())
     body = (css + graphics.banner("THE CUT IS WHERE THE STORY IS MADE", "Editors are artists. These are the awards that say so.") + graphics.craft_cards()
+            + '<h2>Open now: 2027 CCE Awards submissions</h2><div class="box"><p>The Canadian Cinema Editors say submissions for the 2027 CCE Awards open December 1, 2026 and close January 8, 2027, and that late entries cannot be accepted. Nominees will be announced April 12, 2027. The awards ceremony is May 20, 2027 at the Delta Hotel in Toronto. <a href="https://cceditors.ca/faqawards" target="_blank" rel="noopener">Source: CCE awards FAQ</a></p></div>'
             + '<h2>The awards that honour the craft</h2>' + shows
             + '<p class="note">We found no awards show that honours post supervisors specifically. If you know of one, send it and we will check it.</p>'
             + '<h2>Recent Canadian winners</h2><p class="note">Names are from the linked winner lists. A person’s IMDb link is shown only when we found the page and matched it to the credit. Otherwise it says so.</p>' + wins
