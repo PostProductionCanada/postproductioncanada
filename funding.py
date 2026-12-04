@@ -13,6 +13,10 @@ BACKGROUNDER = ("https://www.canada.ca/en/canadian-heritage/news/2026/11/budget-
                 "administration-and-implementation-of-600-million-targeted-support-for-canadas-audio-and-audiovisua.html")
 CP_YAHOO = "https://ca.finance.yahoo.com/news/ottawa-outlines-details-600m-cancon-184040035.html"
 POLICY_OPTIONS = "https://policyoptions.irpp.org/2026/11/canadian-content-funding"
+PLAYBACK_OCT = "https://playbackonline.ca/2026/10/05/cmpa-expands-board-ahead-of-advocacy-push-in-ottawa"
+GEIST_NOV = ("https://www.michaelgeist.ca/2026/11/back-of-the-napkin-cultural-policy-the-governments-600-million-streaming-plan-"
+             "copies-the-crtc-decision-it-killed-at-more-than-double-the-cost")
+WIDC_PR = "https://gat.ca/portfolio/vancouver-filmmaker-yuqi-kang-wins-2026-widc-feature-film-award"
 TELEFILM_FB = "https://www.facebook.com/telefilmcanada"
 CMF_SITE = "https://cmf-fmc.ca/"
 TELEFILM_SITE = "https://telefilm.ca/en"
@@ -41,6 +45,7 @@ ALLOC = [
 # What changed: newest first. Add a line only after reading the page it links to, and only if it bears on post, Visual Effects or animation.
 # (date as shown, what happened, link label, url)
 CHANGES = [
+    ("Dec 3, 2026.", "Women In the Director's Chair announced the 2026 WIDC Feature Film Award, valued at $250,000 in in-kind production and post services, for a Vancouver filmmaker's feature. Supporters of the award named in the release include Company3 Vancouver, Noodle Factory Post, Elemental Post, Safe & Sound Post, Distillery VFX, Tryptic VFX and Rocket Science VFX.", "WIDC press release (GAT PR)", WIDC_PR),
     ("Dec 2, 2026.", "The Hollywood Reporter says a U.S. federal film and TV tax credit bill still needs a legislative vehicle before Congress wraps up on Dec. 17 and 18. It is a U.S. proposal, not law, and its Visual Effects and post rules count only work done in the U.S.", "The Hollywood Reporter", US_THR),
     ("Nov 27, 2026.", "Canadian Heritage launched consultations on the Canada Creative Credit, a proposed tax credit for artists on up to $45,000 of qualifying income. The online questionnaire is open until January 15, 2027.", "Canadian Heritage news release", CCC_RELEASE),
     ("Nov 24, 2026.", "Policy Options published an analysis of the $600 million. It reports the minister's position that investment will be adjusted once the new CRTC rules are final, and its author says the full amount may not last.", "Policy Options", POLICY_OPTIONS),
@@ -79,6 +84,9 @@ def money_section():
         'The Canadian Press reports the federal budget included only one year of the enhanced funding, and a government spokesperson said future amounts could vary once the new CRTC rules are final. (' + lk("Canadian Press, via Yahoo", CP_YAHOO) + ')</li>'
         '<li><b>What an analyst says.</b> Policy Options (Nov 24) reports the minister\'s position that, "once the new CRTC rules are finalized, the level of government investment will be adjusted as appropriate." '
         'Its author writes that the whole $600 million will not last, because it could be reduced by the amount streamers are required to reinvest in Canadian programming. (' + lk("Policy Options", POLICY_OPTIONS) + ')</li>'
+        '<li><b>Where the streamer payments stand.</b> Playback reported in October that the CRTC\'s 5% base contribution decision was still before the Federal Court of Appeal, and that in July reports surfaced that the government intends to replace those payments with public funding. (' + lk("Playback", PLAYBACK_OCT) + ') '
+        'Michael Geist wrote in November that the policy direction the Department of Justice told the court in July would be published in the Canada Gazette "in the coming weeks" had still not appeared. (' + lk("Michael Geist", GEIST_NOV) + ') '
+        'As of December 4 we have not found a court decision or a published direction.</li>'
         '<li><b>What it means for post.</b> The backgrounder does not name post-production. Most of the money goes to funds that pay for production and promotion, so the effect on post work will depend on how each fund writes its new programs. We have not seen those details yet.</li>'
         '<li><b>Telefilm.</b> Telefilm said on Nov 12 that its teams are mobilized to put the additional $68.5 million to work. (' + lk("Telefilm Canada on Facebook", TELEFILM_FB) + ') We will add details here once Telefilm publishes them.</li>'
         '</ul></div>'
