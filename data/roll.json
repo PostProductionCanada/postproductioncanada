@@ -1,65 +1,61 @@
 {
- "date": "2026-12-06",
- "compiled": "8:01 AM ET",
- "day": "SUN DEC 6",
+ "date": "2026-12-07",
+ "compiled": "8:24 AM ET",
+ "day": "MON DEC 7",
  "items": [
   {
-   "title": "The Tools Change, the Craft Stays: Why Education Matters Now – and MZed’s Plans for 2027",
-   "url": "https://www.cined.com/the-tools-change-the-craft-stays-why-education-matters-now-and-mzeds-plans-for-2027/",
+   "title": "Phil Lord And Chris Miller On The Challenges Of Animating ‘Spider-Man: Beyond The Spider-Verse’ For IMAX As First Teaser Debuts Online",
+   "url": "https://www.cartoonbrew.com/feature-film/beyond-the-spider-verse-trailer-phil-lord-chris-miller-270179.html",
+   "source": "Cartoon Brew",
+   "category": "animation",
+   "prov": [],
+   "canada": false,
+   "date": "Dec 7"
+  },
+  {
+   "title": "SmallRig Cage Kit for FUJIFILM X-T6 Introduced – Three-Point Lock, HawkLock NATO Rails, Arca-Type Base",
+   "url": "https://www.cined.com/smallrig-cage-kit-for-fujifilm-x-t6-introduced-three-point-lock-hawklock-nato-rails-arca-type-base/",
    "source": "CineD",
    "category": "gear",
    "prov": [],
    "canada": false,
-   "date": "Dec 6"
+   "date": "Dec 7"
   },
   {
-   "title": "Comic casa: Brazilian artist Caio Cacau shows us his studio",
-   "url": "https://www.creativebloq.com/features/comic-casa-brazilian-artist-caio-cacau-opens-the-doors-to-his-studio",
-   "source": "Creative Bloq",
+   "title": "Lensrentals 2026: Canon RF passes Sony E-mount",
+   "url": "https://www.redsharknews.com/lensrentals-2026-canon-rf-sony-compact-cameras",
+   "source": "RedShark News",
+   "category": "story",
+   "prov": [],
+   "canada": false,
+   "date": "Dec 7"
+  },
+  {
+   "title": "INT DCP Baker v2 Released – Direct EXT3 Writing, Four Drives at Once, Intel Mac Support",
+   "url": "https://www.cined.com/int-dcp-baker-v2-released-direct-ext3-writing-four-drives-at-once-intel-mac-support/",
+   "source": "CineD",
    "category": "gear",
    "prov": [],
    "canada": false,
+   "date": "Dec 7"
+  },
+  {
+   "title": "(Not Boring) Camera: iPhone App of the Year 2026",
+   "url": "https://www.redsharknews.com/not-boring-camera-iphone-app-of-year-2026",
+   "source": "RedShark News",
+   "category": "gear",
+   "prov": [],
+   "canada": false,
+   "date": "Dec 7"
+  },
+  {
+   "title": "2027 Oscars Short Film Contenders: ‘When The Sea Was Calm’ Director Mamuka Tkeshelashvili (EXCLUSIVE ANIMATIC)",
+   "url": "https://www.cartoonbrew.com/awards/when-the-sea-was-calm-mamuka-tkeshelashvili-270159.html",
+   "source": "Cartoon Brew",
+   "category": "animation",
+   "prov": [],
+   "canada": false,
    "date": "Dec 6"
-  },
-  {
-   "title": "‘Canada’s Drag Race’ Season 7, Episode 3 power ranking: Waisting away",
-   "url": "https://xtramagazine.com/culture/canadas-drag-race-season-7-episode-3-power-ranking-286014",
-   "source": "Xtra Magazine",
-   "category": "story",
-   "prov": [],
-   "canada": true,
-   "date": "Dec 5"
-  },
-  {
-   "title": "Sterling K.Brown Joins Nicolas Cage in LONGLEGS 2 Filming in Vancouver",
-   "url": "https://hollywoodnorthbuzz.com/2026/12/sterling-k-brown-joins-nicolas-cage-in-longlegs-2-filming-in-vancouver.html",
-   "source": "Hollywood North Buzz",
-   "category": "canada",
-   "prov": [
-    "BC"
-   ],
-   "canada": true,
-   "date": "Dec 5"
-  },
-  {
-   "title": "BC-Filmed VIRGIN RIVER = Netflix’s Longest-Running Scripted Series With Season 9 Coming",
-   "url": "https://hollywoodnorthbuzz.com/2026/12/bc-filmed-virgin-river-netflixs-longest-running-original-scripted-series-with-season-9-coming.html",
-   "source": "Hollywood North Buzz",
-   "category": "canada",
-   "prov": [
-    "BC"
-   ],
-   "canada": true,
-   "date": "Dec 5"
-  },
-  {
-   "title": "PVC Blister Backing Film Market in Canada: Size, Trends and Forecast to 2035",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVmJqRmkyRzZuRkNnaUpYVFpPYXRuVGE3bHE3MUtUTTJ3dnJXaHNGOGlnM2hkRVVseVBWR3BXZ29NV3ZfUHVKMmJyS2NZVUVDVG5VNkIwVDNrUG1ZTVpCWFgzNmVBeFQ0U2k1OE1VY0t2Z01BdFoxLWRoZnJKVjE1MWdacU1XUGU0cWpRRUYzVlRwczhQWktLcnU1WlVWY3l6VnR2Ny0zTGxpbWpCNjR1TzV3?oc=5",
-   "source": "IndexBox",
-   "category": "business",
-   "prov": [],
-   "canada": true,
-   "date": "Dec 5"
   }
  ]
 }
