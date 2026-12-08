@@ -1,70 +1,4 @@
 {
- "2026-11-25": {
-  "date": "2026-11-25",
-  "compiled": "8:25 AM ET",
-  "day": "WED NOV 25",
-  "items": [
-   {
-    "title": "Weighing Ottawa’s $600-million alternative to the Netflix tax",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yejBZREkzajAzU184ZEx6SDdIOVBzdGpaeUkzZ3I4WGIwOGxmWW8zeDdDTmNwOHM1dlU2TEt6OTI4aXdQQTRYdElRMVJ5WEFEalZuM2dmMWdFR0JTV2VsU3cwZW4yTTh3S082TVBDak55QQ?oc=5",
-    "source": "Policy Options",
-    "category": "canada",
-    "prov": [
-     "ON"
-    ],
-    "canada": true,
-    "date": "Nov 25"
-   },
-   {
-    "title": "Radiodays North America returns to Departure Festival in May",
-    "url": "https://broadcastdialogue.com/radiodays-north-america-returns-to-departure-festival-in-may/",
-    "source": "Broadcast Dialogue",
-    "category": "canada",
-    "prov": [],
-    "canada": true,
-    "date": "Nov 25"
-   },
-   {
-    "title": "Inside Out’s Outbid fundraiser returns to Toronto in support of Queer filmmakers",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPUjhXX1E4ODRfSk96SFR6QXZycDk4RkZtcWdRLV95T0E0a3R1SVRqZ1d0Uzl1SXdQMEJDeUREOWM4bjJieEhacUsxdjFmRWhNVElMU3lESUZLalB3bTlKUDZubjUwaTNSd09HNVhwOGVucHFSMXpoOXBJdkxGUQ?oc=5",
-    "source": "NOW Toronto",
-    "category": "canada",
-    "prov": [
-     "ON"
-    ],
-    "canada": true,
-    "date": "Nov 25"
-   },
-   {
-    "title": "GUARDING STARS With Jared Padalecki & Leighton Meester Debuts as #1 Movie on Netflix",
-    "url": "https://hollywoodnorthbuzz.com/2026/11/guarding-stars-with-jared-padalecki-leighton-meester-debuts-as-1-movie-on-netflix.html",
-    "source": "Hollywood North Buzz",
-    "category": "canada",
-    "prov": [],
-    "canada": true,
-    "date": "Nov 24"
-   },
-   {
-    "title": "Writers Guild Report Shows Canadian Production Decline",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYXhjQzBzdGpoeU54bHphbk9YOF9uYmFiSl93a1FkYzZpTnhpRmNZUnhCRFdPMzlPeHlpMmFzUnB2OGlDR00xa1ZueU9JQlhNUmFKOG9pYlRhcDNTTmtEeENZci1oamR1TWtua1RYbnh2bm43RklCV2pGaFFTSkhlTWxqNXJQYWhuVUtCOXZKall4bjJsMUJpYzBVUktxZw?oc=5",
-    "source": "Wisevoter",
-    "category": "canada",
-    "prov": [],
-    "canada": true,
-    "date": "Nov 24"
-   },
-   {
-    "title": "Canadian TV content production in decline: WGC EDI report",
-    "url": "https://cartt.ca/canadian-tv-content-production-in-decline-wgc-edi-report/",
-    "source": "Cartt.ca",
-    "category": "canada",
-    "prov": [],
-    "canada": true,
-    "date": "Nov 24"
-   }
-  ],
-  "reconstructed": false
- },
  "2026-11-26": {
   "date": "2026-11-26",
   "compiled": "8:24 AM ET",
@@ -783,6 +717,68 @@
     "prov": [],
     "canada": true,
     "date": "Dec 5"
+   }
+  ],
+  "reconstructed": false
+ },
+ "2026-12-07": {
+  "date": "2026-12-07",
+  "compiled": "8:24 AM ET",
+  "day": "MON DEC 7",
+  "items": [
+   {
+    "title": "Phil Lord And Chris Miller On The Challenges Of Animating ‘Spider-Man: Beyond The Spider-Verse’ For IMAX As First Teaser Debuts Online",
+    "url": "https://www.cartoonbrew.com/feature-film/beyond-the-spider-verse-trailer-phil-lord-chris-miller-270179.html",
+    "source": "Cartoon Brew",
+    "category": "animation",
+    "prov": [],
+    "canada": false,
+    "date": "Dec 7"
+   },
+   {
+    "title": "SmallRig Cage Kit for FUJIFILM X-T6 Introduced – Three-Point Lock, HawkLock NATO Rails, Arca-Type Base",
+    "url": "https://www.cined.com/smallrig-cage-kit-for-fujifilm-x-t6-introduced-three-point-lock-hawklock-nato-rails-arca-type-base/",
+    "source": "CineD",
+    "category": "gear",
+    "prov": [],
+    "canada": false,
+    "date": "Dec 7"
+   },
+   {
+    "title": "Lensrentals 2026: Canon RF passes Sony E-mount",
+    "url": "https://www.redsharknews.com/lensrentals-2026-canon-rf-sony-compact-cameras",
+    "source": "RedShark News",
+    "category": "story",
+    "prov": [],
+    "canada": false,
+    "date": "Dec 7"
+   },
+   {
+    "title": "INT DCP Baker v2 Released – Direct EXT3 Writing, Four Drives at Once, Intel Mac Support",
+    "url": "https://www.cined.com/int-dcp-baker-v2-released-direct-ext3-writing-four-drives-at-once-intel-mac-support/",
+    "source": "CineD",
+    "category": "gear",
+    "prov": [],
+    "canada": false,
+    "date": "Dec 7"
+   },
+   {
+    "title": "(Not Boring) Camera: iPhone App of the Year 2026",
+    "url": "https://www.redsharknews.com/not-boring-camera-iphone-app-of-year-2026",
+    "source": "RedShark News",
+    "category": "gear",
+    "prov": [],
+    "canada": false,
+    "date": "Dec 7"
+   },
+   {
+    "title": "2027 Oscars Short Film Contenders: ‘When The Sea Was Calm’ Director Mamuka Tkeshelashvili (EXCLUSIVE ANIMATIC)",
+    "url": "https://www.cartoonbrew.com/awards/when-the-sea-was-calm-mamuka-tkeshelashvili-270159.html",
+    "source": "Cartoon Brew",
+    "category": "animation",
+    "prov": [],
+    "canada": false,
+    "date": "Dec 6"
    }
   ],
   "reconstructed": false
