@@ -40,7 +40,7 @@ SOURCE_EXCLUDE = {"StudioDaily", "Britannica", "Harvard Business Review", "Hones
 EXCLUDE_RE = re.compile(
     r"\b(adult (star|film|performer|entertainment)|porn\w*|onlyfans|xxx|radio stations?|earnings|tsx|nasdaq|stock\w*|shares|ammunition|air defen[cs]e|tariffs?|"
     r"auto industry|mortgage|real estate|hockey|nhl|wildfire|weather forecast|horoscope|crypto\w*|"
-    r"gold|silver|copper|lithium|mining|oil and gas|oil & gas|solar cell\w*|climate systems|stellantis|agnico|capital markets|royalties provides|"
+    r"gold|silver|copper|lithium|mining|oil and gas|oil & gas|oil|crude|petroleum|oil ?sands|opec|lng|natural gas|refiner(y|ies)|drilling|barrels?|cenovus|suncor|imperial oil|enbridge|tc energy|trans mountain|keystone xl|canadian natural resources|alvopetro|petro-?canada|husky energy|whitecap|tourmaline|arc resources|crescent point|veren|baytex|meg energy|parkland|pembina|solar cell\w*|climate systems|stellantis|agnico|capital markets|royalties provides|"
     r"robotics|ghg emissions|mega man|honest ?reporting|quebecor|telus|dill pickle|rushtok|gen z|crisis playbook|pr roundup|measuring clicks|"
     r"audi ceo|campus rituals|recruitment strategy|chatgpt ads|earphones|earpods|britannica|streetcar named desire|mass production|2nm|casting calls|twitter reviews|"
     r"british columbia film and television tax credit announcement|rachel bilson|scott foley|jingle bells|panchjanya|sanatan|instagram launches|film quote of the day|movies,? ranked|stars who almost|every movie that beat|worldbuilding|screenplay|anxiety draft|pro writers|movies that inspired|grand theft auto|gta vi)\b", re.I)
@@ -1138,7 +1138,7 @@ def get_roll(items, now):
         pass
     due = old is None or (et.hour >= ROLL_HOUR_ET and old.get("date") != today)
     if not due:
-        return old
+        return {**old, "items": [i for i in old.get("items", []) if not EXCLUDE_RE.search(i["title"])]}
     roll = {"date": today, "compiled": ("PREVIEW" if old is None else et.strftime("%-I:%M %p ET")), "day": et.strftime("%a %b %-d").upper(),
             "items": _pick_roll(items, now)}
     if os.environ.get("GITHUB_ACTIONS") or os.environ.get("ROLL_SAVE") or old is None:
@@ -1173,7 +1173,8 @@ def roll_history(items, now, today_date):
             changed = True
     if changed:
         _save_hist(h)
-    return {k: v for k, v in h.items() if k != today_date and k >= (et - timedelta(days=10)).date().isoformat()}
+    keep = {k: v for k, v in h.items() if k != today_date and k >= (et - timedelta(days=10)).date().isoformat()}
+    return {k: {**v, "items": [i for i in v["items"] if not EXCLUDE_RE.search(i["title"])]} for k, v in keep.items()}
 
 
 def history_html(items, now, today_date):
