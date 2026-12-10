@@ -533,6 +533,7 @@ def main():
     _logo = "data:image/jpeg;base64," + _b64.b64encode((ROOT / "art" / "cce-logo.jpg").read_bytes()).decode()
     (OUT / "editors.html").write_text(editors.render(_leaf, _fav, now.strftime("%Y-%m-%d"), cce_items, vpa_items, [i for i in items if i["category"] == "audio" and FILMAUDIO_RE.search(i["title"]) and not NOT_FILMAUDIO_RE.search(i["title"])][:8]).replace('src="cce-logo.jpg"', 'src="' + _logo + '"'), encoding="utf-8")
     shutil.copy(ROOT / "art" / "cce-logo.jpg", OUT / "cce-logo.jpg")
+    shutil.copy(ROOT / "art" / "ppc-share.png", OUT / "ppc-share.png")
     (OUT / "flag.svg").write_text((ROOT / "art" / "flag.svg").read_text())
     (OUT / "build.json").write_text(json.dumps({"built": now.isoformat()}))
     tok = (_cfg.get("analytics_token") or "").strip()
@@ -542,6 +543,10 @@ def main():
     for f in [x for x in OUT.glob("*.html") if x.name not in _inloop] + list(OUT.glob("originals/*.html")):
         t = style.link_people(cap_editor(nobreak(f.read_text(encoding="utf-8"))))
         _rel = f.relative_to(OUT).as_posix()
+        if "/" not in _rel and "members-" not in _rel and "og:image" not in t:
+            t = t.replace("</head>", '<meta property="og:image" content="' + SITE_URL + '/ppc-share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="627">'
+                          '<meta property="og:image:alt" content="Post Production Canada logo: a clapperboard with a maple leaf"><meta name="twitter:card" content="summary_large_image">'
+                          '<meta name="twitter:image" content="' + SITE_URL + '/ppc-share.png"></head>', 1)
         if _rel == "index.html":
             t = t.replace("</head>", NAV_CSS + "</head>", 1)
             t = add_mypage(t)
