@@ -70,10 +70,10 @@ EVENTS = [
      "Canadian Cinema Editors", "https://cceditors.ca/events", "Non-members welcome. RSVP on the CCE page. This social is no longer on the CCE listing, so confirm with CCE before you go."),
     ("Dec 6, 2026", "Halifax Holiday Social", "Antojo Tacos, 1667 Argyle St, Halifax",
      "Canadian Cinema Editors", "https://cceditors.ca/events", "Non-members welcome. RSVP on the CCE page. This social is no longer on the CCE listing, so confirm with CCE before you go."),
-    ("2027, early in the year (dates not confirmed)", "EditCon 2027, the 10th annual",
-     "Online, plus in-person events in several cities", "Canadian Cinema Editors",
+    ("Feb 4 to 7, 2027", "EditCon 2027, the 10th annual",
+     "Online, plus in-person panels in eight cities", "Canadian Cinema Editors",
      "https://cceditors.ca/sponsorship",
-     "A conference on the art of picture editing. The 2026 edition ran Feb 6 to 8 in Toronto, Montreal, Vancouver, Edmonton, Halifax and Winnipeg. Check the CCE site for 2027 dates."),
+     "A conference on the art of picture editing. The CCE says it will run 10 virtual panels and 10 in-person panels in Toronto, Montreal, Vancouver, Edmonton, Halifax, Winnipeg, Whitehorse and St. John's, plus two EditCon podcast episodes released to everyone on Jan 1 and Feb 1. We have not found 2027 ticket prices yet. In 2026, non-member tickets were $99."),
 ]
 
 # Extra action links on an event, keyed by its title: (label, url)
