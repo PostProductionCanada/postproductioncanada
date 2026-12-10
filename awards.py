@@ -98,6 +98,17 @@ def render(leaf, favicon, updated):
     wins = "".join('<h2>' + e(k) + '</h2>' + table(v) for k, v in WIN.items())
     body = (css + graphics.banner("THE CUT IS WHERE THE STORY IS MADE", "Editors are artists. These are the awards that say so.") + graphics.craft_cards()
             + '<h2>Open now: 2027 CCE Awards submissions</h2><div class="box"><p>The Canadian Cinema Editors say submissions for the 2027 CCE Awards open December 1, 2026 and close January 8, 2027, and that late entries cannot be accepted. Nominees will be announced April 12, 2027. The awards ceremony is May 20, 2027 at the Delta Hotel in Toronto. <a href="https://cceditors.ca/faqawards" target="_blank" rel="noopener">Source: CCE awards FAQ</a></p></div>'
+            + '<h2>Nominated now: Canadian animation at the 2027 Children\'s &amp; Family Emmys</h2><div class="box">'
+              '<p>The National Academy of Television Arts &amp; Sciences announced its nominees on December 8, 2026. The ceremony is March 23, 2027 in New York. '
+              'These are the animation nominations that credit studios based in Canada, as the Academy lists them:</p><ul>'
+              '<li><b>Outstanding Editing for a Preschool Animated Program:</b> "Go/Stop" from <i>Dr. Seuss\'s Red Fish, Blue Fish</i> (Netflix), credited to Brown Bag Films and Atomic Cartoons of Vancouver.</li>'
+              '<li><b>Outstanding Preschool Animated Series:</b> <i>Molly of Denali</i> (Atomic Cartoons, Vancouver), <i>Carl the Collector</i> (Yowza! Animation, Toronto) and <i>Rosie\'s Rules</i> (9 Story Media Group, Toronto, with Brown Bag Films).</li>'
+              '<li><b>Outstanding Directing for a Preschool Animated Series:</b> "I Am Grace Hopper" from <i>Xavier Riddle and the Secret Museum</i> (9 Story Media Group, Brown Bag Films).</li></ul>'
+              '<p class="note">Guru Studio (<i>E. B. White\'s Charlotte\'s Web</i>, children\'s or young teen animated series) and Mainframe Studios ("The Barbershop" from <i>Phoebe &amp; Jay</i>, directing) are also credited. We have not confirmed their bases on a primary page, so they are not counted above. We did not go through the sound and visual effects categories. '
+              'Sources: <a href="https://theemmys.tv/wp-content/uploads/2026/12/2026-CAFE-Nominees-v1.2.pdf" target="_blank" rel="noopener">the Academy\'s nominee list (PDF)</a>, '
+              '<a href="https://www.cartoonbrew.com/awards/2027-childrens-family-emmys-animation-nominees-270301.html" target="_blank" rel="noopener">Cartoon Brew</a>; studio locations: '
+              '<a href="https://en.wikipedia.org/wiki/Atomic_Cartoons" target="_blank" rel="noopener">Atomic Cartoons</a>, <a href="https://en.wikipedia.org/wiki/Yowza!_Animation" target="_blank" rel="noopener">Yowza! Animation</a>, '
+              '<a href="https://variety.com/2017/tv/global/mipcom-9-story-rebrands-toronto-animation-studio-brown-bag-films-1202590190" target="_blank" rel="noopener">9 Story Media Group (Variety)</a>.</p></div>'
             + '<h2>The awards that honour the craft</h2>' + shows
             + '<p class="note">We found no awards show that honours post supervisors specifically. If you know of one, send it and we will check it.</p>'
             + '<h2>Recent Canadian winners</h2><p class="note">Names are from the linked winner lists. A person’s IMDb link is shown only when we found the page and matched it to the credit. Otherwise it says so.</p>' + wins
