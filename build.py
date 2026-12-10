@@ -544,8 +544,8 @@ def main():
         t = style.link_people(cap_editor(nobreak(f.read_text(encoding="utf-8"))))
         _rel = f.relative_to(OUT).as_posix()
         if "/" not in _rel and "members-" not in _rel and "og:image" not in t:
-            t = t.replace("</head>", '<meta property="og:image" content="' + SITE_URL + '/ppc-share.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="627">'
-                          '<meta property="og:image:alt" content="Post Production Canada logo: a clapperboard with a maple leaf"><meta name="twitter:card" content="summary_large_image">'
+            t = t.replace("</head>", '<meta property="og:image" content="' + SITE_URL + '/ppc-share.png"><meta property="og:image:width" content="2000"><meta property="og:image:height" content="1045">'
+                          '<meta property="og:image:alt" content="Post Production Canada: Canada's film and television Post Production news, all in one place"><meta name="twitter:card" content="summary_large_image">'
                           '<meta name="twitter:image" content="' + SITE_URL + '/ppc-share.png"></head>', 1)
         if _rel == "index.html":
             t = t.replace("</head>", NAV_CSS + "</head>", 1)
