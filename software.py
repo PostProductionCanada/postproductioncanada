@@ -71,6 +71,11 @@ VFX = [
      "https://www.adobe.com/products/aftereffects.html", "Adobe", False),
 ]
 
+REVIEW = [
+    ("📡", "Louper", "A remote review and streaming service. Its Louper Transmit plugin streams from Premiere Pro or Avid Media Composer without leaving the edit software, and the Windows version is in beta as of Louper's December 2026 update. A 10-bit private beta streams 10-bit HDR and 5.1 or 7.1 surround sound to Louper's StreamConnect app on Mac and Apple TV, while browsers always get 8-bit SDR and stereo. Custom branding and StreamConnect are now included on the Studio plan at no extra cost. We have not tested it.",
+     "https://www.louper.io/blog/Louper-Update-Dec2026", "Louper: December 2026 update", False),
+]
+
 # Video shelf: (title as on YouTube, channel, kind, why it is here, url). Link cards only: no embeds, no thumbnails,
 # so a visitor's browser does not contact YouTube until they click. Added from titles and channel names; not every claim in a video is checked.
 VIDEOS = [
@@ -181,6 +186,7 @@ def render(leaf, favicon, updated):
             + ai_chart()
             + '<h2>🔊 Sound</h2>' + _row(SOUND)
             + '<h2>✨ Visual effects</h2><p class="note">🇨🇦 marks software with Canadian roots: Discreet Logic (Montréal), eyeon (Toronto), Side Effects (Toronto) and Alias (Toronto).</p>' + _row(VFX)
+            + '<h2>📡 Remote review and streaming</h2>' + _row(REVIEW)
             + '<h2>📺 Watch</h2><p class="note">Links open YouTube in a new tab. Nothing loads from YouTube until you click. Know a good video? Send it to postproductioncanada@gmail.com.</p>' + vids + videos.shelf()
             + '<h2>🇨🇦 Made in Canada</h2><div class="box"><ul>'
               '<li><b>Discreet Logic, Montréal, 1991.</b> Flame, Inferno and Smoke, later bought by Autodesk.</li>'
