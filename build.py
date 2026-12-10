@@ -545,7 +545,7 @@ def main():
         _rel = f.relative_to(OUT).as_posix()
         if "/" not in _rel and "members-" not in _rel and "og:image" not in t:
             t = t.replace("</head>", '<meta property="og:image" content="' + SITE_URL + '/ppc-share.png"><meta property="og:image:width" content="2000"><meta property="og:image:height" content="1045">'
-                          '<meta property="og:image:alt" content="Post Production Canada: Canada's film and television Post Production news, all in one place"><meta name="twitter:card" content="summary_large_image">'
+                          '<meta property="og:image:alt" content="Post Production Canada: Canadian film and television Post Production news, all in one place"><meta name="twitter:card" content="summary_large_image">'
                           '<meta name="twitter:image" content="' + SITE_URL + '/ppc-share.png"></head>', 1)
         if _rel == "index.html":
             t = t.replace("</head>", NAV_CSS + "</head>", 1)
