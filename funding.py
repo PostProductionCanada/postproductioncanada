@@ -24,6 +24,7 @@ CCC_RELEASE = ("https://www.canada.ca/en/canadian-heritage/news/2026/11/governme
                "to-support-artists-and-creators-foster-artistic-production-and-encourage-.html")
 CCC_GUIDE = "https://www.canada.ca/en/canadian-heritage/corporate/public-consultations/creative-credit/discussion-guide.html"
 MEDIAPOLICY_CCC = "https://mediapolicy.ca/2026/11/30/new-kid-on-the-block-the-canada-creative-credit/"
+US_DEADLINE = "https://deadline.com/2026/11/trump-says-working-on-legislation-bring-back-film-tv-us-1237235220/"
 CCC_PAGE = "https://www.canada.ca/en/canadian-heritage/corporate/public-consultations/creative-credit.html"
 BUDGET_CH4 = "https://budget.canada.ca/2026/report-rapport/chap4-en.html"
 PMD_FIN = "https://www.canada.ca/en/department-finance/news/2026/09/government-of-canada-introduces-new-productivity-mega-deduction-to-boost-canadas-advantage-as-the-most-competitive-g7-country-for-new-business-inve.html"
@@ -144,6 +145,7 @@ def us_credit_section():
         '<li><b>Visual Effects and post.</b> Productions that do not shoot 75% of their principal photography days in the U.S. get their own rules. Only pay for work performed in the U.S. counts, and at least 75% of the production\'s Visual Effects cost (or of its post cost) must be spent in the U.S. '
         'The bill defines post as editing, Foley, ADR, sound editing, scoring and music editing, credits, soundtrack production and dubbing. Visual Effects have their own rule.</li>'
         '<li><b>Where it stands.</b> The Hollywood Reporter says the bill had 86 House and 14 Senate co-sponsors when its Dec. 2 issue went to press, and still needs a legislative vehicle before Congress wraps up on Dec. 17 and 18. One advocate it quotes puts the odds of passing this year at 50%. (' + lk("The Hollywood Reporter", US_THR) + ')</li>'
+        '<li><b>What the President has said.</b> Deadline reports that President Trump posted that he is working on legislation to bring production back to the United States. It says the bill has bipartisan support but unclear prospects in the last weeks of this Congress, and that it would have to be reintroduced in the next one if it does not pass. Deadline also quotes him saying in January that he would put tariffs on movies made outside the country, "if they\'re made in Canada". We have not found a tariff in force. (' + lk("Deadline", US_DEADLINE) + ')</li>'
         '</ul>'
         '<div class="box warn"><h3>What is not settled for Canada</h3>'
         '<p>No source we read measures what this would mean for Canada. The Tax Policy Center says big productions are moving overseas, with places like Budapest, Prague and Vancouver standing in for American cities, and that the bill aims to bring them back. (' + lk("Tax Policy Center", US_TPC) + ') '
