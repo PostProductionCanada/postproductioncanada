@@ -36,7 +36,17 @@ SCREEN_RE = re.compile(
     r"cinematograph\w*|director\w*|actor\w*|actra|iatse|dgc|telefilm|cmf|netflix|disney|paramount|"
     r"documentar\w+|festival|tiff|box office|sound|audio|colou?r|davinci|avid|adobe|content|crew|"
     r"tax credit|soundstage|set|shoot\w*|casting|screenwrit\w+|writers?)\b", re.I)
-SOURCE_EXCLUDE = {"StudioDaily", "Britannica", "Harvard Business Review", "Honest Reporting Canada", "Moomoo", "Investing.com Canada", "Drive Tesla Canada", "autoevolution"}
+SOURCE_EXCLUDE = {"Facebook", "StudioDaily", "Britannica", "Harvard Business Review", "Honest Reporting Canada", "Moomoo", "Investing.com Canada", "Drive Tesla Canada", "autoevolution"}
+# Never use Facebook: no stories sourced from it and no facebook.com / fb links, anywhere on the site.
+FACEBOOK_RE = re.compile(r"(^|[/.@])(facebook\.com|fb\.com|fb\.watch|fb\.me)\b|^\s*facebook\b", re.I)
+
+
+def is_facebook(it):
+    """True for any story whose source or link is Facebook."""
+    return bool(FACEBOOK_RE.search(str(it.get("source", ""))) or FACEBOOK_RE.search(str(it.get("url", "")))
+                or str(it.get("source", "")).strip().lower() in ("facebook", "fb", "facebook watch"))
+
+
 EXCLUDE_RE = re.compile(
     r"\b(adult (star|film|performer|entertainment)|porn\w*|onlyfans|xxx|radio stations?|earnings|tsx|nasdaq|stock\w*|shares|ammunition|air defen[cs]e|tariffs?|"
     r"auto industry|mortgage|real estate|hockey|nhl|wildfire|weather forecast|horoscope|crypto\w*|"
@@ -332,7 +342,7 @@ def main():
             if (it["date"] < cutoff and not it.get("curated")) or it["date"] > now + timedelta(days=1):
                 continue
             blob = f"{it['title']} {it['excerpt']} {it['source']}"
-            if EXCLUDE_RE.search(it["title"]) or it["source"] in SOURCE_EXCLUDE:
+            if EXCLUDE_RE.search(it["title"]) or it["source"] in SOURCE_EXCLUDE or is_facebook(it):
                 continue
             if it["source"].startswith("Yahoo") and not CANADA_RE.search(it["title"] + " " + it["excerpt"]):
                 continue  # Yahoo only when a Canadian or the Canadian industry is involved
@@ -389,7 +399,7 @@ def main():
         _req = REQ_BY_SOURCE.get(a.get("source", ""))
         if _req and not all(re.search(pt, a["title"] + " " + a.get("excerpt", ""), re.I) for pt in _req):
             continue  # stories archived before a feed's film/TV filter was tightened drop out too
-        if (key in seen or EXCLUDE_RE.search(a["title"]) or a.get("source") in SOURCE_EXCLUDE
+        if (key in seen or EXCLUDE_RE.search(a["title"]) or a.get("source") in SOURCE_EXCLUDE or is_facebook(a)
                 or (str(a.get("source", "")).startswith("Yahoo") and not CANADA_RE.search(a["title"] + " " + a.get("excerpt", "")))):
             continue
         seen.add(key)
@@ -1143,7 +1153,7 @@ def get_roll(items, now):
         pass
     due = old is None or (et.hour >= ROLL_HOUR_ET and old.get("date") != today)
     if not due:
-        return {**old, "items": [i for i in old.get("items", []) if not EXCLUDE_RE.search(i["title"])]}
+        return {**old, "items": [i for i in old.get("items", []) if not EXCLUDE_RE.search(i["title"]) and not is_facebook(i)]}
     roll = {"date": today, "compiled": ("PREVIEW" if old is None else et.strftime("%-I:%M %p ET")), "day": et.strftime("%a %b %-d").upper(),
             "items": _pick_roll(items, now)}
     if os.environ.get("GITHUB_ACTIONS") or os.environ.get("ROLL_SAVE") or old is None:
@@ -1179,7 +1189,7 @@ def roll_history(items, now, today_date):
     if changed:
         _save_hist(h)
     keep = {k: v for k, v in h.items() if k != today_date and k >= (et - timedelta(days=10)).date().isoformat()}
-    return {k: {**v, "items": [i for i in v["items"] if not EXCLUDE_RE.search(i["title"])]} for k, v in keep.items()}
+    return {k: {**v, "items": [i for i in v["items"] if not EXCLUDE_RE.search(i["title"]) and not is_facebook(i)]} for k, v in keep.items()}
 
 
 _HICONS = [(r"\b(emmy|award|awards|nominat\w*|winners?|wins?|honou?rs?|prize)\b", "🏆"), (r"\b(netflix|streaming|disney|prime video|hulu|apple tv|crave)\b", "📺"),

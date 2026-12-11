@@ -17,7 +17,6 @@ PLAYBACK_OCT = "https://playbackonline.ca/2026/10/05/cmpa-expands-board-ahead-of
 GEIST_NOV = ("https://www.michaelgeist.ca/2026/11/back-of-the-napkin-cultural-policy-the-governments-600-million-streaming-plan-"
              "copies-the-crtc-decision-it-killed-at-more-than-double-the-cost")
 WIDC_PR = "https://gat.ca/portfolio/vancouver-filmmaker-yuqi-kang-wins-2026-widc-feature-film-award"
-TELEFILM_FB = "https://www.facebook.com/telefilmcanada"
 CMF_SITE = "https://cmf-fmc.ca/"
 TELEFILM_SITE = "https://telefilm.ca/en"
 CCC_RELEASE = ("https://www.canada.ca/en/canadian-heritage/news/2026/11/government-of-canada-launches-consultations-on-the-canada-creative-credit-"
@@ -90,7 +89,7 @@ def money_section():
         'Michael Geist wrote in November that the policy direction the Department of Justice told the court in July would be published in the Canada Gazette "in the coming weeks" had still not appeared. (' + lk("Michael Geist", GEIST_NOV) + ') '
         'As of December 4 we have not found a court decision or a published direction.</li>'
         '<li><b>What it means for post.</b> The backgrounder does not name post-production. Most of the money goes to funds that pay for production and promotion, so the effect on post work will depend on how each fund writes its new programs. We have not seen those details yet.</li>'
-        '<li><b>Telefilm.</b> Telefilm said on Nov 12 that its teams are mobilized to put the additional $68.5 million to work. (' + lk("Telefilm Canada on Facebook", TELEFILM_FB) + ') We will add details here once Telefilm publishes them.</li>'
+        '<li><b>Telefilm.</b> We have not found a Telefilm page that explains how it will use its share of the new money. We will add details here once Telefilm publishes them.</li>'
         '</ul></div>'
         '<h3>Where to watch for the programs</h3>'
         '<ul><li>' + lk("Canada Media Fund", CMF_SITE) + '</li><li>' + lk("Telefilm Canada", TELEFILM_SITE) + '</li></ul>'
@@ -185,7 +184,6 @@ def render(leaf, favicon, updated):
         '<li>' + lk("Should federal taxpayers subsidize Hollywood? (Tax Policy Center)", US_TPC) + '</li>'
         '<li>' + lk("Ottawa outlines details of $600M for CanCon (Canadian Press, via Yahoo)", CP_YAHOO) + '</li>'
         '<li>' + lk("Weighing Ottawa\'s $600-million alternative to the Netflix tax (Policy Options)", POLICY_OPTIONS) + '</li>'
-        '<li>' + lk("Telefilm Canada on Facebook", TELEFILM_FB) + '</li>'
         '<li>' + lk("Tax credits and incentives across Canada (CMPA)", sp.CMPA_HUB) + '</li>'
         '<li>' + lk("Incentives by province (filmincanada.com, an independent guide)", "https://filmincanada.com/incentives/manitoba") + '</li>'
         '<li>' + lk("Producing in Canada (Dentons)", "https://www.dentons.com/-/media/pdfs/guides-reports-and-whitepapers/producing-in-canada-guide.pdf") + '</li>'
