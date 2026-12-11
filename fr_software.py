@@ -27,7 +27,7 @@ PAIRS = [
     ("Avid: what's new →", "Avid : nouveautés →"),
     ("Premiere 27.0 arrived Nov 10, 2026.", "Premiere 27.0 est arrivé le 10 novembre 2026. Color Mode est un nouvel espace d'étalonnage placé à côté du montage, et le panneau Lumetri Color est retiré."),
     ("Adobe: what's new →", "Adobe : nouveautés →"),
-    ("Resolve 21 went final in June 2026", "Resolve 21 est sorti en version finale en juin 2026, avec la page Photo, de nouveaux outils d'IA et des pistes de dossier dans Fairlight. La version gratuite est un logiciel de montage complet; Studio est une licence unique de 295 $ US."),
+    ("Resolve 21 went final in June 2026", "Resolve 21 est sorti en version finale en juin 2026, avec la page Photo, de nouveaux outils d'IA et des pistes de dossier dans Fairlight. La version gratuite est un logiciel de montage complet; Studio est une licence unique de 295 $ US. Resolve 21.2 ajoute la prise en charge des LUT Gen 6 de Blackmagic et des nouveaux écrans PROLED XDR du MacBook Pro, plus plus de 25 correctifs; Studio 21.2 améliore les outils d'assistant IA."),
     ("Now part of Apple Creator Studio", "Maintenant inclus dans Apple Creator Studio (12,99 $ par mois, depuis le 28 janvier 2026), et toujours vendu en achat unique à 299,99 $. En octobre 2026, des outils d'IA et des outils multiapplications se sont ajoutés."),
     ("Owned by LWKS Software", "Appartient à LWKS Software depuis septembre 2020. Versions gratuite, Create et Pro; la version 2025.1 était une mise à jour majeure. Créé au Royaume-Uni en 1989."),
     ("🤖 AI in the main editors", "🤖 L'IA dans les principaux logiciels de montage"),

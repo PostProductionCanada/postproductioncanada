@@ -37,7 +37,7 @@ PICTURE = [
      "https://www.avid.com/resource-center/whats-new-avid-media-composer-2026-8", "Avid: what's new", False),
     ("🅿️", "Adobe Premiere", "Premiere 27.0 arrived Nov 10, 2026. Color Mode is a new grading workspace next to the edit, and the Lumetri Color panel is retired.",
      "https://helpx.adobe.com/premiere/desktop/whats-new/whats-new.html", "Adobe: what's new", False),
-    ("🟦", "DaVinci Resolve", "Resolve 21 went final in June 2026, with the Photo page, new AI tools and Fairlight folder tracks. The free version is a full editor; Studio is a one-time $295 US licence.",
+    ("🟦", "DaVinci Resolve", "Resolve 21 went final in June 2026, with the Photo page, new AI tools and Fairlight folder tracks. The free version is a full editor; Studio is a one-time $295 US licence. Resolve 21.2 adds support for Blackmagic Gen 6 LUTs and the new MacBook Pro PROLED XDR displays, plus more than 25 fixes; Studio 21.2 improves the AI assistant tools.",
      "https://www.blackmagicdesign.com/products/davinciresolve", "Blackmagic Design", False),
     ("🍎", "Final Cut Pro", "Now part of Apple Creator Studio ($12.99 a month, from Jan 28, 2026), and still sold once for $299.99. October 2026 added AI and cross-app tools.",
      "https://www.apple.com/final-cut-pro", "Apple", False),
