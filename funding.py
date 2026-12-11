@@ -23,6 +23,7 @@ TELEFILM_SITE = "https://telefilm.ca/en"
 CCC_RELEASE = ("https://www.canada.ca/en/canadian-heritage/news/2026/11/government-of-canada-launches-consultations-on-the-canada-creative-credit-"
                "to-support-artists-and-creators-foster-artistic-production-and-encourage-.html")
 CCC_GUIDE = "https://www.canada.ca/en/canadian-heritage/corporate/public-consultations/creative-credit/discussion-guide.html"
+MEDIAPOLICY_CCC = "https://mediapolicy.ca/2026/11/30/new-kid-on-the-block-the-canada-creative-credit/"
 CCC_PAGE = "https://www.canada.ca/en/canadian-heritage/corporate/public-consultations/creative-credit.html"
 BUDGET_CH4 = "https://budget.canada.ca/2026/report-rapport/chap4-en.html"
 PMD_FIN = "https://www.canada.ca/en/department-finance/news/2026/09/government-of-canada-introduces-new-productivity-mega-deduction-to-boost-canadas-advantage-as-the-most-competitive-g7-country-for-new-business-inve.html"
@@ -107,6 +108,7 @@ def creative_credit_section():
         'Artists, organizations representing artists and the Canadian public are invited to take part. (' + lk("Canadian Heritage news release", CCC_RELEASE) + ') '
         + lk("Consultation page", CCC_PAGE) + '</li>'
         '<li><b>Employed artists.</b> The same news release lists removing the $1,000 cap on deductible work expenses for employed artists among Budget 2026\'s measures.</li>'
+        '<li><b>How it compares.</b> Howard Law, a retired Unifor media-sector director, writes that Québec has had an artist tax deduction for copyright income for fifty years, and that its law names the making of films, sound recording and dubbing among the covered fields. Ireland exempts artist earnings up to €50,000 but limits it to writers, composers and fine-arts creators judged on artistic merit; the Canadian proposal has no merit test so far. He also says the tax savings would max out at about $4,000 per artist. This is commentary, not a government estimate. (' + lk("MediaPolicy.ca, Nov 30", MEDIAPOLICY_CCC) + ')</li>'
         '</ul>'
         '<div class="box warn"><h3>What is not settled for post</h3>'
         '<p>The government has not said which kinds of work will count. The budget wording is "net business income", which is self-employed income, and how "original and creative artistic works" will be defined is open: '
