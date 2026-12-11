@@ -43,7 +43,7 @@ DATA = {
         U("ACFC West, Local 2020 Unifor", "A technical film union recognized by the BC Labour Board, with Editing among its departments. Supplies crew for smaller-budget features and movies of the week.", "https://www.acfcwest.com/about-us"),
         U("DGC British Columbia", "Covers directors, assistant directors, production and location managers and PAs. Editors are not on that list.", CP)],
         "post": [U("Vancouver Post Alliance", "Non-profit association for BC's post-production industry.", "https://vancouverpostalliance.com/"),
-                 U("LOOK 891", "IATSE 891's showcase of its picture and sound editors.", "https://damngoodeditors.com")],
+                 U("LOOK 891", "IATSE 891's showcase of its members, with sections for its costume, editing and production design departments. It is meant for producers looking to hire.", "https://look891.com")],
         "read": [("Local 891 Editor Gary Lam Talks Career and Pride in His Asian Heritage", "IATSE", "2021-05-27",
                   "https://iatse.net/local-891-editor-gary-lam-talks-career-and-pride-in-his-asian-heritage",
                   "A profile of a Local 891 first assistant editor who co-chairs its Editing Department and sits on its negotiating committee."),
