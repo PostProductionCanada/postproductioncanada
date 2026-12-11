@@ -58,7 +58,7 @@ EXACT = {
     "🛡️ DGC Member": "🛡️ Membre de la DGC", "✂️ CCE Member": "✂️ Membre du CCE",
     "💼 Business, Unions & Guilds": "💼 Affaires, syndicats et guildes", "🛠️ AI Tools, Workflows & Vibe Cutting": "🛠️ Outils d'IA, flux de travail et Vibe Cutting", "🎞️ AI Films & Festivals": "🎞️ Films et festivals d'IA", "🎭 AI, Actors & Rights": "🎭 IA, acteurs et droits", "🏢 AI & the Business": "🏢 L'IA et l'industrie", "🤖 AI": "🤖 IA", "🍿 Love of Movies": "🍿 Amour du cinéma", "🌱 Green & Sustainability": "🌱 Écologie et durabilité", "🔊 Sound Design": "🔊 Conception sonore",
     "💼 Business & Unions": "💼 Affaires et syndicats", "🤖 AI Filmmaking": "🤖 Cinéma et IA", "⚖️ Status of the Artist": "⚖️ Statut de l'artiste",
-    "©️ Copyright & Legal": "©️ Droit d'auteur et juridique", "💡 Tips & Tricks": "💡 Trucs et astuces", "📍 All provinces": "📍 Toutes les provinces",
+    "©️ Copyright & Legal": "©️ Droit d'auteur et juridique", "💡 Tips & Tricks": "💡 Trucs et astuces", "📍 All provinces": "📍 Toutes les provinces", "✕ Show all provinces": "✕ Afficher toutes les provinces", "More topics ▾": "Plus de thèmes ▾",
     "⭐ Our Picks": "⭐ Nos choix",
     "📢 Latest from the CMPA": "📢 Dernières nouvelles de la CMPA", "💼 Industry voices on LinkedIn": "💼 Voix de l'industrie sur LinkedIn", "🎛️ Latest from Avid": "🎛️ Dernières nouvelles d'Avid",
     "Nothing matches that. Try a different filter or search.": "Aucun résultat. Essayez un autre filtre ou une autre recherche.",

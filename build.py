@@ -959,7 +959,7 @@ def card(i):
         chip += '<span class="chip c-gear">🎥 Gear</span>'
     chip += _tc
     for k in i["prov"]:
-        chip += f'<span class="chip c-prov">📍 {k}</span>'
+        chip += f'<span class="chip c-prov pvbtn" role="button" tabindex="0" data-pv="{k}" title="Show more stories from {esc(PROV_LABEL.get(k, k))}">📍 {k}</span>'
     ex = f'<p class="ex">{esc(i["excerpt"])}</p>' if i["excerpt"] else ""
     _wy = WHY.get(i["title"])
     if _wy:
@@ -1182,6 +1182,22 @@ def roll_history(items, now, today_date):
     return {k: {**v, "items": [i for i in v["items"] if not EXCLUDE_RE.search(i["title"])]} for k, v in keep.items()}
 
 
+_HICONS = [(r"\b(emmy|award|awards|nominat\w*|winners?|wins?|honou?rs?|prize)\b", "🏆"), (r"\b(netflix|streaming|disney|prime video|hulu|apple tv|crave)\b", "📺"),
+           (r"\b(tax credit|funding|fund|grant|telefilm|budget|cmf|incentive)\b", "💰"), (r"\b(union|guild|iatse|dgc|acfc|ubcp|actra|strike|bargaining)\b", "🤝"),
+           (r"\b(ai|artificial intelligence|generative|sora|veo|runway|firefly)\b", "🤖"), (r"\b(vfx|visual effects|animation|animated|animator|compositing)\b", "✨"),
+           (r"\b(sound|audio|music|score|composer|mix|podcast)\b", "🎧"), (r"\b(camera|lens|arri|red|sony|blackmagic|cinematograph\w*)\b", "🎥"),
+           (r"\b(resolve|avid|premiere|davinci|software|update|release)\b", "💻"), (r"\b(festival|tiff|sundance|cannes|call for entries|submissions?)\b", "🎪"),
+           (r"\b(edit\w*|cut|cutting|post[- ]production)\b", "✂️"), (r"\b(documentary|doc)\b", "🎞️"), (r"\b(acquires?|buys?|merger|studio|bankruptcy|layoffs?)\b", "🏢")]
+
+
+def _hicon(x):
+    t = x.get("title", "").lower()
+    for rx, ic in _HICONS:
+        if re.search(rx, t):
+            return ic
+    return "🇨🇦" if x.get("canada") else CATS.get(x.get("category", ""), ("📰",))[0]
+
+
 def history_html(items, now, today_date):
     h = roll_history(items, now, today_date)
     if not h:
@@ -1198,7 +1214,12 @@ def history_html(items, now, today_date):
             _rc = reel_chips(s["title"], s["url"], s.get("category", ""), "", s.get("source", ""))
             rows += (f'<li><span class="hno">{MINIREEL} REEL {n}</span> {leaf}<a href="{esc(s["url"])}" target="_blank" rel="noopener">{esc(s["title"])}</a> '
                      f'<span class="hsrc">{esc(s["source"])} · {esc(s["date"])}</span><div class="hchips">{_rc}{pins}</div>{why}</li>')
-        days += f'<details class="hday"><summary>{esc(r["day"])}</summary><ol>{rows}</ol></details>'
+        _ic = "".join(_hicon(x) for x in r["items"])
+        _lead = r["items"][0]["title"] if r["items"] else ""
+        _lead = (_lead[:78].rsplit(" ", 1)[0] + "…") if len(_lead) > 80 else _lead
+        _more = f' <span class="hmore">+{len(r["items"]) - 1}</span>' if len(r["items"]) > 1 else ""
+        days += (f'<details class="hday"><summary><span class="hdate">{esc(r["day"])}</span><span class="hicons" aria-hidden="true">{_ic}</span>'
+                 f'<span class="hlead">{esc(_lead)}{_more}</span></summary><ol>{rows}</ol></details>')
     recon = any(v.get("reconstructed") for v in h.values())
     note = ('<p class="hnote">Days marked here before the roll began saving itself were rebuilt from our story archive, so they may differ slightly from what ran that morning.</p>' if recon else "")
     return ('<section class="rollhist" aria-label="Past ten days of the Morning Roll"><div class="wrap"><h2>📼 Past 10 days of the Morning Roll</h2>'
@@ -1350,7 +1371,8 @@ def render(items, sources, now):
               for k in ["all"] + list(CATS)}
     updated = now.strftime("%Y-%m-%d %H:%M UTC")
     tabs = [("all", "📰 All")] + [(k, f"{e} {l}") for k, (e, l) in CATS.items() if k not in ("ai","guilds","vibe")]
-    tabhtml = "".join(f'<button class="tab{" on" if k=="all" else ""}" data-f="{k}">{l} <i>{counts[k]}</i></button>' for k, l in tabs)
+    _PRIMARY = ("all", "canada", "editing", "vfx", "animation", "gear", "business", "aigen")
+    tabhtml = "".join(f'<button class="tab{" on" if k=="all" else ""}{"" if k in _PRIMARY else " more"}" data-f="{k}">{l} <i>{counts[k]}</i></button>' for k, l in tabs)
     popts = "".join(f'<option value="{k}">{PROV_LABEL[k]} ({sum(1 for i in items if k in i["prov"])})</option>' for k in PROV_LABEL)
     cfg = json.loads((ROOT / "site.json").read_text())
     sub, subbtn = "", ""
@@ -1452,7 +1474,7 @@ header{border-bottom:1px solid var(--line)}
 .bar{position:static;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
 .bar .wrap{display:flex;flex-direction:column;gap:10px}
 .tabs{display:flex;flex-wrap:wrap;gap:8px}
-@media (min-width:900px){.bar{position:sticky;top:0}}.tabs{overflow:visible}@media (max-width:899px){.tabs.fold:not(.open){max-height:88px;overflow:hidden}}.tabmore{display:none;align-self:flex-start;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:13px;cursor:pointer}@media (max-width:899px){.tabmore{display:inline-block}}.tab[data-f="all"]{font-weight:700;border-width:2px}
+@media (min-width:900px){.bar{position:sticky;top:0}}.tabs{overflow:visible}@media (max-width:899px){.tabs.fold:not(.open){max-height:88px;overflow:hidden}}.tabmore{display:none;align-self:flex-start;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:6px 14px;font-size:13px;cursor:pointer}.tabmore{display:inline-block}.tabs:not(.open) .tab.more{display:none}.tabs:not(.open) .tab.more.on{display:block}.tab[data-f="all"]{font-weight:700;border-width:2px}
 .tab{white-space:nowrap;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer}
 .tab i{font-style:normal;color:var(--mute);margin-left:4px;font-size:12px}
 .tab.on{background:#1f6bff;color:#fff;border-color:#1f6bff;box-shadow:0 0 0 2px rgba(31,107,255,.25)}
@@ -1465,7 +1487,7 @@ header{border-bottom:1px solid var(--line)}
 .layout .tabs{flex-direction:column;flex-wrap:nowrap;gap:5px}
 .layout .tab{width:100%;text-align:left;white-space:normal;border-radius:12px;padding:8px 12px;font-size:13.5px;line-height:1.3}
 .layout .tab i{float:right;margin-left:8px}
-.layout #prov,.layout #q{width:100%}.layout #q{order:-2}.layout #prov{order:-1}
+.layout #q{width:100%}.layout #q{order:-2}.layout #pvbar{order:-1;width:100%}
 .layout>.rcol{grid-column:2;min-width:0}
 .layout>.rcol main .wrap{max-width:none;padding:0}
 .layout>.rcol .subbox{border-radius:14px;margin:20px 0 0;padding:20px}
@@ -1496,7 +1518,7 @@ main{padding:20px 0 40px}
 .chip.c-cce{background:#fff url({{CCELOGO}}) center/contain no-repeat;border:1px solid var(--line);width:104px;height:28px;padding:0;color:transparent;overflow:hidden}
 .chip.c-topic{--c:var(--mute);font-weight:600}.chip.c-love{--c:#d4691a;font-weight:700}.chip.c-lgbtq{--c:#8a4fe0;font-weight:700}.tab.sub{display:none;font-size:.92em;border-style:dashed}body.aisub .tab.sub{display:inline-block}.chip.c-dgc{--c:#b3202a}.chip.c-fest{--c:#e8730c;font-weight:700}.chip.c-iatse{--c:#a35a00}.chip.c-animation{--c:#e4572e}.k-animation{--c:#e4572e}.chip.c-vp{--c:#7a5af8}.k-vp{--c:#7a5af8}.c-newchip{background:#00c853!important;color:#04200f!important;border-color:#00c853!important;font-weight:900!important;letter-spacing:.06em;animation:newflash 1.3s ease-in-out infinite}@keyframes newflash{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(0,200,83,.75)}50%{opacity:.7;box-shadow:0 0 10px 3px rgba(0,200,83,.65)}}@media (prefers-reduced-motion:reduce){.c-newchip{animation:none}}.k-editing,.chip.c-editing{--c:var(--red)}.k-story,.chip.c-story{--c:#d4691a}.k-soundedit,.chip.c-soundedit{--c:#2f7de1}.chip.c-tips{--c:#1a9d5a}.chip.c-green{--c:#2e8b3d;font-weight:700}.chip.c-cmpa{--c:#b3202a;font-weight:700}.chip.c-avid{--c:#7a5af8;font-weight:700}.chip.c-resolve{--c:#e4572e;font-weight:700}.chip.c-premiere{--c:#9999ff;font-weight:700}.chip.c-sdesign{--c:#2f7de1;font-weight:700}.k-tips{--c:#1a9d5a}.chip.c-legal{--c:#b8860b}.k-legal{--c:#b8860b}.chip.c-vibe{--c:#8a4fe0}.k-vibe{--c:#8a4fe0}
 .chip.c-ai{--c:#0e8fb0}.k-ai{--c:#0e8fb0}.chip.c-status{--c:#8a4fe0}.chip.c-prov{--c:var(--mute);font-weight:600}.k-status{--c:#8a4fe0}
-#prov{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:10px;padding:9px 12px;font-size:14px}
+.pvbtn{cursor:pointer}.pvbtn:hover,.pvbtn:focus-visible{outline:2px solid currentColor;outline-offset:1px}.pvbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:10px;padding:8px 12px;font-size:14px;font-weight:600}.pvbar[hidden]{display:none}.pvbar button{border:1px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:3px 11px;font-size:13px;cursor:pointer}
 .chips{flex-wrap:wrap}
 .herogrid{display:grid;grid-template-columns:1.25fr .75fr;gap:28px;align-items:center}.heroart{width:100%;height:auto;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
 @media (max-width:760px){.herogrid{grid-template-columns:1fr}.heroart{max-width:380px}}
@@ -1526,7 +1548,7 @@ main{padding:20px 0 40px}
 .rctl{margin-top:8px;color:#8f96a3;font-size:12.5px}.rctl .btn{background:#1e2127;color:#eceae4;border-color:#30343c;font-size:12px;padding:3px 10px;cursor:pointer}
 .takes{margin-top:14px;background:#1e2127;border:1px solid #30343c;border-radius:10px;padding:10px 16px;color:#eceae4}.takes h3{margin:2px 0 6px;font-size:16px}.takes ul{margin:0 0 6px;padding-left:20px}.takes p{margin:0;color:#8f96a3;font-size:12.5px}
 .fgist{color:#fff1c2;font-size:14px;line-height:1.45;background:#33290a;border-left:4px solid #ffcc33;border-radius:4px;padding:8px 10px}.fgist b{color:#ffcc33}.fgist a{color:#ffd980;text-decoration:underline}.mreel{vertical-align:-4px;margin-right:4px}.fang{font-size:12.5px;color:#ffb347;font-weight:600}.fno{font:700 11px ui-monospace,Menlo,monospace;color:#ffb000;letter-spacing:.15em}
-.rollhist{background:#14161a;color:#eceae4;padding:6px 0 22px}.rollhist h2{margin:14px 0 6px;font-size:18px}.hnote{color:#8f96a3;font-size:12.5px;margin:4px 0 10px}.hday{background:#1e2127;border:1px solid #30343c;border-radius:8px;margin:6px 0;padding:8px 14px}.hday summary{cursor:pointer;font:700 13px ui-monospace,Menlo,monospace;color:#ffb000;letter-spacing:.12em}.hday ol{margin:10px 0 4px;padding-left:0;list-style:none}.hday li{padding:7px 0;border-top:1px solid #30343c;font-size:14px;line-height:1.4}.hday li a{color:#fff;font-weight:600}.hno{font:700 11px ui-monospace,Menlo,monospace;color:#ffb000;letter-spacing:.12em;margin-right:6px}.hsrc{color:#8f96a3;font-size:12px}.hwhy{background:#33290a;border-left:4px solid #ffcc33;border-radius:4px;padding:6px 10px;margin-top:6px;color:#fff1c2;font-size:13.5px}.hwhy b{color:#ffcc33}.fmeta{font-size:13px}.rchip{display:inline-block;background:#2a2e36;color:#eceae4;border-radius:999px;padding:1px 8px;font-size:11.5px;margin:0 4px 4px 0}.hchips{margin-top:4px}.rpin{background:#2a2e36;border-radius:999px;padding:1px 8px;font-size:11.5px;margin-left:4px}
+.rollhist{background:#14161a;color:#eceae4;padding:6px 0 22px}.rollhist h2{margin:14px 0 6px;font-size:18px}.hnote{color:#8f96a3;font-size:12.5px;margin:4px 0 10px}.hday{background:#1e2127;border:1px solid #30343c;border-radius:8px;margin:6px 0;padding:8px 14px}.hday summary{cursor:pointer;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;font:700 13px ui-monospace,Menlo,monospace;color:#ffb000;letter-spacing:.12em}.hday .hdate{min-width:7.5em}.hday .hicons{letter-spacing:.18em;font-size:15px}.hday .hlead{flex:1 1 16em;min-width:0;font:600 13.5px -apple-system,'Helvetica Neue',Arial,sans-serif;letter-spacing:0;color:#eceae4}.hday .hmore{color:#8f96a3;font-size:12px;font-weight:500}.hday ol{margin:10px 0 4px;padding-left:0;list-style:none}.hday li{padding:7px 0;border-top:1px solid #30343c;font-size:14px;line-height:1.4}.hday li a{color:#fff;font-weight:600}.hno{font:700 11px ui-monospace,Menlo,monospace;color:#ffb000;letter-spacing:.12em;margin-right:6px}.hsrc{color:#8f96a3;font-size:12px}.hwhy{background:#33290a;border-left:4px solid #ffcc33;border-radius:4px;padding:6px 10px;margin-top:6px;color:#fff1c2;font-size:13.5px}.hwhy b{color:#ffcc33}.fmeta{font-size:13px}.rchip{display:inline-block;background:#2a2e36;color:#eceae4;border-radius:999px;padding:1px 8px;font-size:11.5px;margin:0 4px 4px 0}.hchips{margin-top:4px}.rpin{background:#2a2e36;border-radius:999px;padding:1px 8px;font-size:11.5px;margin-left:4px}
 .ftitle{color:#fff;font-weight:700;font-size:17px;line-height:1.3;text-decoration:none}.coffee{font-size:48px;line-height:1;width:64px;text-align:center;flex:none}.ftitle:hover{text-decoration:underline}
 .fsrc{color:#8f96a3;font-size:12px}.fmore{color:#ff8a7f;font-size:13px;margin-top:auto;text-decoration:none}
 .newsword{display:inline-block;background:var(--red);color:#fff;padding:0 .3em;margin:.12em 0;border-radius:3px;font-weight:900;letter-spacing:.05em;transform:rotate(-2deg);box-shadow:3px 3px 0 var(--ink)}
@@ -1598,9 +1620,9 @@ footer p{margin:0 0 8px;max-width:60em}
 
 <div class="layout">
 <div class="bar"><div class="wrap">
-  <div class="tabs fold" id="tabs">{{TABS}}</div><button class="tabmore" id="tabmore" type="button" aria-expanded="false" aria-controls="tabs">All topics ▾</button>
+  <div class="tabs fold" id="tabs">{{TABS}}</div><button class="tabmore" id="tabmore" type="button" aria-expanded="false" aria-controls="tabs">More topics ▾</button>
   <input id="q" type="search" placeholder="Search headlines — Resolve, Avid, Telefilm, Vancouver, tax credit…" aria-label="Search stories">
-  <select id="prov" aria-label="Filter by province"><option value="">📍 All provinces</option>{{PROVOPTS}}</select>
+  <div id="pvbar" class="pvbar" hidden><span id="pvlabel"></span><button id="pvclear" type="button">✕ Show all provinces</button></div>
 </div></div>
 <div class="rcol">
 {{SUBSCRIBE}}
@@ -1659,25 +1681,30 @@ footer p{margin:0 0 8px;max-width:60em}
 <script>
 (function(){
   var loopOn=!matchMedia('(prefers-reduced-motion:reduce)').matches,tcs=document.getElementById('tabs');
-  var tm=document.getElementById('tabmore');if(tm)tm.addEventListener('click',function(){var o=tcs.classList.toggle('open');tm.textContent=o?'Hide topics ▴':'All topics ▾';tm.setAttribute('aria-expanded',o)});
-  var tabs=document.querySelectorAll('.tab'),cards=[].slice.call(document.querySelectorAll('.card,.pick[data-cats]')),q=document.getElementById('q'),pv=document.getElementById('prov'),empty=document.getElementById('empty'),f='all';
+  var tm=document.getElementById('tabmore');if(tm)tm.addEventListener('click',function(){var o=tcs.classList.toggle('open');tm.textContent=o?'Fewer topics ▴':'More topics ▾';tm.setAttribute('aria-expanded',o)});
+  var tabs=document.querySelectorAll('.tab'),cards=[].slice.call(document.querySelectorAll('.card,.pick[data-cats]')),q=document.getElementById('q'),pvv='',pvl=document.getElementById('pvlabel'),pvb=document.getElementById('pvbar'),empty=document.getElementById('empty'),f='all';
   function apply(){
     var s=q.value.toLowerCase().trim(),n=0;
     cards.forEach(function(c){
-      var ok=(f==='all'||c.dataset.cats.split(' ').indexOf(f)>-1)&&(!s||c.dataset.t.indexOf(s)>-1)&&(!pv.value||c.dataset.prov.split(' ').indexOf(pv.value)>-1);
+      var ok=(f==='all'||c.dataset.cats.split(' ').indexOf(f)>-1)&&(!s||c.dataset.t.indexOf(s)>-1)&&(!pvv||c.dataset.prov.split(' ').indexOf(pvv)>-1);
       c.style.display=ok?'':'none'; if(ok)n++;
     });
     empty.style.display=n?'none':'block';
   }
 
   tabs.forEach(function(t){t.addEventListener('click',function(ev){
-    tabs.forEach(function(x){x.classList.toggle('on',x.dataset.f===t.dataset.f)});f=t.dataset.f;apply();if(tm&&tcs.classList.contains('open')&&ev.isTrusted){tcs.classList.remove('open');tm.textContent='All topics ▾';tm.setAttribute('aria-expanded','false')}try{history.replaceState(null,'',f==='all'?location.pathname:'#'+f)}catch(e){}
+    tabs.forEach(function(x){x.classList.toggle('on',x.dataset.f===t.dataset.f)});f=t.dataset.f;apply();if(tm&&tcs.classList.contains('open')&&ev.isTrusted){tcs.classList.remove('open');tm.textContent='More topics ▾';tm.setAttribute('aria-expanded','false')}try{history.replaceState(null,'',f==='all'?location.pathname:'#'+f)}catch(e){}
     
     var emp=document.getElementById('empty');if(f==='status'&&emp.style.display==='block'){emp.innerHTML='No stories on this right now. Our <a href="status-of-the-artist.html">Status of the Artist page</a> explains the law, who is certified and what we could not confirm.'}else{emp.textContent='Nothing matches that. Try a different filter or search.'}
     if(ev.isTrusted){var fc=cards.filter(function(c){return c.style.display!=='none'})[0]||emp,bar=document.querySelector('.bar'),y=fc.getBoundingClientRect().top+window.pageYOffset-(bar?bar.offsetHeight:0)-10;
       window.scrollTo({top:Math.max(0,y),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
   })});
-  q.addEventListener('input',apply);pv.addEventListener('change',apply);var h0=location.hash.slice(1);if(h0)tabs.forEach(function(t){if(t.dataset.f===h0)t.click()});
+  var PVN={BC:'British Columbia',AB:'Alberta',SK:'Saskatchewan',MB:'Manitoba',ON:'Ontario',QC:'Québec',ATL:'Atlantic Canada',TERR:'Territories'};
+  function setPv(k,scroll){pvv=k||'';if(pvb){pvb.hidden=!pvv;if(pvl)pvl.textContent=pvv?'📍 Showing stories from '+(PVN[pvv]||pvv):''}apply();if(pvv&&scroll){var bar=document.querySelector('.bar');window.scrollTo({top:Math.max(0,document.getElementById('grid').getBoundingClientRect().top+window.pageYOffset-(bar?bar.offsetHeight:0)-10),behavior:'smooth'})}}
+  document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.pvbtn');if(b){e.preventDefault();setPv(b.dataset.pv,true)}});
+  document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('pvbtn')){e.preventDefault();setPv(e.target.dataset.pv,true)}});
+  var pc=document.getElementById('pvclear');if(pc)pc.addEventListener('click',function(){setPv('')});
+  q.addEventListener('input',apply);var h0=location.hash.slice(1);if(h0)tabs.forEach(function(t){if(t.dataset.f===h0){if(t.classList.contains('more')&&tm){tcs.classList.add('open');tm.textContent='Fewer topics ▴';tm.setAttribute('aria-expanded','true')}t.click()}});
   cards.forEach(function(c){var t=c.querySelector('time');var d=new Date(t.getAttribute('datetime')),diff=(Date.now()-d)/36e5;
     t.textContent=diff<1?'just now':diff<24?Math.floor(diff)+'h ago':diff<48?'yesterday':d.toLocaleDateString('en-CA',{month:'short',day:'numeric'});});
   var r=document.documentElement;

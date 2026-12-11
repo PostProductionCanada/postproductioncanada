@@ -6,6 +6,7 @@ Nothing is estimated, projected or rounded by us. Edit the constants, then rebui
 """
 import html
 import topics
+import canada_map
 
 e = html.escape
 AS_OF = "November 21, 2026"
@@ -184,6 +185,39 @@ def section_games():
         + src("The Hollywood Reporter, on Rockstar's announcement", THR_GTA) + '</div>')
 
 
+def map_svg():
+    P = canada_map.PATHS
+    fills = {"BC": BC, "QC": QC, "ON": "#f1c4bf"}
+    paths = "".join(f'<path d="{P[k]}" fill="{fills.get(k, REST)}" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>'
+                    for k, t in [("TERR", "Yukon, Northwest Territories and Nunavut: not broken out"), ("BC", "British Columbia: 36.8% of national post revenue, 2025"),
+                                 ("AB", "Alberta: not broken out"), ("SK", "Saskatchewan: not broken out"), ("MB", "Manitoba: not broken out"),
+                                 ("ON", "Ontario: $2.7 billion film and TV contribution, 2025 (not a post figure)"), ("QC", "Quebec: 40.7% of national post revenue, 2025"),
+                                 ("ATL", "Atlantic Canada: not broken out")])
+    t = lambda x, y, txt, size, wt=800, fill="#fff", anchor="middle": (
+        f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-size="{size}" font-weight="{wt}" fill="{fill}" font-family="ui-sans-serif,system-ui,sans-serif" paint-order="stroke" stroke="rgba(0,0,0,.35)" stroke-width="3">{e(txt)}</text>')
+    lab = (t(97, 500, "B.C.", 30) + t(97, 536, "36.8%", 30)
+           + t(690, 545, "Quebec", 34) + t(690, 590, "40.7%", 44)
+           + t(530, 640, "Ontario", 32, 800, "#6b1710") + t(530, 674, "$2.7B film & TV", 22, 700, "#6b1710")
+           + t(197, 560, "AB", 24, 700) + t(305, 590, "SK", 24, 700) + t(402, 590, "MB", 24, 700)
+           + t(275, 330, "Yukon, N.W.T., Nunavut", 26, 700) + t(905, 700, "Atlantic", 22, 800))
+    hatch = '<defs><pattern id="onhatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#f4d6d3"/><rect width="6" height="14" fill="#d52b1e"/></pattern></defs>'
+    return (f'<svg class="cmap" viewBox="0 0 {canada_map.VIEW[2]} {canada_map.VIEW[3]}" role="img" '
+            'aria-label="Map of Canada. Quebec has 40.7 percent of national post-production revenue, British Columbia 36.8 percent. All other provinces and territories share 22.5 percent. Ontario is shown with its 2.7 billion dollar film and television figure, which is not a post figure.">'
+            + hatch + paths + lab + '</svg>')
+
+
+def section_map():
+    return (
+        '<style>.cmap{width:100%;height:auto;display:block;max-width:820px;margin:6px auto}</style>'
+        '<h2>🇨🇦 Canadian numbers, for Canadian post</h2>'
+        '<div class="box"><figure class="fig"><h3>🗺️ Where Canada\'s Post Production revenue sits, 2025</h3>' + map_svg()
+        + legend([("Quebec 40.7%", QC), ("British Columbia 36.8%", BC), ("All other provinces and territories 22.5% together", REST), ("Ontario: a film and TV figure, not post", "#f1c4bf")])
+        + '<figcaption>Statistics Canada names only Quebec and British Columbia on its page, so the other provinces and the territories are grey. '
+          'Together they hold 22.5% (our arithmetic: 100 minus the two). Ontario is shaded pink because its $2.7 billion and 35,268 jobs come from Ontario Creates and measure all film and TV in the province, not post alone.</figcaption></figure>'
+        + src("Statistics Canada, The Daily, Oct. 9, 2026", STATCAN, ' · <a href="' + e(OC_PROFILE) + '" target="_blank" rel="noopener">Ontario Creates, September 2026</a>') + '</div>')
+
+
+
 def kpis():
     return ('<div class="kpis">'
             '<div class="kpi"><b>$2.4B</b><span>💵 Post Production revenue, 2025</span></div>'
@@ -214,7 +248,7 @@ def render(leaf, favicon, updated):
     body = (CSS + kpis()
             + '<p>Canada\'s post-production industry earned $2.4 billion in 2025. That is down from a record 2023 but still well above 2019. '
               'The change was uneven: British Columbia gained while Quebec fell. Every chart below comes from Statistics Canada or Telefilm Canada\'s own reporting.</p>'
-            + section_post() + section_vfx() + section_money() + section_production() + section_audience() + section_games() + method())
+            + section_map() + section_post() + section_vfx() + section_money() + section_production() + section_audience() + section_games() + method())
     return topics._page(leaf, favicon, updated, "By the Numbers",
                         "Charts of Canadian post-production revenue, provinces, Visual Effects and production, from Statistics Canada and Telefilm Canada.",
                         "📊 By the Numbers", "Canada's post industry in charts, from Statistics Canada and Telefilm Canada.", body,
@@ -244,6 +278,9 @@ def teaser():
             '<div class="kpi"><b>35,268</b><span>🍁 Ontario film and TV jobs in 2025, with $2.7B for its economy</span></div>'
             '<div class="kpi"><b>363</b><span>🎞️ Ontario productions in 2025 (383 in 2024)</span></div>'
             '<div class="kpi"><b>$5.1B</b><span>🎮 video games contribution to Canada\'s GDP in 2024, industry association study</span></div></div>'
+            '<style>.cmap{width:100%;height:auto;display:block;max-width:640px;margin:6px auto}</style>'
+            '<h3 class="hs3">🇨🇦 Canadian numbers, for Canadian post: where the revenue sits, 2025</h3>' + map_svg()
+            + legend([("Quebec 40.7%", QC), ("British Columbia 36.8%", BC), ("All other provinces and territories 22.5% together", REST), ("Ontario: a film and TV figure, not post", "#f1c4bf")]) +
             '<h3 class="hs3">🥧 Who does Canada\'s post work: share of national revenue</h3>' + pies +
             '<a class="bigbtn" href="stats.html">📊 See all the numbers and charts →</a>'
             '<p class="note" style="margin:6px 0 0">Every figure is read from the publisher\'s own page and linked there.</p></section>')

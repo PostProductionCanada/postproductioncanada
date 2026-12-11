@@ -152,6 +152,8 @@ PAIRS = [
     ("Stories update automatically from audio and", "Les articles sont mis à jour automatiquement à partir de sources de nouvelles en audio et en"),
     ("news sources.", "."),
     ("Reading list: Canadian Editors in the news", "Lectures : les monteurs et monteuses du Canada dans l'actualité"),
+    ("A Vancouver Editor on Virgin River talks about", "Une monteuse de Vancouver travaillant sur Virgin River raconte son apprentissage du montage sur pellicule à la Vancouver Film School, ses années comme assistante, l'épuisement professionnel, l'équilibre travail-vie personnelle et l'importance qu'elle accorde à la communauté du montage."),
+    ("A 47-minute episode with a Vancouver Editor", "Un épisode de 47 minutes avec un monteur de Vancouver dont les crédits incluent Crew Girl et Van Helsing, sur les compétences interpersonnelles en salle de montage et sur le fait d'avoir une raison pour chaque coupe."),
     ("Trade coverage of the 16th CCE Awards", "Couverture spécialisée des 16es Prix du CCE, tenus à Toronto le 22 mai."),
     ("An interview with the Editor behind", "Une entrevue avec le monteur derrière l'une des plus grandes séries canadiennes de l'année, sur la façon dont le montage trouve l'émotion d'une histoire."),
     ("A post house's view of the nominees", "Le point de vue d'une maison de postproduction sur les finalistes, avec les étalonnistes et les monteurs de finition crédités à côté des monteurs."),
