@@ -149,6 +149,79 @@
       ],
       "note": "The DGC's own winners list from the Nov 14 gala in Vancouver. Picture Editing went to Simone Smith for Mile End Kicks (feature), Eamonn O'Connor and Omar Majeed for Lilith Fair: Building a Mystery (documentary), Ana Yavari for The Testaments (drama series), Lara Johnston for The Twisted Tale of Amanda Knox (TV movie) and Geoff Ashenhurst for Murderbot (comedy or family series). Sound Editing winners include Frankenstein (feature) and Foundation (drama series).",
       "note_fr": "La liste officielle des lauréats de la DGC, tirée du gala du 14 nov. à Vancouver. Le prix du meilleur montage d'image est allé à Simone Smith pour Mile End Kicks (long métrage), à Eamonn O'Connor et Omar Majeed pour Lilith Fair: Building a Mystery (documentaire), à Ana Yavari pour The Testaments (série dramatique), à Lara Johnston pour The Twisted Tale of Amanda Knox (téléfilm) et à Geoff Ashenhurst pour Murderbot (série comique ou familiale). Parmi les lauréats du montage sonore : Frankenstein (long métrage) et Foundation (série dramatique)."
+    },
+    {
+      "date": "2026-12-09",
+      "source": "Vancouver Post Alliance",
+      "title": "GOOD NEWS: BACKROOMS and TANGLES – Golden Globe Noms",
+      "url": "https://vancouverpostalliance.com/good-news-backrooms-and-tangles-golden-globe-noms/",
+      "cats": [
+        "vfx",
+        "soundedit",
+        "canada"
+      ],
+      "expires_days": 45,
+      "note": "Two Golden Globe nominations have BC post work behind them. Backrooms was posted entirely in British Columbia, and Tangles had its post audio and re-recording mix done at Vancouver's Vaudeville. The Globes are on January 10."
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Cartoon Brew",
+      "title": "Phil Lord And Chris Miller On The Challenges Of Animating 'Spider-Man: Beyond The Spider-Verse' For IMAX",
+      "url": "https://www.cartoonbrew.com/feature-film/beyond-the-spider-verse-trailer-phil-lord-chris-miller-270179.html",
+      "cats": [
+        "animation",
+        "vfx"
+      ],
+      "expires_days": 45,
+      "note": "The producers say it is the first animated feature made entirely in IMAX's full 1.43:1 frame, so compositions are taller with more close-ups. They also blocked complex shots in Unreal Engine with Framestore's virtual camera tools before animating them. We would watch how far that pre-visualise-then-animate pipeline spreads."
+    },
+    {
+      "date": "2026-12-07",
+      "source": "Canadian Cinema Editors",
+      "title": "Episode 29: Meeting with Xi Feng",
+      "url": "https://cceditors.ca/2026/12/episode-29-meeting-with-xi-feng/",
+      "cats": [
+        "editing",
+        "cce",
+        "canada"
+      ],
+      "expires_days": 45,
+      "note": "The CCE closes its podcast year with Editor Xi Feng, who talks about the road that took her from China to Canada by way of France. It is part of The Editors Cut, the CCE's series of conversations with working Editors."
+    },
+    {
+      "date": "2026-12-07",
+      "source": "CineD",
+      "title": "INT DCP Baker v2 Released – Direct EXT3 Writing, Four Drives at Once, Intel Mac Support",
+      "url": "https://www.cined.com/int-dcp-baker-v2-released-direct-ext3-writing-four-drives-at-once-intel-mac-support/",
+      "cats": [
+        "gear",
+        "editing"
+      ],
+      "expires_days": 45,
+      "note": "A Mac can now format EXT3 cinema delivery drives directly, write up to four at once, verify every file with SHA-256 checks and produce a report for each drive. It stays a one-time US$20 purchase. Handy for anyone delivering DCPs to festivals and cinemas."
+    },
+    {
+      "date": "2026-12-06",
+      "source": "CineD",
+      "title": "The Tools Change, the Craft Stays: Why Education Matters Now – and MZed's Plans for 2027",
+      "url": "https://www.cined.com/the-tools-change-the-craft-stays-why-education-matters-now-and-mzeds-plans-for-2027/",
+      "cats": [
+        "gear",
+        "editing"
+      ],
+      "expires_days": 45,
+      "note": "MZed, the training platform tied to CineD, says it will launch a new site early in 2027, aim for about two new courses a month and add a series on generative AI for filmmakers. It also promotes a sale, so read it as a company announcement, not independent reporting."
+    },
+    {
+      "date": "2026-12-06",
+      "source": "Cartoon Brew",
+      "title": "2027 Oscars Short Film Contenders: 'When The Sea Was Calm' Director Mamuka Tkeshelashvili",
+      "url": "https://www.cartoonbrew.com/awards/when-the-sea-was-calm-mamuka-tkeshelashvili-270159.html",
+      "cats": [
+        "animation"
+      ],
+      "expires_days": 45,
+      "note": "A stop-motion and cutout short from Georgia has qualified for the 2027 Oscars, and its festival run included the Best Design craft award at Ottawa. A small independent short got there with help from a Canadian festival prize."
     }
   ],
   "bodies": [
