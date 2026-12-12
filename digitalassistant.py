@@ -35,6 +35,10 @@ NEWS = [
      "For 3D artists, which means the VFX and animation side of post: Autodesk Assistant can now carry out tasks in a 3D scene, and new MCP servers let outside AI agents connect to 3ds Max and Maya. Both are in Tech Preview for subscribers. "
      "Access can be read-only or read-write, read-write is off by default, scripts must be approved before they run, and each agent action is a single undo step. Artists pay for their own outside agent.",
      "https://postperspective.com/autodesk-adds-ai-assistant-mcp-servers-and-arnold-viewport-updates"),
+    ("Maxon puts MCP inside Cinema 4D and Autograph", "RedShark News, October 2026",
+     "Another VFX and motion tool opens to outside AI agents. Cinema 4D 2026.4 has built-in MCP support, off by default, so Claude Desktop and ChatGPT Desktop (the two Maxon officially supports) can carry out tasks in the artist's own scene. Every action goes through Cinema 4D's own tools and the results stay native scene data that can be inspected or undone. "
+     "Studios get access tokens, configurable permissions and audit logging. Maxon's 2027.0 release adds a user-enabled MCP server to Autograph, its motion graphics and compositing tool.",
+     "https://www.redsharknews.com/cinema-4d-mcp-server-claude-chatgpt"),
 ]
 
 JOB = [
