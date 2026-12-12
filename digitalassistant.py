@@ -4,7 +4,7 @@ import html
 import topics
 
 e = html.escape
-AS_OF = "November 20, 2026"
+AS_OF = "December 12, 2026"
 
 INTRO = ("Editors can now hand an AI agent some of the work an Assistant Editor used to do: organizing media, finding duplicates, applying changes across a whole sequence. "
          "This page is a working file. It collects what the software makers have actually announced, what the Assistant Editor's job and training path look like today, "
@@ -27,6 +27,14 @@ NEWS = [
      "A practical breakdown of Adobe's three routes: connectors in chat assistants (available now), Adobe's own AI Assistant (the only one that works inside Premiere today), and the MCP integrations still to come. "
      "Its advice to editors is to try the beta on a duplicate of a real project. It also notes that an agent that rearranges a sequence or moves media between bins is harder to trust until Adobe says exactly what it may touch.",
      "https://thepostflow.com/post-production/software-plugins/adobe-mcp/"),
+    ("Eddie AI shows its plan before it spends your credits", "RedShark News, October 20, 2026",
+     "Eddie AI, an assistant-editor app that builds rough cuts from footage you describe in plain language, now returns a plan for any prompt that will spend credits. The plan lists each step and which steps cost credits. You can approve it, change a step or drop one, and nothing runs or is charged until you approve. "
+     "The update also adds a panel inside DaVinci Resolve Studio, and imports After Effects templates. Its own help page says edits still need an editor's review, and credits are bought in packs.",
+     "https://www.redsharknews.com/eddie-ai-update-plan-first-resolve-studio-panel"),
+    ("Autodesk adds an AI assistant and MCP servers to 3ds Max and Maya", "postPerspective, November 18, 2026",
+     "For 3D artists, which means the VFX and animation side of post: Autodesk Assistant can now carry out tasks in a 3D scene, and new MCP servers let outside AI agents connect to 3ds Max and Maya. Both are in Tech Preview for subscribers. "
+     "Access can be read-only or read-write, read-write is off by default, scripts must be approved before they run, and each agent action is a single undo step. Artists pay for their own outside agent.",
+     "https://postperspective.com/autodesk-adds-ai-assistant-mcp-servers-and-arnold-viewport-updates"),
 ]
 
 JOB = [
