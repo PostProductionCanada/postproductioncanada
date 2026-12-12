@@ -9,7 +9,7 @@ import topics
 import canada_map
 
 e = html.escape
-AS_OF = "November 21, 2026"
+AS_OF = "December 12, 2026"
 
 STATCAN = "https://www150.statcan.gc.ca/n1/daily-quotidien/261009/dq261009d-eng.htm"
 STATCAN_TABLE = "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110006601"
@@ -114,14 +114,14 @@ def section_production():
         '<h2>🎬 The production side, which feeds post</h2>'
         '<p>Post work follows shooting by months, so production figures show what may reach post rooms next. '
         'StatCan makes the same point: its production survey for 2025 is due in early 2027. '
-        'These numbers are from Telefilm Canada\'s 2025–26 annual report, as reported by Broadcast Dialogue. They are about production, not post.</p>'
+        'These numbers were reported by Broadcast Dialogue from Telefilm Canada\'s 2025–26 annual report. The same figures are in the CMPA\'s Profile 2025, which covers the fiscal year April 2024 to March 2025. They are about production, not post.</p>'
         '<div class="box"><figure class="fig"><h3>Canadian production volume: $10.17 billion, up 4.6%</h3><div class="pies"><div class="pie">'
         + donut([(52, BC), (48, REST)], "52%", "foreign", "Foreign production and production services are 52 percent of total production volume")
         + '</div></div>'
         + legend([("Foreign production and production services 52% (up 9.5%)", BC), ("Everything else 48% (our arithmetic)", REST)])
         + '<figcaption>The rise came mainly from foreign production and services, following the resolution of U.S. labour strikes, with domestic broadcasters\' in-house spending up 5.4%.</figcaption></figure>'
         + src("Broadcast Dialogue, on Telefilm Canada's 2025–26 annual report", BD) + '</div>'
-        '<div class="box"><figure class="fig"><h3>👷 Jobs, 2025–26</h3>'
+        '<div class="box"><figure class="fig"><h3>👷 Jobs, 2024/25</h3>'
         '<div class="dv"><div class="t">All film and TV jobs: 181,360, <b>−0.3%</b></div><div class="neg"><span style="width:3.6%"></span></div><div class="pos"></div>'
         '<div class="t">Canadian television production, <b>−6.6%</b></div><div class="neg"><span style="width:78.6%"></span></div><div class="pos"></div>'
         '<div class="t">Canadian feature film, <b>−8.4%</b></div><div class="neg"><span style="width:100%"></span></div><div class="pos"></div></div>'
@@ -136,6 +136,18 @@ def section_production():
         + '<figcaption>Ontario Creates says the industry grew 5.7% in 2025 but has not returned to pre-pandemic levels. Of the 363 projects, 272 were domestic and 91 foreign. '
           'Domestic work is 30% of spending in Ontario. Foreign projects fell in number while their spending rose 15%. The 70% bar is our arithmetic. These figures are Ontario Creates\' own and cover productions using its incentives and services.</figcaption></figure>'
         + src("Ontario Creates, Film and TV industry profile, September 2026", OC_PROFILE) + '</div>'
+        '<div class="box"><figure class="fig"><h3>🏛️ CMPA Profile 2025: the same year, in its own words</h3>'
+        '<div class="kpis"><div class="kpi"><b>$12B</b><span>💵 nearly, contribution to Canada\'s GDP</span></div>'
+        '<div class="kpi dn"><b>−2.2%</b><span>🇨🇦 Canadian film and TV production, a second year of decline</span></div>'
+        '<div class="kpi up"><b>+9.5%</b><span>🌎 foreign production in Canada</span></div></div>'
+        '<figcaption>The CMPA covers the fiscal year April 2024 to March 2025. It calls foreign growth a partial rebound from the two Hollywood strikes of 2023.</figcaption></figure>'
+        + src("CMPA, Profile 2025 news release, April 20, 2026", CMPA_PR) + '</div>'
+        '<div class="box"><figure class="fig"><h3>🎞️ Canada Media Fund, 2025–26: record $1.93 billion in activity</h3>'
+        '<div class="kpis"><div class="kpi"><b>$338.8M</b><span>💵 invested in 1,248 projects</span></div>'
+        '<div class="kpi up"><b>$1.93B</b><span>🎬 in industry activity, a record</span></div>'
+        '<div class="kpi"><b>~17,000</b><span>👷 full-time-equivalent jobs, the CMF says nearly</span></div></div>'
+        '<figcaption>The CMF also put $6.7 million into 103 industry initiatives. These are the CMF\'s own figures for its fiscal year 2025–26 and cover television and interactive digital media.</figcaption></figure>'
+        + src("Canada Media Fund, Ripple Effect annual report release, Sept. 28, 2026", CMF_PR) + '</div>'
         '<div class="box"><h3 style="margin-top:0">🎭 Canada\'s culture sector, first quarter of 2026</h3>'
         '<p>Statistics Canada reports that real GDP of the culture sector rose 0.6% in the first quarter of 2026, while employment fell 0.3% to 687,824 jobs. This covers all of culture, not only screen or post.</p>'
         + src("Statistics Canada, The Daily, July 7, 2026", STATCAN_NCI) + '</div>')
@@ -146,6 +158,8 @@ STATCAN_NCI = "https://www150.statcan.gc.ca/n1/daily-quotidien/260707/dq260707d-
 ESAC_PR = "https://finance.yahoo.com/news/canadas-video-game-industry-contributed-083000266.html"
 ESAC_SITE = "https://videogamescanada.ca"
 THR_GTA = "https://www.hollywoodreporter.com/business/business-news/gta-vi-day-one-sales-1236760139/"
+CMPA_PR = "https://cmpa.ca/pressreleases/television-and-film-production-sector-creates-181000-jobs-for-canadians-in-2025"
+CMF_PR = "https://cmf-fmc.ca/news/cmf-investments-spur-record-1-93b-in-activity-for-canadian-screen-sector-in-2025-2026-annual-report"
 NUMERIS = "https://www.numeris.ca/resources/numeris-insights/the-year-in-canadian-media-what-audiences-watched-heard-and-streamed"
 
 
@@ -238,6 +252,8 @@ def method():
             '<li><a href="' + e(STATCAN_TABLE) + '" target="_blank" rel="noopener">Table 21-10-0066-01</a> · Statistics Canada (the full data behind the release)</li>'
             '<li><a href="' + e(OC_PROFILE) + '" target="_blank" rel="noopener">Film &amp; TV industry profile</a> · Ontario Creates, September 2026</li>'
             '<li><a href="' + e(STATCAN_NCI) + '" target="_blank" rel="noopener">National culture indicators, fourth quarter 2025 and first quarter 2026</a> · Statistics Canada, The Daily, July 7, 2026</li>'
+            '<li><a href="' + e(CMPA_PR) + '" target="_blank" rel="noopener">Television and film production sector creates 181,000 jobs for Canadians in 2025</a> · CMPA, April 20, 2026</li>'
+            '<li><a href="' + e(CMF_PR) + '" target="_blank" rel="noopener">CMF investments spur record $1.93B in activity</a> · Canada Media Fund, Sept. 28, 2026</li>'
             '<li><a href="' + e(NUMERIS) + '" target="_blank" rel="noopener">The Year in Canadian Media: What Audiences Watched, Heard and Streamed</a> · Numeris, Oct. 19, 2026</li>'
             '<li><a href="' + e(ESAC_PR) + '" target="_blank" rel="noopener">Canada\'s Video Game Industry contributed $5.1 billion to GDP in 2024</a> · ESAC, via CNW, Jan. 28, 2025</li>'
             '<li><a href="' + e(THR_GTA) + '" target="_blank" rel="noopener">\'GTA VI\' Generates $3.79 Billion in "Day One" Sales</a> · The Hollywood Reporter</li>'
@@ -274,7 +290,7 @@ def teaser():
             '<div class="kpi"><b>6.7%</b><span>🧮 operating profit margin (6.0% in 2023)</span></div>'
             '<div class="kpi"><b>41.7%</b><span>of Visual Effects and animation sales now in B.C., ahead of Quebec at 40.4%</span></div>'
             '<div class="kpi"><b>$10.17B</b><span>🎬 Canadian film and TV production volume, up 4.6%</span></div>'
-            '<div class="kpi dn"><b>181,360</b><span>👷 film and TV jobs in 2025–26, down 0.3%</span></div>'
+            '<div class="kpi dn"><b>181,360</b><span>👷 film and TV jobs in 2024/25, down 0.3%</span></div>'
             '<div class="kpi"><b>35,268</b><span>🍁 Ontario film and TV jobs in 2025, with $2.7B for its economy</span></div>'
             '<div class="kpi"><b>363</b><span>🎞️ Ontario productions in 2025 (383 in 2024)</span></div>'
             '<div class="kpi"><b>$5.1B</b><span>🎮 video games contribution to Canada\'s GDP in 2024, industry association study</span></div></div>'

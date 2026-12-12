@@ -10,7 +10,7 @@ except Exception:
 
 EXACT = {
     "🎬 Canadian film and TV production volume, up 4.6%": "🎬 Volume de production cinéma et télé au Canada, en hausse de 4,6 %",
-    "👷 film and TV jobs in 2025–26, down 0.3%": "👷 emplois en cinéma et télé en 2025-2026, en baisse de 0,3 %",
+    "👷 film and TV jobs in 2024/25, down 0.3%": "👷 emplois en cinéma et télé en 2024-2025, en baisse de 0,3 %",
     "🍁 Ontario film and TV jobs in 2025, with $2.7B for its economy": "🍁 emplois en cinéma et télé en Ontario en 2025, et 2,7 G$ pour son économie",
     "🥧 Who does Canada's post work: share of national revenue": "🥧 Qui fait le travail de postproduction au Canada : part des revenus nationaux",
     "Record": "Record", "year, 2023": "année 2023", "Quebec 49.0% → 40.7%": "Québec 49,0 % → 40,7 %", "British Columbia 28.7% → 36.8%": "Colombie-Britannique 28,7 % → 36,8 %",
