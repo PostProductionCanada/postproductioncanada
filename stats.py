@@ -240,6 +240,22 @@ def kpis():
             '<div class="kpi"><b>6.7%</b><span>🧮 operating profit margin (6.0% in 2023)</span></div></div>')
 
 
+def section_where():
+    rows = [
+        ("CMPA Profile (annual report)", "https://cmpa.ca/profile", "The yearly economic report on the screen production industry across Canada: production volume, GDP and jobs."),
+        ("Statistics Canada, Table 21-10-0066-01", STATCAN_TABLE, "Summary statistics for the post industry, published every two years. This is the table behind our charts on Post Production revenue."),
+        ("Statistics Canada, Table 21-10-0077-01", "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2110007701", "Post industry sales by type of revenue, every two years. Last released Oct. 9, 2026."),
+        ("Canada Media Fund, annual reports", "https://cmf-fmc.ca/about-us/annual-reports/", "Every annual report back to 2010-11, including the 2025-26 Ripple Effect."),
+        ("Telefilm Canada, annual reports", "https://telefilm.ca/en/corporate/annual-reports", "Annual reports back to 1998-99, including 2025-26."),
+        ("Creative BC, Research + Reports", "https://creativebc.com/research-reports/", "British Columbia: annual impact reports, economic results (CIERA), motion picture tax credit reports and industry research."),
+        ("Ontario Creates, industry profile of film and TV", OC_PROFILE, "Ontario: spending, projects, domestic and foreign split. Current as of Sept. 9, 2026."),
+        ("OCCQ, Profil de l\'industrie audiovisuelle au Québec", "https://statistique.quebec.ca/en/fichier/profil-industrie-audiovisuelle-quebec-edition-2025.pdf", "Quebec, in French. The 2025 edition is linked; the 2026 edition came out June 10, 2026, according to the AQPM."),
+    ]
+    lis = "".join('<li><a href="' + e(u) + '" target="_blank" rel="noopener">' + e(t) + '</a> · <span>' + e(d) + '</span></li>' for t, u, d in rows)
+    return ('<h2>🧭 Where the numbers live</h2><div class="box"><p style="margin-top:0">If you want to check our figures or go deeper, these are the primary sources. Each link was opened and read on ' + e(AS_OF) + '. '
+            'The CMPA Profile groups the smaller provinces and territories into regional totals, so the provincial agencies give sharper local numbers.</p><ul class="src">' + lis + '</ul></div>')
+
+
 def method():
     return ('<h2>✅ How we check these</h2><div class="box chk"><p style="margin:0 0 8px">We publish a figure only if we read it on the publisher\'s own page, and the page is linked beside it. '
             'We do not estimate, project or round. When we work something out ourselves, such as a remainder, the chart says "our arithmetic". '
@@ -264,7 +280,7 @@ def render(leaf, favicon, updated):
     body = (CSS + kpis()
             + '<p>Canada\'s post-production industry earned $2.4 billion in 2025. That is down from a record 2023 but still well above 2019. '
               'The change was uneven: British Columbia gained while Quebec fell. Every chart below comes from Statistics Canada or Telefilm Canada\'s own reporting.</p>'
-            + section_map() + section_post() + section_vfx() + section_money() + section_production() + section_audience() + section_games() + method())
+            + section_map() + section_post() + section_vfx() + section_money() + section_production() + section_audience() + section_games() + section_where() + method())
     return topics._page(leaf, favicon, updated, "By the Numbers",
                         "Charts of Canadian post-production revenue, provinces, Visual Effects and production, from Statistics Canada and Telefilm Canada.",
                         "📊 By the Numbers", "Canada's post industry in charts, from Statistics Canada and Telefilm Canada.", body,
