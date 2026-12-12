@@ -1,65 +1,63 @@
 {
- "date": "2026-12-11",
- "compiled": "8:43 AM ET",
- "day": "FRI DEC 11",
+ "date": "2026-12-12",
+ "compiled": "8:23 AM ET",
+ "day": "SAT DEC 12",
  "items": [
   {
-   "title": "New A24 horror movie filmed in Alberta just set a very fancy world premiere",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UY3d4NjhXSURLYmhjUDZwVDgzblZJak5vcFR3X29WdUEtbHFoMmFWQXFkNjNnUUpKWlRfenhFNFMwOFB5QnhLNUpVU25IVVU2dDJZQnJnMHNRMHREUENBOGNTT1lsNXdsczVVUXV5VXNWbTRncVJEVW8wZjlMTG8?oc=5",
-   "source": "Daily Hive",
-   "category": "business",
+   "title": "Canada’s Talia Collis Directs Lily Collins In “Going Places With Emily” For Expedia® And Netflix",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWGxBNmRxTHlucFlidzA4d180RkdCQXdiUVpyaEFtbExXSm5hRnF1WHJKSkVkNF9wOUZLS19NRlprZlZ4R0JUTE83Y3J2OEpLdTloRGlYVVBydkRJbE1MSl9rWEFEVUhGZG1WOVllRTZNd3AycFBzTmJNSzBzUm4ycTkyTnB0UW40ZnNtLTJnMDdhLVEtZnlSS2tZRm10LTFPemhlelVJWUN1c1Bab21qc09nckV1UQ?oc=5",
+   "source": "Roastbrief US",
+   "category": "vfx",
+   "prov": [],
+   "canada": true,
+   "date": "Dec 11"
+  },
+  {
+   "title": "‘Canada’s Drag Race’ Season 7, Episode 4 recap: Medieval times",
+   "url": "https://xtramagazine.com/culture/canadas-drag-race-season-7-episode-4-recap-286085",
+   "source": "Xtra Magazine",
+   "category": "story",
+   "prov": [],
+   "canada": true,
+   "date": "Dec 11"
+  },
+  {
+   "title": "Tubi to debut horror series Marked from Andreas Eskander",
+   "url": "https://playbackonline.ca/2026/12/11/tubi-to-debut-horror-series-marked-from-andreas-eskander/",
+   "source": "Playback",
+   "category": "canada",
+   "prov": [],
+   "canada": true,
+   "date": "Dec 11"
+  },
+  {
+   "title": "In Brief: Man in Motion claims Whistler audience award",
+   "url": "https://playbackonline.ca/2026/12/11/in-brief-man-in-motion-claims-whistler-audience-award/",
+   "source": "Playback",
+   "category": "canada",
+   "prov": [],
+   "canada": true,
+   "date": "Dec 11"
+  },
+  {
+   "title": "CBS Detective Series EINSTEIN With Matthew Gray Gubler Debuts This February: Filmed in Montreal",
+   "url": "https://hollywoodnorthbuzz.com/2026/12/cbs-detective-series-einstein-with-matthew-gray-gubler-debuts-this-february-filmed-in-montreal.html",
+   "source": "Hollywood North Buzz",
+   "category": "canada",
    "prov": [
-    "AB"
+    "QC"
    ],
    "canada": true,
    "date": "Dec 11"
   },
   {
-   "title": "Radio leads ad-supported audio growth in latest Radio Connects study",
-   "url": "https://broadcastdialogue.com/radio-leads-ad-supported-audio-growth-in-latest-radio-connects-study/",
+   "title": "CMF Demographic Report tracks screen representation gains for women, those with disabilities",
+   "url": "https://broadcastdialogue.com/cmf-demographic-report-tracks-screen-representation-gains-for-women-those-with-disabilities/",
    "source": "Broadcast Dialogue",
    "category": "canada",
    "prov": [],
    "canada": true,
-   "date": "Dec 10"
-  },
-  {
-   "title": "Heated Rivalry fans, rejoice! Beloved steamy series is getting its own movie, with slated release in 2027",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0RicERvUWpFejQ4aEYyLUdnaTZZT1ZINFJWTDhpX0ZCbFBrNmMxYmdadHZrSnRRcVI3VlotTUpBaGlJY0dnOFBHa3JoNlY3eHp3dTJvTENZY0hrLXZlVUtxVDhiSUVMTmRYX1RIMENyUFZlSy15NjdHYmZJRnp6VzlsdkNYc3lPRVdqVWp4c3E3b0pFR19BeEpfS1FDVVZWTC1uWV9wYw?oc=5",
-   "source": "CBC",
-   "category": "story",
-   "prov": [],
-   "canada": true,
-   "date": "Dec 10"
-  },
-  {
-   "title": "Netflix’s THE MURDER OF JONBENÉT RAMSEY With Clive Owen & Melissa McCarthy Debuts",
-   "url": "https://hollywoodnorthbuzz.com/2026/12/netflixs-the-murder-of-jonbenet-ramsey-with-clive-owen-melissa-mccarthy-debuts.html",
-   "source": "Hollywood North Buzz",
-   "category": "canada",
-   "prov": [
-    "AB"
-   ],
-   "canada": true,
-   "date": "Dec 10"
-  },
-  {
-   "title": "Showrunner of the Year: Jeff Norton",
-   "url": "https://playbackonline.ca/2026/12/10/showrunner-of-the-year-jeff-norton/",
-   "source": "Playback",
-   "category": "canada",
-   "prov": [],
-   "canada": true,
-   "date": "Dec 10"
-  },
-  {
-   "title": "TIFF: The Market undergoes structural review, cuts positions",
-   "url": "https://playbackonline.ca/2026/12/10/tiff-the-market-undergoes-structural-review-cuts-positions/",
-   "source": "Playback",
-   "category": "canada",
-   "prov": [],
-   "canada": true,
-   "date": "Dec 10"
+   "date": "Dec 11"
   }
  ]
 }
