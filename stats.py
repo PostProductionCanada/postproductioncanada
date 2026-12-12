@@ -251,9 +251,17 @@ def section_where():
         ("Ontario Creates, industry profile of film and TV", OC_PROFILE, "Ontario: spending, projects, domestic and foreign split. Current as of Sept. 9, 2026."),
         ("OCCQ, Profil de l\'industrie audiovisuelle au Québec", "https://statistique.quebec.ca/en/fichier/profil-industrie-audiovisuelle-quebec-edition-2025.pdf", "Quebec, in French. The 2025 edition is linked; the 2026 edition came out June 10, 2026, according to the AQPM."),
     ]
+    schools = [
+        ("Statistics Canada, graduate labour market outcome indicators", "https://www150.statcan.gc.ca/n1/pub/37-20-0001/372000012026001-eng.htm", "Median employment income of college and university graduates two, five and ten years after graduation, by field of study. Updated June 24, 2026."),
+        ("Ontario, career college key performance indicators", "https://data.ontario.ca/en/dataset/private-career-colleges-pcc-key-performance-indicators", "Ontario private career colleges report graduation rate, graduate employment rate and employment rate in the field of study, plus satisfaction and loan default rates."),
+        ("Ontario Universities, Graduate Survey", "https://ontariosuniversities.ca/wp-content/uploads/2024/08/Graduate-Survey-2024.pdf", "Employment rates, average salaries, and how well work matches the program, six months and two years after graduation."),
+        ("BC Student Outcomes, data viewer notes", "https://catalogue.data.gov.bc.ca/dataset/90ceae93-f796-4198-8867-bc5e599babde/resource/844884a3-9c87-4ef0-885b-c0d49c4bccba/download/bc-student-outcomes-program-data-viewer-file-notes.pdf", "British Columbia: the data viewer shows results by institution, program area and program, including employment rate and median wage."),
+        ("MPHEC, Graduate Outcomes Survey", "https://www.mphec.ca/research/graduatefollowupsurveys.aspx", "Maritime university bachelor graduates, surveyed two years after graduation and again at six years, on earnings, work and further study."),
+    ]
+    lis2 = "".join('<li><a href="' + e(u) + '" target="_blank" rel="noopener">' + e(t) + '</a> · <span>' + e(d) + '</span></li>' for t, u, d in schools)
     lis = "".join('<li><a href="' + e(u) + '" target="_blank" rel="noopener">' + e(t) + '</a> · <span>' + e(d) + '</span></li>' for t, u, d in rows)
     return ('<h2>🧭 Where the numbers live</h2><div class="box"><p style="margin-top:0">If you want to check our figures or go deeper, these are the primary sources. Each link was opened and read on ' + e(AS_OF) + '. '
-            'The CMPA Profile groups the smaller provinces and territories into regional totals, so the provincial agencies give sharper local numbers.</p><ul class="src">' + lis + '</ul></div>')
+            'The CMPA Profile groups the smaller provinces and territories into regional totals, so the provincial agencies give sharper local numbers.</p><ul class="src">' + lis + '</ul><h3>🎓 Schools and where graduates end up</h3><p>No single database follows every film school graduate to an employer. These surveys cover graduates by province and field of study, not by school name, except where the college or program is listed.</p><ul class="src">' + lis2 + '</ul></div>')
 
 
 def method():
