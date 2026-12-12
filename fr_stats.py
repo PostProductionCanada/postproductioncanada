@@ -81,7 +81,7 @@ PAIRS = [
     ("BC Student Outcomes, data viewer notes", "Résultats des étudiants en C.-B., notes sur l'outil de visualisation"),
     ("British Columbia: the data viewer shows", "Colombie-Britannique : l'outil de visualisation montre les résultats par établissement, domaine de programme et programme, y compris le taux d'emploi et le salaire médian."),
     ("MPHEC, Graduate Outcomes Survey", "CESPM, enquête sur les résultats des diplômés"),
-    ("Maritime university bachelor graduates", "Diplômés de baccalauréat des universités maritimes, interrogés deux ans après l'obtention du diplôme puis de nouveau à six ans, sur les revenus, le travail et la poursuite des études."),
+    ("Maritime university bachelor graduates", "Diplômés de baccalauréat des universités maritimes, interrogés deux ans après l'obtention du diplôme, une cohorte l'étant de nouveau à six ans, sur les revenus, le travail et la poursuite des études."),
     ("🧭 Where the numbers live", "🧭 Où trouver les chiffres"),
     ("If you want to check our figures", "Pour vérifier nos chiffres ou aller plus loin, voici les sources primaires. Chaque lien a été ouvert et lu le 12 décembre 2026. Le Profil de l'ACPM regroupe les petites provinces et les territoires en totaux régionaux; les organismes provinciaux donnent donc des chiffres locaux plus précis."),
     ("CMPA Profile (annual report)", "Profil de l'ACPM (rapport annuel)"),
