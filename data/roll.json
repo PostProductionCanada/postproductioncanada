@@ -1,63 +1,61 @@
 {
- "date": "2026-12-12",
- "compiled": "8:23 AM ET",
- "day": "SAT DEC 12",
+ "date": "2026-12-13",
+ "compiled": "8:26 AM ET",
+ "day": "SUN DEC 13",
  "items": [
   {
-   "title": "Canada’s Talia Collis Directs Lily Collins In “Going Places With Emily” For Expedia® And Netflix",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWGxBNmRxTHlucFlidzA4d180RkdCQXdiUVpyaEFtbExXSm5hRnF1WHJKSkVkNF9wOUZLS19NRlprZlZ4R0JUTE83Y3J2OEpLdTloRGlYVVBydkRJbE1MSl9rWEFEVUhGZG1WOVllRTZNd3AycFBzTmJNSzBzUm4ycTkyTnB0UW40ZnNtLTJnMDdhLVEtZnlSS2tZRm10LTFPemhlelVJWUN1c1Bab21qc09nckV1UQ?oc=5",
-   "source": "Roastbrief US",
-   "category": "vfx",
+   "title": "OpenAI GPT-6.3 Astra Released – Native Video and Audio Understanding, Storyboard-Based Video Editing, Persistent Mode",
+   "url": "https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/",
+   "source": "CineD",
+   "category": "audio",
    "prov": [],
-   "canada": true,
-   "date": "Dec 11"
+   "canada": false,
+   "date": "Dec 13"
   },
   {
-   "title": "‘Canada’s Drag Race’ Season 7, Episode 4 recap: Medieval times",
-   "url": "https://xtramagazine.com/culture/canadas-drag-race-season-7-episode-4-recap-286085",
+   "title": "Sony FX5: Nearly Five Hours of 5K 16-Bit RAW on a Single 960GB Card",
+   "url": "https://ymcinema.com/2026/12/13/sony-fx5-5k-16-bit-raw-recording/",
+   "source": "YMCinema",
+   "category": "gear",
+   "prov": [],
+   "canada": false,
+   "date": "Dec 13"
+  },
+  {
+   "title": "The New York Times to Acquire Letterboxd – Platform Stays Free, Founders Stay On, Base Remains in New Zealand",
+   "url": "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand/",
+   "source": "CineD",
+   "category": "gear",
+   "prov": [],
+   "canada": false,
+   "date": "Dec 12"
+  },
+  {
+   "title": "‘Canada’s Drag Race’ Season 7, Episode 4 power ranking: Reading Battle scars",
+   "url": "https://xtramagazine.com/culture/canadas-drag-race-season-7-episode-4-power-ranking-286100",
    "source": "Xtra Magazine",
    "category": "story",
    "prov": [],
    "canada": true,
-   "date": "Dec 11"
+   "date": "Dec 12"
   },
   {
-   "title": "Tubi to debut horror series Marked from Andreas Eskander",
-   "url": "https://playbackonline.ca/2026/12/11/tubi-to-debut-horror-series-marked-from-andreas-eskander/",
-   "source": "Playback",
+   "title": "Netflix Approved Cameras in 2026: What the Production Guides Reveal About Modern Cinematography",
+   "url": "https://ymcinema.com/2026/12/12/netflix-approved-cameras-2026/",
+   "source": "YMCinema",
+   "category": "gear",
+   "prov": [],
+   "canada": false,
+   "date": "Dec 12"
+  },
+  {
+   "title": "Capitol Theatre’s 2027 season celebrates ‘Who We Are,’ Canadian productions",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb3hxLXdhRFpvX0ZULUZtaEpqNXF3VHN5UURZVzJmNllnSmJyc3dDSElvcEpwc2QtVDE5T2tZTVZOUXgxRTUxZUI3ZjFyX25YMUVONjJLLVc0TmhFQ2NvenlzR3RnbjdoSFNsOHNCSDVDSmxsVlhERVRZNXZveUdQMjY4WlQ2TVh6ZTBXTUNtdUFHYmpEM1BQVTBIcmFpX2N0aFo0RXBuRQ?oc=5",
+   "source": "GRANT HAVEN MEDIA",
    "category": "canada",
    "prov": [],
    "canada": true,
-   "date": "Dec 11"
-  },
-  {
-   "title": "In Brief: Man in Motion claims Whistler audience award",
-   "url": "https://playbackonline.ca/2026/12/11/in-brief-man-in-motion-claims-whistler-audience-award/",
-   "source": "Playback",
-   "category": "canada",
-   "prov": [],
-   "canada": true,
-   "date": "Dec 11"
-  },
-  {
-   "title": "CBS Detective Series EINSTEIN With Matthew Gray Gubler Debuts This February: Filmed in Montreal",
-   "url": "https://hollywoodnorthbuzz.com/2026/12/cbs-detective-series-einstein-with-matthew-gray-gubler-debuts-this-february-filmed-in-montreal.html",
-   "source": "Hollywood North Buzz",
-   "category": "canada",
-   "prov": [
-    "QC"
-   ],
-   "canada": true,
-   "date": "Dec 11"
-  },
-  {
-   "title": "CMF Demographic Report tracks screen representation gains for women, those with disabilities",
-   "url": "https://broadcastdialogue.com/cmf-demographic-report-tracks-screen-representation-gains-for-women-those-with-disabilities/",
-   "source": "Broadcast Dialogue",
-   "category": "canada",
-   "prov": [],
-   "canada": true,
-   "date": "Dec 11"
+   "date": "Dec 12"
   }
  ]
 }
