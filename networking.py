@@ -7,7 +7,7 @@ import html
 import topics, provinces
 
 e = html.escape
-AS_OF = "November 30, 2026"
+AS_OF = "December 14, 2026"
 CONTACT = "postproductioncanada@gmail.com"
 
 # Featured: the event where the industry meets policymakers. Facts from the CMPA's Prime Time page and its November 2026 email.
@@ -32,10 +32,10 @@ EVENTS = [
      "Lille, France", "Series Mania, with Telefilm Canada and SODEC",
      "https://sodec.gouv.qc.ca/presence-internationale/series-mania/en",
      "The Directors Guild of Canada announced that Canada and Quebec were selected as the 2027 Guests of Honour, with Telefilm and SODEC representatives in Lille to build partnerships. DGC National's newsletter listed the Series Mania Market Accelerator, with market dates of March 23 to 25, 2027; applications closed November 23, 2026. Playback's industry calendar lists the festival as March 19 to 26, 2027."),
-    ("Register by Dec 4, 2026; market Feb 10 to 16, 2027", "Canada Pavilion at the European Film Market (EFM)",
+    ("Market Feb 10 to 16, 2027", "Canada Pavilion at the European Film Market (EFM)",
      "Berlin, Germany", "Telefilm Canada",
      "https://telefilm.ca/en",
-     "Telefilm Canada's call for entry lists the Canada Pavilion at the EFM, with a deadline to register through Telefilm of December 4, 2026."),
+     "Telefilm Canada's call for entry lists the Canada Pavilion at the EFM, Registration through Telefilm closed December 4, 2026."),
     ("Register by Jan 17, 2027; market May 16 to 19, 2027", "Cannes 2027: the Short Film Corner",
      "Cannes, France", "Telefilm Canada",
      "https://telefilm.ca/en",
@@ -52,24 +52,8 @@ EVENTS = [
      "Online, free", "Blackmagic Design",
      "https://www.blackmagicdesign.com/event/davinci-resolve-online-seminars",
      "A free 90-minute seminar for DaVinci Resolve 21. Then, all at 9 a.m. ET: Feb 19 (Creative Looks with AI Tools), Feb 26 (Fairlight Fundamentals for Video Editors), Mar 19 (Getting Started with Fusion Motion Graphics) and Mar 25, 2027 (Creativity from Photo to Video)."),
-    ("Dec 1, 2026, 7 p.m. ET", "'Tis the Season to Make a MOW",
-     "Online (Zoom)", "Canadian Cinema Editors",
-     "https://cceditors.ca/events",
-     "Editors Daria Ellerman, Saeed Vahidi and Arlein Wharf-Garcia on cutting holiday movies, often in midsummer."),
-    ("Dec 2, 2026, 7 p.m.", "Edmonton Holiday Social", "RED STAR, 10534 Jasper Ave, Edmonton",
-     "Canadian Cinema Editors", "https://cceditors.ca/events", "Non-members welcome. Members get a first drink free; RSVP so you're on the list. This social is no longer on the CCE listing, so confirm with CCE before you go."),
-    ("Dec 3, 2026, 2 p.m. ET", "Telefilm Canada Annual Public Assembly",
-     "Online, streamed on Telefilm Canada's YouTube channel", "Telefilm Canada",
-     "https://broadcastdialogue.com/canadian-production-hits-10-17b-driven-by-foreign-services-telefilm-report/",
-     "Broadcast Dialogue reports that CEO Julie Roy and Board Chair Sylvain Lafrance will answer industry questions and outline priorities for the coming fiscal year. The link goes to that report, which has the details; we have not yet found the listing on Telefilm's own site."),
-    ("Dec 3, 2026, 6:30 p.m.", "Toronto Holiday Social", "Paupers Pub, 539 Bloor St W, Toronto",
-     "Canadian Cinema Editors", "https://cceditors.ca/events", "Non-members welcome. Members get a first drink free; RSVP on the CCE page. The CCE event page also shows Nov 30 in its date field, so confirm the date."),
-    ("Dec 3, 2026", "Ottawa Holiday Social", "National Gallery of Canada, then Pubwells",
-     "Canadian Cinema Editors", "https://cceditors.ca/events", "Non-members welcome. RSVP on the CCE page. This social is no longer on the CCE listing, so confirm with CCE before you go."),
-    ("Dec 4, 2026", "Calgary Holiday Social", "Veranda at the Stables, 200-2566 Flanders Ave",
-     "Canadian Cinema Editors", "https://cceditors.ca/events", "Non-members welcome. RSVP on the CCE page. This social is no longer on the CCE listing, so confirm with CCE before you go."),
-    ("Dec 6, 2026", "Halifax Holiday Social", "Antojo Tacos, 1667 Argyle St, Halifax",
-     "Canadian Cinema Editors", "https://cceditors.ca/events", "Non-members welcome. RSVP on the CCE page. This social is no longer on the CCE listing, so confirm with CCE before you go."),
+    ("Dec 15, 2026, 7 p.m.", "Winnipeg Holiday Social", "Devil May Care Brewing Company, Winnipeg",
+     "Canadian Cinema Editors", "https://cceditors.ca/events", "Non-members welcome. Members get a first drink free; RSVP on the CCE page so you're on the list."),
     ("Feb 4 to 7, 2027", "EditCon 2027, the 10th annual",
      "Online, plus in-person panels in eight cities", "Canadian Cinema Editors",
      "https://cceditors.ca/editcon-2027/",
@@ -81,7 +65,6 @@ EXTRA = {}
 
 # Festivals and markets across Canada: (province, name, city, dates, url). Dates from Playback's industry calendar.
 FESTIVALS = [
-    ("BC", "Whistler Film Festival", "Whistler", "Dec 2 to 6, 2026", "https://www.whistlerfilmfestival.com/"),
     ("ON", "Prime Time (Canadian Media Producers Association)", "Ottawa", "Jan 27 to 29, 2027", "https://cmpa.ca/prime-time/"),
     ("BC", "Victoria Film Festival", "Victoria", "Feb 5 to Mar 14, 2027", "https://film-fest-report.com/2027-film-festival-dates"),
     ("YT", "Available Light Film Festival", "Whitehorse", "Feb 11 to 27, 2027", "https://film-fest-report.com/2027-film-festival-dates"),
@@ -89,6 +72,7 @@ FESTIVALS = [
     ("QC", "Regard, Saguenay International Short Film Festival", "Saguenay", "Mar 17 to 21, 2027", "https://festivalregard.com/en/call-for-entries"),
     ("YT", "Dawson City International Short Film Festival", "Dawson City", "Mar 25 to 28, 2027", "https://www.dawsonfilmfest.com/submit.html"),
     ("ON", "Canadian Film Fest", "Toronto", "Mar 30 to Apr 4, 2027", "https://www.canfilmfest.ca"),
+    ("CA", "National Canadian Film Day (REEL CANADA)", "Across Canada", "Apr 14, 2027 · screenings nationwide; anyone can host one", "https://canfilmday.ca/"),
     ("ON", "Hot Docs Festival", "Toronto", "Apr 23 to May 2, 2027", "https://hotdocs.ca/festivals/hot-docs-festival"),
     ("BC", "DOXA Documentary Film Festival", "Vancouver", "Apr 29 to May 9, 2027", "https://www.doxafestival.ca/"),
     ("QC", "Les Sommets du cinéma d'animation", "Montréal", "May 3 to 8, 2027 · animation festival; Canadian film entries close Feb 5, 2027", "https://www.sommetsanimation.com"),
@@ -97,9 +81,11 @@ FESTIVALS = [
     ("AB", "Banff World Media Festival", "Banff", "June 13 to 16, 2027 (Playback lists to June 17)", "https://banffmediafestival.playbackonline.ca/"),
     ("QC", "Fantasia International Film Festival", "Montréal", "July 15 to Aug 1, 2027", "https://fantasiafestival.com/en/"),
     ("MB", "Gimli International Film Festival", "Gimli", "July 21 to 25, 2027", "https://www.gimlifilm.com"),
+    ("ON", "Dufferin Film Festival", "Orangeville", "Aug 20 to 22, 2027 · Canadian short films", "https://filmfreeway.com/DufferinFilmFestival"),
     ("NS", "Atlantic International Film Festival", "Halifax", "Sept 15 to 22, 2027", "https://atlanticfilmfestival.ca/"),
     ("ON", "Cinéfest Sudbury International Film Festival", "Sudbury", "Sept 18 to 26, 2027", "https://cinefest.com/"),
     ("ON", "Forest City Film Festival", "London", "Oct 15 to 24, 2027", "https://fcff.ca"),
+    ("BC", "Whistler Film Festival", "Whistler", "Dec 1 to 5, 2027", "https://www.whistlerfilmfestival.com/"),
 ]
 # Annual festivals that just ran, with next dates not posted yet when this page was built.
 WRAPPED = [
