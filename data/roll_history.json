@@ -1,70 +1,4 @@
 {
- "2026-12-01": {
-  "date": "2026-12-01",
-  "compiled": "9:10 AM ET",
-  "day": "TUE DEC 1",
-  "items": [
-   {
-    "title": "Toronto Black Film Festival Celebrates Black History Month and Honours Actor Ernie Hudson",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMlowN3Ryc013VEJWTVBBQ0pnbDAxSDJJZzZjdmdxcEdGQ1M4U0lNc05hZ3Q4MWUwY0tHYTJ0MGpvbl9kQlhrRWFzaUhOSlF2bnYyWmxaUVc4eXo5NVFHTFk2Ri12SjNUSERUdW56U2J0ZV9FdTBVZFE2ZHNJdVdDcVRKbk5ZNVZlNVJqZnlvTm02c1p4RmItSmtBZXJscjhyUHNmY3VEYlBZQ1YzZW1UVE5sZGE5ampCc0hhYi1BV05EOGJ6LUxhSEdRazJnOXhkMjU2OTdUcUxvMUdVYVE?oc=5",
-    "source": "PR Newswire Canada",
-    "category": "business",
-    "prov": [
-     "ON"
-    ],
-    "canada": true,
-    "date": "Dec 1"
-   },
-   {
-    "title": "Episode 137: EditCon 2026: Toronto – Editing in Comedy",
-    "url": "https://cceditors.ca/2026/11/episode-137-editcon-2026-toronto-editing-in-comedy/",
-    "source": "Canadian Cinema Editors",
-    "category": "editing",
-    "prov": [
-     "ON"
-    ],
-    "canada": true,
-    "date": "Nov 30"
-   },
-   {
-    "title": "Celebrating Our Members at Camerimage 2026",
-    "url": "https://csc.ca/celebrating-our-members-at-camerimage-2026/?utm_source=rss&utm_medium=rss&utm_campaign=celebrating-our-members-at-camerimage-2026",
-    "source": "Canadian Society of Cinematographers",
-    "category": "canada",
-    "prov": [],
-    "canada": true,
-    "date": "Nov 30"
-   },
-   {
-    "title": "Muse names Tara Jan as VP of unscripted production",
-    "url": "https://cartt.ca/muse-names-tara-jan-as-vp-of-unscripted-production/",
-    "source": "Cartt.ca",
-    "category": "canada",
-    "prov": [],
-    "canada": true,
-    "date": "Nov 30"
-   },
-   {
-    "title": "KOTV adds creative consultant to accelerate international growth",
-    "url": "https://playbackonline.ca/2026/11/30/kotv-adds-creative-consultant-to-accelerate-international-growth/",
-    "source": "Playback",
-    "category": "canada",
-    "prov": [],
-    "canada": true,
-    "date": "Nov 30"
-   },
-   {
-    "title": "Hot Sheet: The Body debuts with high Canadian demand",
-    "url": "https://playbackonline.ca/2026/11/30/hot-sheet-the-body-debuts-with-high-canadian-demand/",
-    "source": "Playback",
-    "category": "canada",
-    "prov": [],
-    "canada": true,
-    "date": "Nov 30"
-   }
-  ],
-  "reconstructed": false
- },
  "2026-12-02": {
   "date": "2026-12-02",
   "compiled": "9:14 AM ET",
@@ -780,6 +714,68 @@
     "prov": [],
     "canada": true,
     "date": "Dec 11"
+   }
+  ],
+  "reconstructed": false
+ },
+ "2026-12-13": {
+  "date": "2026-12-13",
+  "compiled": "8:26 AM ET",
+  "day": "SUN DEC 13",
+  "items": [
+   {
+    "title": "OpenAI GPT-6.3 Astra Released – Native Video and Audio Understanding, Storyboard-Based Video Editing, Persistent Mode",
+    "url": "https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/",
+    "source": "CineD",
+    "category": "audio",
+    "prov": [],
+    "canada": false,
+    "date": "Dec 13"
+   },
+   {
+    "title": "Sony FX5: Nearly Five Hours of 5K 16-Bit RAW on a Single 960GB Card",
+    "url": "https://ymcinema.com/2026/12/13/sony-fx5-5k-16-bit-raw-recording/",
+    "source": "YMCinema",
+    "category": "gear",
+    "prov": [],
+    "canada": false,
+    "date": "Dec 13"
+   },
+   {
+    "title": "The New York Times to Acquire Letterboxd – Platform Stays Free, Founders Stay On, Base Remains in New Zealand",
+    "url": "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand/",
+    "source": "CineD",
+    "category": "gear",
+    "prov": [],
+    "canada": false,
+    "date": "Dec 12"
+   },
+   {
+    "title": "‘Canada’s Drag Race’ Season 7, Episode 4 power ranking: Reading Battle scars",
+    "url": "https://xtramagazine.com/culture/canadas-drag-race-season-7-episode-4-power-ranking-286100",
+    "source": "Xtra Magazine",
+    "category": "story",
+    "prov": [],
+    "canada": true,
+    "date": "Dec 12"
+   },
+   {
+    "title": "Netflix Approved Cameras in 2026: What the Production Guides Reveal About Modern Cinematography",
+    "url": "https://ymcinema.com/2026/12/12/netflix-approved-cameras-2026/",
+    "source": "YMCinema",
+    "category": "gear",
+    "prov": [],
+    "canada": false,
+    "date": "Dec 12"
+   },
+   {
+    "title": "Capitol Theatre’s 2027 season celebrates ‘Who We Are,’ Canadian productions",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb3hxLXdhRFpvX0ZULUZtaEpqNXF3VHN5UURZVzJmNllnSmJyc3dDSElvcEpwc2QtVDE5T2tZTVZOUXgxRTUxZUI3ZjFyX25YMUVONjJLLVc0TmhFQ2NvenlzR3RnbjdoSFNsOHNCSDVDSmxsVlhERVRZNXZveUdQMjY4WlQ2TVh6ZTBXTUNtdUFHYmpEM1BQVTBIcmFpX2N0aFo0RXBuRQ?oc=5",
+    "source": "GRANT HAVEN MEDIA",
+    "category": "canada",
+    "prov": [],
+    "canada": true,
+    "date": "Dec 12"
    }
   ],
   "reconstructed": false

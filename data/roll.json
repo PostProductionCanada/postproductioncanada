@@ -1,61 +1,65 @@
 {
- "date": "2026-12-13",
- "compiled": "8:26 AM ET",
- "day": "SUN DEC 13",
+ "date": "2026-12-14",
+ "compiled": "8:57 AM ET",
+ "day": "MON DEC 14",
  "items": [
   {
-   "title": "OpenAI GPT-6.3 Astra Released – Native Video and Audio Understanding, Storyboard-Based Video Editing, Persistent Mode",
-   "url": "https://www.cined.com/openai-gpt-6-3-astra-video-audio-understanding-storyboard-editing/",
-   "source": "CineD",
-   "category": "audio",
-   "prov": [],
-   "canada": false,
-   "date": "Dec 13"
-  },
-  {
-   "title": "Sony FX5: Nearly Five Hours of 5K 16-Bit RAW on a Single 960GB Card",
-   "url": "https://ymcinema.com/2026/12/13/sony-fx5-5k-16-bit-raw-recording/",
-   "source": "YMCinema",
-   "category": "gear",
-   "prov": [],
-   "canada": false,
-   "date": "Dec 13"
-  },
-  {
-   "title": "The New York Times to Acquire Letterboxd – Platform Stays Free, Founders Stay On, Base Remains in New Zealand",
-   "url": "https://www.cined.com/new-york-times-to-acquire-letterboxd-stays-free-founders-stay-new-zealand/",
-   "source": "CineD",
-   "category": "gear",
-   "prov": [],
-   "canada": false,
-   "date": "Dec 12"
-  },
-  {
-   "title": "‘Canada’s Drag Race’ Season 7, Episode 4 power ranking: Reading Battle scars",
-   "url": "https://xtramagazine.com/culture/canadas-drag-race-season-7-episode-4-power-ranking-286100",
-   "source": "Xtra Magazine",
-   "category": "story",
-   "prov": [],
+   "title": "Toronto Film Critics Association Picks ‘You Can See Everything’ as Best Film of 2026",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaTHVpUUxrdjZpQjZHY05JT0dwNFVXWmtEd3hyVEFXYkdjaGQzUDFNZUhaNzhUYVd3NmZhUXJ2NFhULUpUWnpiSmxEd0hrZnBZWG9vSDROVlFic1ByRlJXQ2NhcmMxUFE?oc=5",
+   "source": "IMDb",
+   "category": "canada",
+   "prov": [
+    "ON"
+   ],
    "canada": true,
-   "date": "Dec 12"
+   "date": "Dec 14"
   },
   {
-   "title": "Netflix Approved Cameras in 2026: What the Production Guides Reveal About Modern Cinematography",
-   "url": "https://ymcinema.com/2026/12/12/netflix-approved-cameras-2026/",
-   "source": "YMCinema",
-   "category": "gear",
-   "prov": [],
-   "canada": false,
-   "date": "Dec 12"
-  },
-  {
-   "title": "Capitol Theatre’s 2027 season celebrates ‘Who We Are,’ Canadian productions",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb3hxLXdhRFpvX0ZULUZtaEpqNXF3VHN5UURZVzJmNllnSmJyc3dDSElvcEpwc2QtVDE5T2tZTVZOUXgxRTUxZUI3ZjFyX25YMUVONjJLLVc0TmhFQ2NvenlzR3RnbjdoSFNsOHNCSDVDSmxsVlhERVRZNXZveUdQMjY4WlQ2TVh6ZTBXTUNtdUFHYmpEM1BQVTBIcmFpX2N0aFo0RXBuRQ?oc=5",
-   "source": "GRANT HAVEN MEDIA",
+   "title": "India-Canada trade pact: Odisha's mineral wealth set for global exposure",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdjZBU0FtdjdZeElhT0dOYWl5cWxLQ0JLNWZlanQ0QTMwMVEtZU9SOEs1ckdGQnJFRThkTXVNQTVtX082U210Smp2OG1JbTZVUmkzRWdESGVhUlBBUWp6endQMEp4czRyU1NTWGJIUi05Qlk4RjZLall4ajItQzdxWE1CUjlHcnp0WnFtbHRpLWdlRTllcG90N3A1dUk2X25tWTA3Q2xkamkwa1BRZkpTanBKcWFTVFdSQ2xZcGtjUWxlSklDUVJBVC1URUctY2dKdlRhaVBwZW5CLVBDLVpzcXFKX3NlUVJPbXg3OTBR?oc=5",
+   "source": "Dailyhunt",
    "category": "canada",
    "prov": [],
    "canada": true,
-   "date": "Dec 12"
+   "date": "Dec 14"
+  },
+  {
+   "title": "You Can See Everything Tops Toronto Film Critics Association’s Award Winners",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTNwTFMtUGZsMGtKSVlYeTlIbV8wRk53M2x5R1hRcGpEczlPZGxMaXl6N3NJR1htMXpvdFBZV1BpU0VyYXRmVFBXMVZGZHZ1Nkx0WjFBRlpQV05VcWlwZmd3YTRyamY4XzVsQnZVSWtPZTVncFpLa1N1aDJaM1JzTl9BdnJWd2ZIeHZQWnRsNmdGcHRJTkFaVUo1WUhiYjg3anc?oc=5",
+   "source": "POV Magazine",
+   "category": "business",
+   "prov": [
+    "ON"
+   ],
+   "canada": true,
+   "date": "Dec 14"
+  },
+  {
+   "title": "Stars align for Australian Canadian Co-production now filming in Melbourne",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdm8ta2JHQ1VZQUVZNE55VTl6bUo5VHNXQ2NvTkx3NW8xbndOaTQ2b2czT0JQUm5kYUxwMkhjTEV1Nkl3M09HZGhEUWIwSk1DUUlxWmhLY0lqbHZKVklkcmt3RkdmbjY1cGIzdjFyQUVRWDZ2V3dZWi1odmpSaTdxTDNEMjJZWk5CX1E5QkQyYVJ0QVdMRFJFTDBDVEtIbGZnY21YYmxXX3lCQWtNRDY3MUxCV0sycnM?oc=5",
+   "source": "FilmInk",
+   "category": "business",
+   "prov": [],
+   "canada": true,
+   "date": "Dec 13"
+  },
+  {
+   "title": "AI-Generated Sci-Fi Film \"Gods Don't Give Gifts\" Opens in Canadian Theatres in January 2027",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY25jYWJ4MmE3SVhkeWlzVnlPbzk3MUZSWDNoTzBqclMwUk9ZUlJpVzlYTjFENWVYRXBGYmxDUEtTV1RqSjJHVUhvbVVBQWF3S2Y2U0xaa0hscm1EOXd0NU9kTXZlbkt1czlKZDR1NG90S29HMXprdXdFbUZzQ1JiZHJNTkNNOUV6QkMwV2JjOVY?oc=5",
+   "source": "Wisevoter",
+   "category": "business",
+   "prov": [],
+   "canada": true,
+   "date": "Dec 13"
+  },
+  {
+   "title": "Would you pay to watch a movie made with AI? One is coming to Canada",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRVdQR21NX19kM19HSUs3U282djJuZ2phbzB6ZGN0cVJ0NzBzdGFUdTc5UG5lQ1hQSnY1bjU5YjFxUzNJVjhGX21hSml0V3ZxMWRva1k2Qko5a3JoRF9BanF3a1hwX0RVU2F5Y09fbjBvbWk5S3ZZZG5aZG9VUEowdFJ0dTNuNENZYzFjZDZXLUJtUXQ3UGhpR0pwMXc5YzZVdkx2czFZSDRJckptUlNmTEp3?oc=5",
+   "source": "CP24",
+   "category": "canada",
+   "prov": [],
+   "canada": true,
+   "date": "Dec 13"
   }
  ]
 }
