@@ -72,8 +72,8 @@ EVENTS = [
      "Canadian Cinema Editors", "https://cceditors.ca/events", "Non-members welcome. RSVP on the CCE page. This social is no longer on the CCE listing, so confirm with CCE before you go."),
     ("Feb 4 to 7, 2027", "EditCon 2027, the 10th annual",
      "Online, plus in-person panels in eight cities", "Canadian Cinema Editors",
-     "https://cceditors.ca/sponsorship",
-     "A conference on the art of picture editing. The CCE says it will run 10 virtual panels and 10 in-person panels in Toronto, Montreal, Vancouver, Edmonton, Halifax, Winnipeg, Whitehorse and St. John's, plus two EditCon podcast episodes released to everyone on Jan 1 and Feb 1. We have not found 2027 ticket prices yet. In 2026, non-member tickets were $99."),
+     "https://cceditors.ca/editcon-2027/",
+     "A conference on the art of picture editing. The CCE has now posted the 2027 programme: virtual panels online, in-person panels on Saturday Feb 6 in Toronto, Montreal, Vancouver, Edmonton, Halifax, Winnipeg, Whitehorse and St. John's, a virtual trivia night on Feb 4 and breakout rooms on Feb 7. Jennifer Lame, ACE talks about THE ODYSSEY, and one of the two podcast episodes released to everyone (Jan 1 and Feb 1) features Curt Lobb of NIRVANNA THE BAND THE SHOW THE MOVIE. Other panels cover editors and composers on NORTH OF NORTH, horror editing, and found footage in documentaries. Tickets: the CCE's Instagram lists non-member prices of $59 for virtual only and $99 for in-person plus virtual, but its own ticket pages still carry 2026 wording, so check them before you buy."),
 ]
 
 # Extra action links on an event, keyed by its title: (label, url)
