@@ -17,6 +17,7 @@ PLAYBACK_OCT = "https://playbackonline.ca/2026/10/05/cmpa-expands-board-ahead-of
 GEIST_NOV = ("https://www.michaelgeist.ca/2026/11/back-of-the-napkin-cultural-policy-the-governments-600-million-streaming-plan-"
              "copies-the-crtc-decision-it-killed-at-more-than-double-the-cost")
 WIDC_PR = "https://gat.ca/portfolio/vancouver-filmmaker-yuqi-kang-wins-2026-widc-feature-film-award"
+FILMONTARIO_FES = "https://www.filmontario.ca/filmontario-statement-on-the-fall-economic-statement"
 CMF_SITE = "https://cmf-fmc.ca/"
 TELEFILM_SITE = "https://telefilm.ca/en"
 CCC_RELEASE = ("https://www.canada.ca/en/canadian-heritage/news/2026/11/government-of-canada-launches-consultations-on-the-canada-creative-credit-"
@@ -51,6 +52,7 @@ CHANGES = [
     ("Nov 27, 2026.", "Canadian Heritage launched consultations on the Canada Creative Credit, a proposed tax credit for artists on up to $45,000 of qualifying income. The online questionnaire is open until January 15, 2027.", "Canadian Heritage news release", CCC_RELEASE),
     ("Nov 24, 2026.", "Policy Options published an analysis of the $600 million. It reports the minister's position that investment will be adjusted once the new CRTC rules are final, and its author says the full amount may not last.", "Policy Options", POLICY_OPTIONS),
     ("Nov 8, 2026.", "Canadian Heritage published how the $600 million is divided: seven recipients, led by $213.4M for the Canada Media Fund.", "Canadian Heritage backgrounder", BACKGROUNDER),
+    ("Oct 29, 2026.", "Ontario's Fall Economic Statement proposed moving eligibility for the OCASE tax credit, the 18% credit for computer animation and special effects, solely to film and television producers. FilmOntario says the final wording and details will not be available until the 2027 Budget. If you work at an Ontario Visual Effects, animation or post house, watch that Budget.", "FilmOntario statement", FILMONTARIO_FES),
     ("Sep 15, 2026.", "The federal government proposed the Productivity Mega Deduction: an immediate write-off of the full cost of most depreciable equipment, including computers and software, bought on or after Sept 15, 2026. It is a proposal, not law.", "Department of Finance backgrounder", PMD_FIN),
 ]
 
