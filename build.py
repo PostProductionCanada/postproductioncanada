@@ -711,7 +711,8 @@ CATS = {"canada": ("🇨🇦", "Canada"), "editing": ("✂️", "Picture Editing
         "cmpa": ("📢", "CMPA"),
         "avid": ("🎛️", "Avid"),
         "green": ("🌱", "Green & Sustainability"),
-        "sdesign": ("🔊", "Sound Design")}
+        "sdesign": ("🔊", "Sound Design"),
+        "youtube": ("▶️", "YouTube")}
 GREEN_RE = re.compile(r"\b(sustainab\w*|green (production|screen|post|film|set|shoot)\w*|carbon (footprint|neutral|reduction|emission\w*|calculator|literate)|net[- ]zero|climate (change|action|crisis|storytelling)|eco[- ]friendly|reel green|albert|zero[- ]waste|clean energy|environmental (impact|footprint))\b", re.I)
 SDESIGN_RE = re.compile(r"\b(sound design\w*|sound effects?|sfx|foley (artists?|work|stages?|studios?|editors?|sounds?|team|mix\w*)|on foley|soundscape\w*|sound librar\w+|creature (voice|sounds?))\b", re.I)
 AVID_RE = re.compile(r"\bavid\b|media composer|pro tools|sibelius|nexis|mediacentral", re.I)
@@ -998,6 +999,7 @@ def load_picks(now):
 BODY_SECTIONS = {
     "CMPA": ("📢 Latest from the CMPA", "https://cmpa.ca/", "cmpa.ca", "Press releases from the Canadian Media Producers Association."),
     "LinkedIn": ("💼 Industry voices on LinkedIn", "https://www.linkedin.com/", "linkedin.com", "Articles from industry voices on LinkedIn. LinkedIn blocks automated readers, so these are added by hand and some show no date."),
+    "YouTube": ("▶️ YouTube: videos we like", "https://www.youtube.com/", "youtube.com", "Videos about editing, colour and AI in Post Production that we have watched and liked, added by hand with our own take."),
     "Avid": ("🎛️ Latest from Avid", "https://www.avid.com/press-room", "avid.com", "Press releases and release notes from Avid, maker of Media Composer and Pro Tools."),
 }
 
@@ -1016,7 +1018,7 @@ def curated_items(now):
         src = r.get("source", "")
         label = "LinkedIn · " + r["by"] if src == "LinkedIn" and r.get("by") else src
         out.append({"title": r["title"], "url": r["url"], "date": d, "source": label, "excerpt": r.get("note", ""),
-                    "category": "gear" if src == "Avid" else "canada", "canada_only": False, "google": False, "intl": False,
+                    "category": "gear" if src == "Avid" else ("youtube" if src == "YouTube" else "canada"), "canada_only": False, "google": False, "intl": False,
                     "filter": False, "require": None, "curated": True})
     return out
 

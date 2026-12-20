@@ -222,20 +222,6 @@
       ],
       "expires_days": 45,
       "note": "A stop-motion and cutout short from Georgia has qualified for the 2027 Oscars, and its festival run included the Best Design craft award at Ottawa. A small independent short got there with help from a Canadian festival prize."
-    },
-    {
-      "date": "2026-12-20",
-      "source": "YouTube (Waqas Qazi)",
-      "title": "I Gave DaVinci Resolve Its Own JARVIS",
-      "url": "https://www.youtube.com/watch?v=rxeghDDtW5I",
-      "cats": [
-        "ai",
-        "aitools",
-        "editing"
-      ],
-      "expires_days": 30,
-      "note": "A colour grading teacher talks an AI agent called Skydive through a music video grade in DaVinci Resolve, mostly by voice: matching shots, building a 1970s Miami look in a plugin, tracking a face. It misfires, and he says so (asking it to change the water also changed a shirt). We watched it, and our take is that it shows a creative, conversational way to grade with very little keyboard, and hints at cutting footage, grading it and delivering it the same way. One creator's demo, not a tested workflow, and we have not tried the tool.",
-      "note_fr": "Un enseignant en étalonnage demande à un agent d'IA appelé Skydive de réaliser l'étalonnage d'un vidéoclip dans DaVinci Resolve, surtout à la voix : harmoniser les plans, créer un look Miami des années 1970 dans un plugiciel, suivre un visage. L'agent se trompe, et il le dit (demander de changer l'eau a aussi changé une chemise). Nous l'avons regardée, et selon nous elle montre une façon créative et conversationnelle d'étalonner avec très peu de clavier, et laisse entrevoir le montage, l'étalonnage et la livraison faits de la même façon. Une démonstration d'un seul créateur, pas un flux de travail éprouvé, et nous n'avons pas essayé l'outil."
     }
   ],
   "bodies": [
@@ -302,6 +288,15 @@
       "url": "https://www.linkedin.com/pulse/canada-wants-its-content-seen-who-investing-making-audiences-rodger-j5mwc/",
       "date": "2026-10-29",
       "note": "Argues Canada funds production far more than marketing and audience-building, citing a January 2026 CRTC-commissioned study, and calls for a national audience-development strategy."
+    },
+    {
+      "title": "I Gave DaVinci Resolve Its Own JARVIS",
+      "url": "https://www.youtube.com/watch?v=rxeghDDtW5I",
+      "date": "2026-12-20",
+      "source": "YouTube",
+      "by": "Waqas Qazi",
+      "expires_days": 120,
+      "note": "A colour grading teacher talks an AI agent called Skydive through a music video grade in DaVinci Resolve, mostly by voice: matching shots, building a 1970s Miami look in a plugin, tracking a face. It misfires, and he says so (asking it to change the water also changed a shirt). We watched it, and our take is that it shows a creative, conversational way to grade with very little keyboard, and hints at cutting footage, grading it and delivering it the same way. One creator's demo, not a tested workflow, and we have not tried the tool."
     }
   ],
   "parked": [
