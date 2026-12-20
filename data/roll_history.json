@@ -1,66 +1,4 @@
 {
- "2026-12-07": {
-  "date": "2026-12-07",
-  "compiled": "8:24 AM ET",
-  "day": "MON DEC 7",
-  "items": [
-   {
-    "title": "Phil Lord And Chris Miller On The Challenges Of Animating ‘Spider-Man: Beyond The Spider-Verse’ For IMAX As First Teaser Debuts Online",
-    "url": "https://www.cartoonbrew.com/feature-film/beyond-the-spider-verse-trailer-phil-lord-chris-miller-270179.html",
-    "source": "Cartoon Brew",
-    "category": "animation",
-    "prov": [],
-    "canada": false,
-    "date": "Dec 7"
-   },
-   {
-    "title": "SmallRig Cage Kit for FUJIFILM X-T6 Introduced – Three-Point Lock, HawkLock NATO Rails, Arca-Type Base",
-    "url": "https://www.cined.com/smallrig-cage-kit-for-fujifilm-x-t6-introduced-three-point-lock-hawklock-nato-rails-arca-type-base/",
-    "source": "CineD",
-    "category": "gear",
-    "prov": [],
-    "canada": false,
-    "date": "Dec 7"
-   },
-   {
-    "title": "Lensrentals 2026: Canon RF passes Sony E-mount",
-    "url": "https://www.redsharknews.com/lensrentals-2026-canon-rf-sony-compact-cameras",
-    "source": "RedShark News",
-    "category": "story",
-    "prov": [],
-    "canada": false,
-    "date": "Dec 7"
-   },
-   {
-    "title": "INT DCP Baker v2 Released – Direct EXT3 Writing, Four Drives at Once, Intel Mac Support",
-    "url": "https://www.cined.com/int-dcp-baker-v2-released-direct-ext3-writing-four-drives-at-once-intel-mac-support/",
-    "source": "CineD",
-    "category": "gear",
-    "prov": [],
-    "canada": false,
-    "date": "Dec 7"
-   },
-   {
-    "title": "(Not Boring) Camera: iPhone App of the Year 2026",
-    "url": "https://www.redsharknews.com/not-boring-camera-iphone-app-of-year-2026",
-    "source": "RedShark News",
-    "category": "gear",
-    "prov": [],
-    "canada": false,
-    "date": "Dec 7"
-   },
-   {
-    "title": "2027 Oscars Short Film Contenders: ‘When The Sea Was Calm’ Director Mamuka Tkeshelashvili (EXCLUSIVE ANIMATIC)",
-    "url": "https://www.cartoonbrew.com/awards/when-the-sea-was-calm-mamuka-tkeshelashvili-270159.html",
-    "source": "Cartoon Brew",
-    "category": "animation",
-    "prov": [],
-    "canada": false,
-    "date": "Dec 6"
-   }
-  ],
-  "reconstructed": false
- },
  "2026-12-08": {
   "date": "2026-12-08",
   "compiled": "8:23 AM ET",
@@ -776,6 +714,72 @@
     "prov": [],
     "canada": true,
     "date": "Dec 17"
+   }
+  ],
+  "reconstructed": false
+ },
+ "2026-12-19": {
+  "date": "2026-12-19",
+  "compiled": "12:08 PM ET",
+  "day": "SAT DEC 19",
+  "items": [
+   {
+    "title": "‘Canada’s Drag Race’ Season 7, Episode 5 power ranking: Plastic on the runway",
+    "url": "https://xtramagazine.com/culture/canadas-drag-race-season-7-episode-5-power-ranking-286273",
+    "source": "Xtra Magazine",
+    "category": "story",
+    "prov": [],
+    "canada": true,
+    "date": "Dec 19"
+   },
+   {
+    "title": "7 newly released movies and TV shows that were filmed on Vancouver Island",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOFhpcEJadDc0QTVKREtrY2FtUWJ4QzRKaUxuMi1UbDloUkJFNjlsM0hINFRHUG1sTUJ1Zmk0UWJ6SDdYZ1JDTE43cjJOWUtfeW5MYlVKN29MZ3lMbkVLLWVuYWVoU3pwM3VNcndZcDV4ZGdNbTJubXk1NkNiZE1CcXY1UzRSeW1yRVBhbDliUUhONUNCemN5b3hfQUl6UGFIWThPZjRPN0dCZFU?oc=5",
+    "source": "Victoria Buzz",
+    "category": "business",
+    "prov": [
+     "BC"
+    ],
+    "canada": true,
+    "date": "Dec 18"
+   },
+   {
+    "title": "Fleetwood Mac Documentary Will Have Its Canadian Theatrical Premiere at Toronto’s Hot Docs Ted Rogers Cinema",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTjk0MU9neVJWUTllNWloNmtmSk54OXhfMzhVMmNhVnhFNU5ITXppQnhVWkR6Y1JidFF6aERBeWhzal9laVBNOGFDZG1QZFhWc1V4TnFpLUM1alJDeXVSYThqZ3ZfVVVITWp0RGtZajYtYlBRY3daLXk1NEsxTkhiNnBKMVh4V2hsS3FJ?oc=5",
+    "source": "Billboard",
+    "category": "canada",
+    "prov": [
+     "ON"
+    ],
+    "canada": true,
+    "date": "Dec 18"
+   },
+   {
+    "title": "Stars align for Australian Canadian Co-production now filming in Melbourne",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdm8ta2JHQ1VZQUVZNE55VTl6bUo5VHNXQ2NvTkx3NW8xbndOaTQ2b2czT0JQUm5kYUxwMkhjTEV1Nkl3M09HZGhEUWIwSk1DUUlxWmhLY0lqbHZKVklkcmt3RkdmbjY1cGIzdjFyQUVRWDZ2V3dZWi1odmpSaTdxTDNEMjJZWk5CX1E5QkQyYVJ0QVdMRFJFTDBDVEtIbGZnY21YYmxXX3lCQWtNRDY3MUxCV0sycnM?oc=5",
+    "source": "FilmInk",
+    "category": "business",
+    "prov": [],
+    "canada": true,
+    "date": "Dec 18"
+   },
+   {
+    "title": "Vividata Fall 2026 Cross-Media Update: Social time falls as audio, TV hold",
+    "url": "https://broadcastdialogue.com/vividata-fall-2026-cross-media-update-social-time-falls-as-audio-tv-hold/",
+    "source": "Broadcast Dialogue",
+    "category": "canada",
+    "prov": [],
+    "canada": true,
+    "date": "Dec 18"
+   },
+   {
+    "title": "Corus Entertainment is Broadcast Dialogue’s 2026 Newsmaker of the Year",
+    "url": "https://broadcastdialogue.com/corus-entertainment-is-broadcast-dialogues-2026-newsmaker-of-the-year/",
+    "source": "Broadcast Dialogue",
+    "category": "canada",
+    "prov": [],
+    "canada": true,
+    "date": "Dec 18"
    }
   ],
   "reconstructed": false
