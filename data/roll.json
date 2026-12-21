@@ -1,43 +1,63 @@
 {
- "date": "2026-12-20",
- "compiled": "12:13 PM ET",
- "day": "SUN DEC 20",
+ "date": "2026-12-21",
+ "compiled": "11:41 AM ET",
+ "day": "MON DEC 21",
  "items": [
   {
-   "title": "Canon Firmware Updates Are Available Now for the C400, C80, C50 and R5 C",
-   "url": "https://www.provideocoalition.com/canon-cinema-eos-firmware-updates-c400-c80-c50-r5-c/",
-   "source": "ProVideo Coalition",
+   "title": "Cartoon Brew Writers Pick Their Favorite Features, Series, And Shorts Of 2026",
+   "url": "https://www.cartoonbrew.com/opinion/cartoon-brew-favorite-animated-features-series-shorts-270878.html",
+   "source": "Cartoon Brew",
+   "category": "animation",
+   "prov": [],
+   "canada": false,
+   "date": "Dec 21"
+  },
+  {
+   "title": "Farpoint Distribution acquires family drama What If",
+   "url": "https://playbackonline.ca/2026/12/21/farpoint-distribution-acquires-family-drama-what-if/",
+   "source": "Playback",
+   "category": "canada",
+   "prov": [
+    "ATL"
+   ],
+   "canada": true,
+   "date": "Dec 21"
+  },
+  {
+   "title": "Changemaker Org of the Year: Disability Screen Office",
+   "url": "https://playbackonline.ca/2026/12/21/changemaker-org-of-the-year-disability-screen-office/",
+   "source": "Playback",
+   "category": "canada",
+   "prov": [],
+   "canada": true,
+   "date": "Dec 21"
+  },
+  {
+   "title": "Rigbox Web App Launched – Wiring Plans That Check Every Connection",
+   "url": "https://www.cined.com/rigbox-web-app-launched-wiring-plans-that-check-every-connection/",
+   "source": "CineD",
    "category": "gear",
    "prov": [],
    "canada": false,
-   "date": "Dec 20"
+   "date": "Dec 21"
   },
   {
-   "title": "Cinema's hilarious remake of \"paywalled\" Avengers Doomsday scene goes viral",
-   "url": "https://www.creativebloq.com/news/cinema-goes-viral-for-hilarious-remake-of-paywalled-avengers-doomsday-scene",
+   "title": "Former Disney artist’s free animation app could be a game changer for beginners",
+   "url": "https://www.creativebloq.com/news/former-disney-artists-free-animation-app-could-be-a-game-changer-for-beginners",
    "source": "Creative Bloq",
-   "category": "gear",
+   "category": "vp",
    "prov": [],
    "canada": false,
-   "date": "Dec 20"
+   "date": "Dec 21"
   },
   {
-   "title": "Nikon Patents a Four-Layer Image Sensor for Multiple Frame Rates Simultaneously",
-   "url": "https://ymcinema.com/2026/12/20/nikon-four-layer-image-sensor-multiple-frame-rates/",
-   "source": "YMCinema",
-   "category": "gear",
+   "title": "This Sleek and Fast Voigtländer SEPTON 40mm F2 is Now Here for Leica M Shooters",
+   "url": "https://nofilmschool.com/voigtlander-septon-40mm-f2-for-leica-m",
+   "source": "No Film School",
+   "category": "story",
    "prov": [],
    "canada": false,
-   "date": "Dec 20"
-  },
-  {
-   "title": "DJI Osmo Pocket 4P teleconverter: price and specs",
-   "url": "https://www.redsharknews.com/dji-osmo-pocket-4p-teleconverter-price-and-specs",
-   "source": "RedShark News",
-   "category": "gear",
-   "prov": [],
-   "canada": false,
-   "date": "Dec 20"
+   "date": "Dec 21"
   }
  ]
 }

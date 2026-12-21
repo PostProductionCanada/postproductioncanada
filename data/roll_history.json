@@ -722,8 +722,18 @@
  },
  "2026-12-20": {
   "date": "2026-12-20",
+  "compiled": "12:13 PM ET",
   "day": "SUN DEC 20",
   "items": [
+   {
+    "title": "Canon Firmware Updates Are Available Now for the C400, C80, C50 and R5 C",
+    "url": "https://www.provideocoalition.com/canon-cinema-eos-firmware-updates-c400-c80-c50-r5-c/",
+    "source": "ProVideo Coalition",
+    "category": "gear",
+    "prov": [],
+    "canada": false,
+    "date": "Dec 20"
+   },
    {
     "title": "Cinema's hilarious remake of \"paywalled\" Avengers Doomsday scene goes viral",
     "url": "https://www.creativebloq.com/news/cinema-goes-viral-for-hilarious-remake-of-paywalled-avengers-doomsday-scene",
@@ -750,35 +760,8 @@
     "prov": [],
     "canada": false,
     "date": "Dec 20"
-   },
-   {
-    "title": "I Gave DaVinci Resolve Its Own JARVIS",
-    "url": "https://www.youtube.com/watch?v=rxeghDDtW5I",
-    "source": "YouTube",
-    "category": "youtube",
-    "prov": [],
-    "canada": false,
-    "date": "Dec 20"
-   },
-   {
-    "title": "‘Canada’s Drag Race’ Season 7, Episode 5 power ranking: Plastic on the runway",
-    "url": "https://xtramagazine.com/culture/canadas-drag-race-season-7-episode-5-power-ranking-286273",
-    "source": "Xtra Magazine",
-    "category": "story",
-    "prov": [],
-    "canada": true,
-    "date": "Dec 19"
-   },
-   {
-    "title": "My “Best of PVC Post Production” for 2026",
-    "url": "https://www.provideocoalition.com/my-best-of-pvc-post-production-for-2026/",
-    "source": "ProVideo Coalition",
-    "category": "story",
-    "prov": [],
-    "canada": false,
-    "date": "Dec 19"
    }
   ],
-  "reconstructed": true
+  "reconstructed": false
  }
 }
