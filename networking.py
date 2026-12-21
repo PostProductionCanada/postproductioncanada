@@ -7,7 +7,7 @@ import html
 import topics, provinces
 
 e = html.escape
-AS_OF = "December 14, 2026"
+AS_OF = "December 21, 2026"
 CONTACT = "postproductioncanada@gmail.com"
 
 # Featured: the event where the industry meets policymakers. Facts from the CMPA's Prime Time page and its November 2026 email.
@@ -35,15 +35,11 @@ EVENTS = [
     ("Market Feb 10 to 16, 2027", "Canada Pavilion at the European Film Market (EFM)",
      "Berlin, Germany", "Telefilm Canada",
      "https://telefilm.ca/en",
-     "Telefilm Canada's call for entry lists the Canada Pavilion at the EFM, Registration through Telefilm closed December 4, 2026."),
+     "Telefilm Canada's call for entry lists the Canada Pavilion at the EFM. Registration through Telefilm closed December 4, 2026."),
     ("Register by Jan 17, 2027; market May 16 to 19, 2027", "Cannes 2027: the Short Film Corner",
      "Cannes, France", "Telefilm Canada",
      "https://telefilm.ca/en",
      "Telefilm Canada's call for entry for Canadian short films, all genres, with a deadline to register through Telefilm of January 17, 2027."),
-    ("Dec 17, 2026", "NDD Market Accelerator seminar: how to bring your series to the international market",
-     "Online", "DGC National",
-     "https://www.dgc.ca",
-     "A seminar listed in DGC National's newsletter. Register through the DGC's email or website."),
     ("Jan 20, 2027", "NDD Market Accelerator seminar: how to bring your feature to the international market",
      "Online", "DGC National",
      "https://www.dgc.ca",
@@ -52,12 +48,14 @@ EVENTS = [
      "Online, free", "Blackmagic Design",
      "https://www.blackmagicdesign.com/event/davinci-resolve-online-seminars",
      "A free 90-minute seminar for DaVinci Resolve 21. Then, all at 9 a.m. ET: Feb 19 (Creative Looks with AI Tools), Feb 26 (Fairlight Fundamentals for Video Editors), Mar 19 (Getting Started with Fusion Motion Graphics) and Mar 25, 2027 (Creativity from Photo to Video)."),
-    ("Dec 15, 2026, 7 p.m.", "Winnipeg Holiday Social", "Devil May Care Brewing Company, Winnipeg",
-     "Canadian Cinema Editors", "https://cceditors.ca/events", "Non-members welcome. Members get a first drink free; RSVP on the CCE page so you're on the list."),
+    ("Jan 14, 2027, 6 to 8 p.m.", "VPA New Year meetup: a quieter conversation",
+     "Café Calabria, 1745 Commercial Dr, Vancouver", "Vancouver Post Alliance",
+     "https://vancouverpostalliance.com/vpa-events/",
+     "A calm, no-program evening in Café Calabria's quiet back room to talk about what is working, what is hard and what members want to see in Vancouver post this year. Free for VPA members; the VPA provides snacks and pastries. The café is cash only, so bring a little cash for a coffee. RSVP on the VPA page."),
     ("Feb 4 to 7, 2027", "EditCon 2027, the 10th annual",
      "Online, plus in-person panels in eight cities", "Canadian Cinema Editors",
      "https://cceditors.ca/editcon-2027/",
-     "A conference on the art of picture editing. The CCE has now posted the 2027 programme: virtual panels online, in-person panels on Saturday Feb 6 in Toronto, Montreal, Vancouver, Edmonton, Halifax, Winnipeg, Whitehorse and St. John's, a virtual trivia night on Feb 4 and breakout rooms on Feb 7. Jennifer Lame, ACE talks about THE ODYSSEY, and one of the two podcast episodes released to everyone (Jan 1 and Feb 1) features Curt Lobb of NIRVANNA THE BAND THE SHOW THE MOVIE. Other panels cover editors and composers on NORTH OF NORTH, horror editing, and found footage in documentaries. Tickets: the CCE's Instagram lists non-member prices of $59 for virtual only and $99 for in-person plus virtual, but its own ticket pages still carry 2026 wording, so check them before you buy."),
+     "A conference on the art of picture editing. The CCE has now posted the 2027 programme: virtual panels online, in-person panels on Saturday Feb 6 in Toronto, Montreal, Vancouver, Edmonton, Halifax, Winnipeg, Whitehorse and St. John's, a virtual trivia night on Feb 4 and breakout rooms on Feb 7. Jennifer Lame, ACE talks about THE ODYSSEY, and one of the two podcast episodes released to everyone (Jan 1 and Feb 1) features Curt Lobb of NIRVANNA THE BAND THE SHOW THE MOVIE. Other panels cover editors and composers on NORTH OF NORTH, horror editing, and found footage in documentaries. A live virtual panel on Sunday, Feb 7 features Joel Negron, ACE in conversation about PROJECT HAIL MARY. Tickets, from the CCE's own pages: the In Person & Virtual Combo ticket opens to non-members on January 4 at $99 (limited availability in each city); members pay $59 until January 3, then $69, or $79 in Toronto and Vancouver. Non-members can join the trivia night alone for $15."),
 ]
 
 # Extra action links on an event, keyed by its title: (label, url)
@@ -78,7 +76,7 @@ FESTIVALS = [
     ("QC", "Les Sommets du cinéma d'animation", "Montréal", "May 3 to 8, 2027 · animation festival; Canadian film entries close Feb 5, 2027", "https://www.sommetsanimation.com"),
     ("NS", "AFX, Animation Festival of Halifax", "Halifax", "May 2027, exact days not yet posted · animation festival; film entries close Feb 1, 2027", "https://www.anifx.ca"),
     ("QC", "Canadian Independent Film Festival", "Montréal", "May 21 to 23, 2027", "https://festhome.com/en/festival/canadian-independent-film-festival-ciff"),
-    ("AB", "Banff World Media Festival", "Banff", "June 13 to 16, 2027 (Playback lists to June 17)", "https://banffmediafestival.playbackonline.ca/"),
+    ("AB", "Banff World Media Festival", "Banff", "June 13 to 16, 2027", "https://banffmediafestival.playbackonline.ca/"),
     ("QC", "Fantasia International Film Festival", "Montréal", "July 15 to Aug 1, 2027", "https://fantasiafestival.com/en/"),
     ("MB", "Gimli International Film Festival", "Gimli", "July 21 to 25, 2027", "https://www.gimlifilm.com"),
     ("ON", "Dufferin Film Festival", "Orangeville", "Aug 20 to 22, 2027 · Canadian short films", "https://filmfreeway.com/DufferinFilmFestival"),
