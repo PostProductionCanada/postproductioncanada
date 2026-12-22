@@ -1,70 +1,4 @@
 {
- "2026-12-09": {
-  "date": "2026-12-09",
-  "compiled": "8:41 AM ET",
-  "day": "WED DEC 9",
-  "items": [
-   {
-    "title": "Navy Thriller TRINITY Debuts as Netflix’s #1 Show in its First Week",
-    "url": "https://hollywoodnorthbuzz.com/2026/12/navy-thriller-trinity-debuts-as-netflixs-1-show-in-its-first-week.html",
-    "source": "Hollywood North Buzz",
-    "category": "canada",
-    "prov": [],
-    "canada": true,
-    "date": "Dec 9"
-   },
-   {
-    "title": "RomCom IN A HOLIDAZE Debuts as Netflix’s #1 Movie in First Week",
-    "url": "https://hollywoodnorthbuzz.com/2026/12/romcom-in-a-holidaze-debuts-as-netflixs-1-movie-in-first-week.html",
-    "source": "Hollywood North Buzz",
-    "category": "canada",
-    "prov": [
-     "BC"
-    ],
-    "canada": true,
-    "date": "Dec 9"
-   },
-   {
-    "title": "As 2SLGBTQ+ representation falls in TV, Canadian shows are keeping things queer",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOW5KQzVaWHdTOTJrVlZJUXp0Z2J2SnRCaUhad3JEQV9MandLWWdBU0sxTXd1ZzhSdXJXMHdjN2N5Zl9rSXotNkR6cjFkS2s5M2VzNXJQajFMSGdVRnE3YlZmSlI4QlA1UktvWUhhYS03VE9tYmd1MXRwT1REMUt3RWRRNkc2bFBqN0VfcGVHZ2FMaFBiRFRGVTJHS2JQUQ?oc=5",
-    "source": "CBC",
-    "category": "canada",
-    "prov": [],
-    "canada": true,
-    "date": "Dec 9"
-   },
-   {
-    "title": "Canadian TV’s $1 Billion Detective",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbURHRlpNakxBdTdXQk95WDZzSkFxNzA4VjBwZGdBX3NlSGZWNVpCbVJlOVF4V29SWERLbGJYdGlvc0dGZ2V3a05BbjFsY05HdUxWRDFjeThLUkNwTlVncUtERGtHZU1sQ1ZET3dHNE9laWoxakZDUmRzcFhjSDJ0UDkzSFRjaGgyRkxNYXMtQ2VtNlpWUlRxQ1gzbTlFUzJCUmkzOHplQTlaSk5NS1RR?oc=5",
-    "source": "The Hollywood Reporter",
-    "category": "canada",
-    "prov": [],
-    "canada": true,
-    "date": "Dec 8"
-   },
-   {
-    "title": "Call for Entries: MUTEK Proposals 2027",
-    "url": "https://creativebc.com/2026/12/call-for-entries-mutek-proposals-2027/",
-    "source": "Creative BC",
-    "category": "canada",
-    "prov": [
-     "QC"
-    ],
-    "canada": true,
-    "date": "Dec 8"
-   },
-   {
-    "title": "Blue Fox Canada acquires Bruce McDonald’s Hard Core Logo",
-    "url": "https://playbackonline.ca/2026/12/08/blue-fox-canada-acquires-bruce-mcdonalds-hard-core-logo/",
-    "source": "Playback",
-    "category": "canada",
-    "prov": [],
-    "canada": true,
-    "date": "Dec 8"
-   }
-  ],
-  "reconstructed": false
- },
  "2026-12-10": {
   "date": "2026-12-10",
   "compiled": "8:52 AM ET",
@@ -760,6 +694,70 @@
     "prov": [],
     "canada": false,
     "date": "Dec 20"
+   }
+  ],
+  "reconstructed": false
+ },
+ "2026-12-21": {
+  "date": "2026-12-21",
+  "compiled": "11:41 AM ET",
+  "day": "MON DEC 21",
+  "items": [
+   {
+    "title": "Cartoon Brew Writers Pick Their Favorite Features, Series, And Shorts Of 2026",
+    "url": "https://www.cartoonbrew.com/opinion/cartoon-brew-favorite-animated-features-series-shorts-270878.html",
+    "source": "Cartoon Brew",
+    "category": "animation",
+    "prov": [],
+    "canada": false,
+    "date": "Dec 21"
+   },
+   {
+    "title": "Farpoint Distribution acquires family drama What If",
+    "url": "https://playbackonline.ca/2026/12/21/farpoint-distribution-acquires-family-drama-what-if/",
+    "source": "Playback",
+    "category": "canada",
+    "prov": [
+     "ATL"
+    ],
+    "canada": true,
+    "date": "Dec 21"
+   },
+   {
+    "title": "Changemaker Org of the Year: Disability Screen Office",
+    "url": "https://playbackonline.ca/2026/12/21/changemaker-org-of-the-year-disability-screen-office/",
+    "source": "Playback",
+    "category": "canada",
+    "prov": [],
+    "canada": true,
+    "date": "Dec 21"
+   },
+   {
+    "title": "Rigbox Web App Launched – Wiring Plans That Check Every Connection",
+    "url": "https://www.cined.com/rigbox-web-app-launched-wiring-plans-that-check-every-connection/",
+    "source": "CineD",
+    "category": "gear",
+    "prov": [],
+    "canada": false,
+    "date": "Dec 21"
+   },
+   {
+    "title": "Former Disney artist’s free animation app could be a game changer for beginners",
+    "url": "https://www.creativebloq.com/news/former-disney-artists-free-animation-app-could-be-a-game-changer-for-beginners",
+    "source": "Creative Bloq",
+    "category": "vp",
+    "prov": [],
+    "canada": false,
+    "date": "Dec 21"
+   },
+   {
+    "title": "This Sleek and Fast Voigtländer SEPTON 40mm F2 is Now Here for Leica M Shooters",
+    "url": "https://nofilmschool.com/voigtlander-septon-40mm-f2-for-leica-m",
+    "source": "No Film School",
+    "category": "story",
+    "prov": [],
+    "canada": false,
+    "date": "Dec 21"
    }
   ],
   "reconstructed": false
