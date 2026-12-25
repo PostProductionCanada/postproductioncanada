@@ -1,68 +1,4 @@
 {
- "2026-12-12": {
-  "date": "2026-12-12",
-  "compiled": "8:23 AM ET",
-  "day": "SAT DEC 12",
-  "items": [
-   {
-    "title": "Canada’s Talia Collis Directs Lily Collins In “Going Places With Emily” For Expedia® And Netflix",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWGxBNmRxTHlucFlidzA4d180RkdCQXdiUVpyaEFtbExXSm5hRnF1WHJKSkVkNF9wOUZLS19NRlprZlZ4R0JUTE83Y3J2OEpLdTloRGlYVVBydkRJbE1MSl9rWEFEVUhGZG1WOVllRTZNd3AycFBzTmJNSzBzUm4ycTkyTnB0UW40ZnNtLTJnMDdhLVEtZnlSS2tZRm10LTFPemhlelVJWUN1c1Bab21qc09nckV1UQ?oc=5",
-    "source": "Roastbrief US",
-    "category": "vfx",
-    "prov": [],
-    "canada": true,
-    "date": "Dec 11"
-   },
-   {
-    "title": "‘Canada’s Drag Race’ Season 7, Episode 4 recap: Medieval times",
-    "url": "https://xtramagazine.com/culture/canadas-drag-race-season-7-episode-4-recap-286085",
-    "source": "Xtra Magazine",
-    "category": "story",
-    "prov": [],
-    "canada": true,
-    "date": "Dec 11"
-   },
-   {
-    "title": "Tubi to debut horror series Marked from Andreas Eskander",
-    "url": "https://playbackonline.ca/2026/12/11/tubi-to-debut-horror-series-marked-from-andreas-eskander/",
-    "source": "Playback",
-    "category": "canada",
-    "prov": [],
-    "canada": true,
-    "date": "Dec 11"
-   },
-   {
-    "title": "In Brief: Man in Motion claims Whistler audience award",
-    "url": "https://playbackonline.ca/2026/12/11/in-brief-man-in-motion-claims-whistler-audience-award/",
-    "source": "Playback",
-    "category": "canada",
-    "prov": [],
-    "canada": true,
-    "date": "Dec 11"
-   },
-   {
-    "title": "CBS Detective Series EINSTEIN With Matthew Gray Gubler Debuts This February: Filmed in Montreal",
-    "url": "https://hollywoodnorthbuzz.com/2026/12/cbs-detective-series-einstein-with-matthew-gray-gubler-debuts-this-february-filmed-in-montreal.html",
-    "source": "Hollywood North Buzz",
-    "category": "canada",
-    "prov": [
-     "QC"
-    ],
-    "canada": true,
-    "date": "Dec 11"
-   },
-   {
-    "title": "CMF Demographic Report tracks screen representation gains for women, those with disabilities",
-    "url": "https://broadcastdialogue.com/cmf-demographic-report-tracks-screen-representation-gains-for-women-those-with-disabilities/",
-    "source": "Broadcast Dialogue",
-    "category": "canada",
-    "prov": [],
-    "canada": true,
-    "date": "Dec 11"
-   }
-  ],
-  "reconstructed": false
- },
  "2026-12-13": {
   "date": "2026-12-13",
   "compiled": "8:26 AM ET",
@@ -750,6 +686,74 @@
     "prov": [],
     "canada": true,
     "date": "Dec 22"
+   }
+  ],
+  "reconstructed": false
+ },
+ "2026-12-24": {
+  "date": "2026-12-24",
+  "compiled": "1:40 PM ET",
+  "day": "THU DEC 24",
+  "items": [
+   {
+    "title": "Hiding Exposition Inside Conflict",
+    "url": "https://nofilmschool.com/hiding-exposition-inside-conflict",
+    "source": "No Film School",
+    "category": "story",
+    "prov": [],
+    "canada": false,
+    "date": "Dec 24"
+   },
+   {
+    "title": "Full Trailer for 'Whatcha Want' Vancouver Dance Film w/ Isabella Wei",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZURYRElVM0VnM05ZMlAtMUlOZWM3aHdEdnNMeVZDbjVpQVJGOWtMcU5TSEV1MXF4bmVaVjdYVFlBb19fR3ZDN29RQmlwM1h4aVZRUXI1RkhOeU9aM3JFRWNucEhtVUd6cU9ZWmlKclZQX1JLMEE1MTBjR0I1VWNBNzJNejg2SExwemtacGZ5MU5qRFRCTnd4dFpELWJNczM2WVVxaTFB?oc=5",
+    "source": "FirstShowing.net",
+    "category": "business",
+    "prov": [
+     "BC"
+    ],
+    "canada": true,
+    "date": "Dec 24"
+   },
+   {
+    "title": "The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV1lldWlKdTJPZ1NhZWxzYWt0YzF5SnJLNkhFYXVJN2hlVlZPYzVXY2pZYmpXU1J0TUdnb2NQU3VPR19oUmozQXc2bm1ENC0zSkFPdjZQVEZuVE9XQUVHOU9DTDBqN3ZlZDZ4SEUxNXJHUnhETEpnei04WHZMNFRCVEdlQzE5a1U1amtEWWdnS1VhMllfOTl2ag?oc=5",
+    "source": "The New York Times",
+    "category": "canada",
+    "prov": [],
+    "canada": true,
+    "date": "Dec 24"
+   },
+   {
+    "title": "Curry Barker’s ANYTHING BUT GHOSTS Trailer: Filmed & Back Filming in Vancouver",
+    "url": "https://hollywoodnorthbuzz.com/2026/12/curry-barkers-anything-but-ghosts-trailer-filmed-back-filming-in-vancouver.html",
+    "source": "Hollywood North Buzz",
+    "category": "canada",
+    "prov": [
+     "BC"
+    ],
+    "canada": true,
+    "date": "Dec 24"
+   },
+   {
+    "title": "Ryan Coogler’s THE X-FILES Series Starts Filming This May in Vancouver?",
+    "url": "https://hollywoodnorthbuzz.com/2026/12/ryan-cooglers-the-x-files-reimagining-starts-filming-this-coming-may-in-vancouver.html",
+    "source": "Hollywood North Buzz",
+    "category": "canada",
+    "prov": [
+     "BC"
+    ],
+    "canada": true,
+    "date": "Dec 23"
+   },
+   {
+    "title": "Iconic Hollywood giant Clint Eastwood remembered by Canadian cast, crew",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUNSaG5zQWhYTjhTb2FhNGZVVko0NC1Ha3NiTXY0ekNKN1NOVk41dzlJSmJ0ZGcwcnk2YUxfVll4STE5eUpoUlVYb2k3ZWtXT055Tm9EYUF0Si1qOGpibVFUYVRzemlob0FYOEVQV0x5MUF0VXRzQmhmSXI5SHFpc1BObWhKNE80bkFsekFIX3ZCVktlQzQ4eWZGVXVOU2xONzRYaWFHV3lGOVowci04MXJYWC1FT00?oc=5",
+    "source": "CTV News",
+    "category": "canada",
+    "prov": [],
+    "canada": true,
+    "date": "Dec 23"
    }
   ],
   "reconstructed": false

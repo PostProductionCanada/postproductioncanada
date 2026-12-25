@@ -1,67 +1,65 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "compiled": "1:40 PM ET",
- "day": "THU DEC 24",
+ "day": "FRI DEC 25",
  "items": [
   {
-   "title": "Hiding Exposition Inside Conflict",
-   "url": "https://nofilmschool.com/hiding-exposition-inside-conflict",
+   "title": "Upgrade Your Sony Cameras With These On-Sale Sigma Zoom Lenses",
+   "url": "https://nofilmschool.com/sigma-lenses-for-sony-cameras",
+   "source": "No Film School",
+   "category": "gear",
+   "prov": [],
+   "canada": false,
+   "date": "Dec 25"
+  },
+  {
+   "title": "When an '80s Horror Icon Celebrated a Bloody and Queer Christmas",
+   "url": "https://nofilmschool.com/chucky-christmas-horror-episode",
    "source": "No Film School",
    "category": "story",
    "prov": [],
    "canada": false,
-   "date": "Dec 24"
+   "date": "Dec 25"
   },
   {
-   "title": "Full Trailer for 'Whatcha Want' Vancouver Dance Film w/ Isabella Wei",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZURYRElVM0VnM05ZMlAtMUlOZWM3aHdEdnNMeVZDbjVpQVJGOWtMcU5TSEV1MXF4bmVaVjdYVFlBb19fR3ZDN29RQmlwM1h4aVZRUXI1RkhOeU9aM3JFRWNucEhtVUd6cU9ZWmlKclZQX1JLMEE1MTBjR0I1VWNBNzJNejg2SExwemtacGZ5MU5qRFRCTnd4dFpELWJNczM2WVVxaTFB?oc=5",
-   "source": "FirstShowing.net",
+   "title": "9 Christmas movies you might not know were filmed in Toronto",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeVBRY0FUMWhIc1RuT3BYVzFHenF0b1RETXRLOUtEX1MwQmtRdjlaQ0x3eXY0YjZWSlpJcElaVGxpV0hockNjR0lHZ0wxUERyMjlrTnVUQ3JHSjZpR2hxbjYwNWFvSkdjLUVpV1pNNWJ2bDBxRVFicWlNWWo5bTJMaHBJcHF6enByV1NXcGhR?oc=5",
+   "source": "BurlingtonToday.com",
+   "category": "canada",
+   "prov": [
+    "ON"
+   ],
+   "canada": true,
+   "date": "Dec 25"
+  },
+  {
+   "title": "Free nablet Extension Brings Sony FX5 X-OCN Footage to Final Cut Pro",
+   "url": "https://www.cined.com/nablet-x-ocn-media-extension-final-cut-pro-sony-fx5/",
+   "source": "CineD",
+   "category": "gear",
+   "prov": [],
+   "canada": false,
+   "date": "Dec 25"
+  },
+  {
+   "title": "Review: Detail Pro app for iPad/iPhone for inboard dual-cam recordings, with built-in teleprompter",
+   "url": "https://www.provideocoalition.com/review-detail-pro-app-for-ipad-iphone-for-inboard-dual-cam-recordings-with-built-in-teleprompter/",
+   "source": "ProVideo Coalition",
+   "category": "story",
+   "prov": [],
+   "canada": false,
+   "date": "Dec 25"
+  },
+  {
+   "title": "B.C.'s independent cinemas say they felt the love from audiences in 2026",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV09ZcFVhVzlIYk1PeEkwVHdaeENpazdHQlhUcEtvdXhtMm0tSC0zRmItZmNUSnVKRmxidzVKcEZjdmo4a09EZ25VSUV4al9pOVRrYV9oblgwczdLaTNYN0NFUlZ2aWVIdGRMeVFNRzJ0OTFHNzNwOTRna1pld3MxSzRZT2R2T1dvcjBYb3YwVFdQUVVlVWFjRXBxVlEtWkR0LVYyMg?oc=5",
+   "source": "CBC",
    "category": "business",
    "prov": [
     "BC"
    ],
    "canada": true,
-   "date": "Dec 24"
-  },
-  {
-   "title": "The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV1lldWlKdTJPZ1NhZWxzYWt0YzF5SnJLNkhFYXVJN2hlVlZPYzVXY2pZYmpXU1J0TUdnb2NQU3VPR19oUmozQXc2bm1ENC0zSkFPdjZQVEZuVE9XQUVHOU9DTDBqN3ZlZDZ4SEUxNXJHUnhETEpnei04WHZMNFRCVEdlQzE5a1U1amtEWWdnS1VhMllfOTl2ag?oc=5",
-   "source": "The New York Times",
-   "category": "canada",
-   "prov": [],
-   "canada": true,
-   "date": "Dec 24"
-  },
-  {
-   "title": "Curry Barker’s ANYTHING BUT GHOSTS Trailer: Filmed & Back Filming in Vancouver",
-   "url": "https://hollywoodnorthbuzz.com/2026/12/curry-barkers-anything-but-ghosts-trailer-filmed-back-filming-in-vancouver.html",
-   "source": "Hollywood North Buzz",
-   "category": "canada",
-   "prov": [
-    "BC"
-   ],
-   "canada": true,
-   "date": "Dec 24"
-  },
-  {
-   "title": "Ryan Coogler’s THE X-FILES Series Starts Filming This May in Vancouver?",
-   "url": "https://hollywoodnorthbuzz.com/2026/12/ryan-cooglers-the-x-files-reimagining-starts-filming-this-coming-may-in-vancouver.html",
-   "source": "Hollywood North Buzz",
-   "category": "canada",
-   "prov": [
-    "BC"
-   ],
-   "canada": true,
-   "date": "Dec 23"
-  },
-  {
-   "title": "Iconic Hollywood giant Clint Eastwood remembered by Canadian cast, crew",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOUNSaG5zQWhYTjhTb2FhNGZVVko0NC1Ha3NiTXY0ekNKN1NOVk41dzlJSmJ0ZGcwcnk2YUxfVll4STE5eUpoUlVYb2k3ZWtXT055Tm9EYUF0Si1qOGpibVFUYVRzemlob0FYOEVQV0x5MUF0VXRzQmhmSXI5SHFpc1BObWhKNE80bkFsekFIX3ZCVktlQzQ4eWZGVXVOU2xONzRYaWFHV3lGOVowci04MXJYWC1FT00?oc=5",
-   "source": "CTV News",
-   "category": "canada",
-   "prov": [],
-   "canada": true,
-   "date": "Dec 23"
+   "date": "Dec 25"
   }
  ]
 }
