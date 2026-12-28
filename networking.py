@@ -7,7 +7,7 @@ import html
 import topics, provinces
 
 e = html.escape
-AS_OF = "December 21, 2026"
+AS_OF = "December 28, 2026"
 CONTACT = "postproductioncanada@gmail.com"
 
 # Featured: the event where the industry meets policymakers. Facts from the CMPA's Prime Time page and its November 2026 email.
@@ -47,7 +47,7 @@ EVENTS = [
     ("Jan 29, 2027, 9 a.m. ET (14:00 GMT)", "DaVinci Resolve online seminar: DaVinci Resolve for New Users",
      "Online, free", "Blackmagic Design",
      "https://www.blackmagicdesign.com/event/davinci-resolve-online-seminars",
-     "A free 90-minute seminar for DaVinci Resolve 21. Then, all at 9 a.m. ET: Feb 19 (Creative Looks with AI Tools), Feb 26 (Fairlight Fundamentals for Video Editors), Mar 19 (Getting Started with Fusion Motion Graphics) and Mar 25, 2027 (Creativity from Photo to Video)."),
+     "A free 90-minute seminar for DaVinci Resolve 21. Then, at 9 a.m. ET: Feb 19 (Creative Looks with AI Tools) and Feb 26, 2027 (Fairlight Fundamentals for Video Editors). At 10 a.m. ET, after the clocks change: Mar 19 (Getting Started with Fusion Motion Graphics) and Mar 25, 2027 (Creativity from Photo to Video)."),
     ("Jan 14, 2027, 6 to 8 p.m.", "VPA New Year meetup: a quieter conversation",
      "Café Calabria, 1745 Commercial Dr, Vancouver", "Vancouver Post Alliance",
      "https://vancouverpostalliance.com/vpa-events/",
@@ -55,7 +55,7 @@ EVENTS = [
     ("Feb 4 to 7, 2027", "EditCon 2027, the 10th annual",
      "Online, plus in-person panels in eight cities", "Canadian Cinema Editors",
      "https://cceditors.ca/editcon-2027/",
-     "A conference on the art of picture editing. The CCE has now posted the 2027 programme: virtual panels online, in-person panels on Saturday Feb 6 in Toronto, Montreal, Vancouver, Edmonton, Halifax, Winnipeg, Whitehorse and St. John's, a virtual trivia night on Feb 4 and breakout rooms on Feb 7. Jennifer Lame, ACE talks about THE ODYSSEY, and one of the two podcast episodes released to everyone (Jan 1 and Feb 1) features Curt Lobb of NIRVANNA THE BAND THE SHOW THE MOVIE. Other panels cover editors and composers on NORTH OF NORTH, horror editing, and found footage in documentaries. A live virtual panel on Sunday, Feb 7 features Joel Negron, ACE in conversation about PROJECT HAIL MARY. Tickets, from the CCE's own pages: the In Person & Virtual Combo ticket opens to non-members on January 4 at $99 (limited availability in each city); members pay $59 until January 3, then $69, or $79 in Toronto and Vancouver. Non-members can join the trivia night alone for $15."),
+     "A conference on the art of picture editing. The CCE has now posted the 2027 programme: virtual panels online, in-person panels on Saturday Feb 6 in Toronto, Montreal, Vancouver, Edmonton, Halifax, Winnipeg, Whitehorse and St. John's, a virtual trivia night on Feb 4 and breakout rooms on Feb 7. The virtual panels are released Feb 5 at 7 a.m. ET and stay available until Feb 28. Two podcast episodes are open to everyone: Jennifer Lame, ACE on THE ODYSSEY (Jan 1) and Curt Lobb of NIRVANNA THE BAND THE SHOW THE MOVIE (Feb 1). Other panels cover editors and composers on NORTH OF NORTH, horror editing, and found footage in documentaries. A live virtual panel on Sunday, Feb 7 at 12 p.m. ET features Joel Negron, ACE in conversation about PROJECT HAIL MARY. Tickets, from the CCE's own pages: the In Person & Virtual Combo ticket opens to non-members on January 4 at $99 (limited availability in each city); members pay $59 until January 3, then $69, or $79 in Toronto and Vancouver. The Virtual Ticket is $59 for non-members; members pay $29 until January 3, then $39. Non-members can join the trivia night alone for $15."),
 ]
 
 # Extra action links on an event, keyed by its title: (label, url)
@@ -64,8 +64,8 @@ EXTRA = {}
 # Festivals and markets across Canada: (province, name, city, dates, url). Dates from Playback's industry calendar.
 FESTIVALS = [
     ("ON", "Prime Time (Canadian Media Producers Association)", "Ottawa", "Jan 27 to 29, 2027", "https://cmpa.ca/prime-time/"),
-    ("BC", "Victoria Film Festival", "Victoria", "Feb 5 to Mar 14, 2027", "https://film-fest-report.com/2027-film-festival-dates"),
-    ("YT", "Available Light Film Festival", "Whitehorse", "Feb 11 to 27, 2027", "https://film-fest-report.com/2027-film-festival-dates"),
+    ("BC", "Victoria Film Festival", "Victoria", "Feb 5 to 14, 2027", "https://www.victoriafilmfestival.com/call-for-entries/"),
+    ("YT", "Available Light Film Festival", "Whitehorse", "Feb 11 to 21, 2027", "https://www.yukonfilmsociety.com/alff"),
     ("ON", "Kingston Canadian Film Festival", "Kingston", "Feb 24 to 28, 2027", "https://filmfreeway.com/KingstonCanadianFilmFestival"),
     ("QC", "Regard, Saguenay International Short Film Festival", "Saguenay", "Mar 17 to 21, 2027", "https://festivalregard.com/en/call-for-entries"),
     ("YT", "Dawson City International Short Film Festival", "Dawson City", "Mar 25 to 28, 2027", "https://www.dawsonfilmfest.com/submit.html"),
