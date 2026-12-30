@@ -222,6 +222,32 @@
       ],
       "expires_days": 45,
       "note": "A stop-motion and cutout short from Georgia has qualified for the 2027 Oscars, and its festival run included the Best Design craft award at Ottawa. A small independent short got there with help from a Canadian festival prize."
+    },
+    {
+      "title": "Why Adobe started over on color in Premiere",
+      "url": "https://www.redsharknews.com/why-adobe-started-over-on-color-in-premiere",
+      "source": "RedShark News",
+      "date": "2026-12-11",
+      "expires_days": 45,
+      "note": "RedShark marks this one as sponsored, and it tells Adobe's side. Colourist Alexis Van Hurkman redesigned Premiere's grading tools from scratch as Color Mode, aimed at Editors who grade between cutting and delivery, not at colourists working in an app like Resolve. It links two MAX sessions, 15 minutes and an hour, if you want to see it work.",
+      "cats": [
+        "editing",
+        "gear"
+      ],
+      "note_fr": "RedShark indique que cet article est commandité, et il présente le point de vue d'Adobe. Le coloriste Alexis Van Hurkman a repensé à partir de zéro les outils d'étalonnage de Premiere sous le nom de Color Mode, destinés aux monteurs qui étalonnent entre le montage et la livraison, et non aux coloristes qui travaillent dans une application comme Resolve. L'article renvoie à deux séances MAX, de 15 minutes et d'une heure, pour le voir à l'œuvre."
+    },
+    {
+      "title": "Maxon 2027.1: Autograph, Red Giant, Redshift",
+      "url": "https://www.redsharknews.com/maxon-winter-2026-autograph-red-giant-redshift-2027-1",
+      "source": "RedShark News",
+      "date": "2026-12-11",
+      "expires_days": 45,
+      "note": "Maxon's winter release: Autograph gets redesigned point and planar tracking and much faster motion vector extraction, Red Giant's Real Lens Flares render up to 3x faster, and official Vegas Pro support returns. The speed figures are as reported by RedShark; we have not tested them.",
+      "cats": [
+        "vfx",
+        "gear"
+      ],
+      "note_fr": "La version d'hiver de Maxon : Autograph reçoit un suivi ponctuel et planaire repensé et une extraction des vecteurs de mouvement beaucoup plus rapide, les Real Lens Flares de Red Giant sont calculés jusqu'à 3 fois plus vite, et la prise en charge officielle de Vegas Pro est de retour. Les chiffres de vitesse sont ceux rapportés par RedShark; nous ne les avons pas vérifiés."
     }
   ],
   "bodies": [
