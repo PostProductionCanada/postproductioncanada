@@ -1,70 +1,4 @@
 {
- "2026-12-19": {
-  "date": "2026-12-19",
-  "compiled": "12:08 PM ET",
-  "day": "SAT DEC 19",
-  "items": [
-   {
-    "title": "‘Canada’s Drag Race’ Season 7, Episode 5 power ranking: Plastic on the runway",
-    "url": "https://xtramagazine.com/culture/canadas-drag-race-season-7-episode-5-power-ranking-286273",
-    "source": "Xtra Magazine",
-    "category": "story",
-    "prov": [],
-    "canada": true,
-    "date": "Dec 19"
-   },
-   {
-    "title": "7 newly released movies and TV shows that were filmed on Vancouver Island",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOFhpcEJadDc0QTVKREtrY2FtUWJ4QzRKaUxuMi1UbDloUkJFNjlsM0hINFRHUG1sTUJ1Zmk0UWJ6SDdYZ1JDTE43cjJOWUtfeW5MYlVKN29MZ3lMbkVLLWVuYWVoU3pwM3VNcndZcDV4ZGdNbTJubXk1NkNiZE1CcXY1UzRSeW1yRVBhbDliUUhONUNCemN5b3hfQUl6UGFIWThPZjRPN0dCZFU?oc=5",
-    "source": "Victoria Buzz",
-    "category": "business",
-    "prov": [
-     "BC"
-    ],
-    "canada": true,
-    "date": "Dec 18"
-   },
-   {
-    "title": "Fleetwood Mac Documentary Will Have Its Canadian Theatrical Premiere at Toronto’s Hot Docs Ted Rogers Cinema",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTjk0MU9neVJWUTllNWloNmtmSk54OXhfMzhVMmNhVnhFNU5ITXppQnhVWkR6Y1JidFF6aERBeWhzal9laVBNOGFDZG1QZFhWc1V4TnFpLUM1alJDeXVSYThqZ3ZfVVVITWp0RGtZajYtYlBRY3daLXk1NEsxTkhiNnBKMVh4V2hsS3FJ?oc=5",
-    "source": "Billboard",
-    "category": "canada",
-    "prov": [
-     "ON"
-    ],
-    "canada": true,
-    "date": "Dec 18"
-   },
-   {
-    "title": "Stars align for Australian Canadian Co-production now filming in Melbourne",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdm8ta2JHQ1VZQUVZNE55VTl6bUo5VHNXQ2NvTkx3NW8xbndOaTQ2b2czT0JQUm5kYUxwMkhjTEV1Nkl3M09HZGhEUWIwSk1DUUlxWmhLY0lqbHZKVklkcmt3RkdmbjY1cGIzdjFyQUVRWDZ2V3dZWi1odmpSaTdxTDNEMjJZWk5CX1E5QkQyYVJ0QVdMRFJFTDBDVEtIbGZnY21YYmxXX3lCQWtNRDY3MUxCV0sycnM?oc=5",
-    "source": "FilmInk",
-    "category": "business",
-    "prov": [],
-    "canada": true,
-    "date": "Dec 18"
-   },
-   {
-    "title": "Vividata Fall 2026 Cross-Media Update: Social time falls as audio, TV hold",
-    "url": "https://broadcastdialogue.com/vividata-fall-2026-cross-media-update-social-time-falls-as-audio-tv-hold/",
-    "source": "Broadcast Dialogue",
-    "category": "canada",
-    "prov": [],
-    "canada": true,
-    "date": "Dec 18"
-   },
-   {
-    "title": "Corus Entertainment is Broadcast Dialogue’s 2026 Newsmaker of the Year",
-    "url": "https://broadcastdialogue.com/corus-entertainment-is-broadcast-dialogues-2026-newsmaker-of-the-year/",
-    "source": "Broadcast Dialogue",
-    "category": "canada",
-    "prov": [],
-    "canada": true,
-    "date": "Dec 18"
-   }
-  ],
-  "reconstructed": false
- },
  "2026-12-20": {
   "date": "2026-12-20",
   "compiled": "12:13 PM ET",
@@ -746,6 +680,68 @@
     "prov": [],
     "canada": true,
     "date": "Dec 29"
+   }
+  ],
+  "reconstructed": false
+ },
+ "2026-12-31": {
+  "date": "2026-12-31",
+  "compiled": "12:15 PM ET",
+  "day": "THU DEC 31",
+  "items": [
+   {
+    "title": "50 Iconic Opening Lines in Movie History",
+    "url": "https://nofilmschool.com/iconic-opening-lines-in-movies",
+    "source": "No Film School",
+    "category": "story",
+    "prov": [],
+    "canada": false,
+    "date": "Dec 31"
+   },
+   {
+    "title": "25 Years Of Adult Swim IDs: How Network Branding Became An Incubator For Generations Of Indie Artists",
+    "url": "https://www.cartoonbrew.com/tv/adult-swim-animated-ids-history-independent-animation-270935.html",
+    "source": "Cartoon Brew",
+    "category": "animation",
+    "prov": [],
+    "canada": false,
+    "date": "Dec 31"
+   },
+   {
+    "title": "Discover a Typo in Your Finished Master? This Digital Insert Edit Tool Can Be a Quick Fix",
+    "url": "https://nofilmschool.com/pixeltools-hot-splice",
+    "source": "No Film School",
+    "category": "editing",
+    "prov": [],
+    "canada": false,
+    "date": "Dec 31"
+   },
+   {
+    "title": "With Below, Netflix Canada had one of the most-watched TV shows of 2026",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU01SWTc5NXhlc3gycGI5MzY5eUM1OE8waUpKZi1tVC1ZekVIS1B4NUIxMXkxbjFZbURSRktGOWNRalkwamI3eVZPLUlZdzVUOVUtV0hQR0U3b0Y1Uy1tcnVUOEd6Um9udDJrMHBUWHVTMjBCV2tEeDM4eU5XdzVUOUY5eS0wR1FIX0YtTkdOU0U4ME5GMG0wNVVWdHZQVWwtcFE5ZC1fbmFWUi1SZlliZ2ZkSGRoVzBJU3ZN?oc=5",
+    "source": "The Globe and Mail",
+    "category": "canada",
+    "prov": [],
+    "canada": true,
+    "date": "Dec 31"
+   },
+   {
+    "title": "'Sterling Point' Canadian star Jacob Whiteduck-Lavoie: Breakout TV performance of 2026",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWlY3NkNFX25WdXUyUDhUbXB3UUdOWmV1dUZ3dmhVS1hDc3lDQ1o3LTV3LWRtNFpta29FbDB1ck95NnJLVGxpN0ZzUDdqaUM5SG1YZ3RhUEJHR2MyX05GdERYZ2laQU5XZEk0Q041aXlBUDBDU1BOeVdQYmMwTlo4R2oxcnZ1SU5MazJaanRuRktfOGJzbmxyb0dwdDdvdWoxNGptbWp3b0JJY2RBeTZrMjNqNEFMdEdJWmpsQ3E5SXUyZw?oc=5",
+    "source": "Yahoo News Canada",
+    "category": "canada",
+    "prov": [],
+    "canada": true,
+    "date": "Dec 30"
+   },
+   {
+    "title": "‘Harry Potter’ Conjures Up Best-Ever Series Debut Ratings for Canada’s Crave Streamer",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ3daNnF1ek9lTnBrOFQ1WEZjc3F3WjF0VElEbVB4bS1pRERaWldnQ3h4azFDWE9Oa2syMGFZaWdPWkliOE45RHpQd0s5U1NHUGhQV0w0b1lkV1JwVVplNGFRS0ZCS0lCMHRWLTd3VTFXTzd6V1QwVzFrNGFpeGY3MDVfVWR5LWRMZ21RaEVWWTc2cjBRalE?oc=5",
+    "source": "Variety",
+    "category": "canada",
+    "prov": [],
+    "canada": true,
+    "date": "Dec 30"
    }
   ],
   "reconstructed": false
