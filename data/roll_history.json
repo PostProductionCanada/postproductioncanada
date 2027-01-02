@@ -1,48 +1,4 @@
 {
- "2026-12-20": {
-  "date": "2026-12-20",
-  "compiled": "12:13 PM ET",
-  "day": "SUN DEC 20",
-  "items": [
-   {
-    "title": "Canon Firmware Updates Are Available Now for the C400, C80, C50 and R5 C",
-    "url": "https://www.provideocoalition.com/canon-cinema-eos-firmware-updates-c400-c80-c50-r5-c/",
-    "source": "ProVideo Coalition",
-    "category": "gear",
-    "prov": [],
-    "canada": false,
-    "date": "Dec 20"
-   },
-   {
-    "title": "Cinema's hilarious remake of \"paywalled\" Avengers Doomsday scene goes viral",
-    "url": "https://www.creativebloq.com/news/cinema-goes-viral-for-hilarious-remake-of-paywalled-avengers-doomsday-scene",
-    "source": "Creative Bloq",
-    "category": "gear",
-    "prov": [],
-    "canada": false,
-    "date": "Dec 20"
-   },
-   {
-    "title": "Nikon Patents a Four-Layer Image Sensor for Multiple Frame Rates Simultaneously",
-    "url": "https://ymcinema.com/2026/12/20/nikon-four-layer-image-sensor-multiple-frame-rates/",
-    "source": "YMCinema",
-    "category": "gear",
-    "prov": [],
-    "canada": false,
-    "date": "Dec 20"
-   },
-   {
-    "title": "DJI Osmo Pocket 4P teleconverter: price and specs",
-    "url": "https://www.redsharknews.com/dji-osmo-pocket-4p-teleconverter-price-and-specs",
-    "source": "RedShark News",
-    "category": "gear",
-    "prov": [],
-    "canada": false,
-    "date": "Dec 20"
-   }
-  ],
-  "reconstructed": false
- },
  "2026-12-21": {
   "date": "2026-12-21",
   "compiled": "11:41 AM ET",
@@ -742,6 +698,68 @@
     "prov": [],
     "canada": true,
     "date": "Dec 30"
+   }
+  ],
+  "reconstructed": false
+ },
+ "2027-01-01": {
+  "date": "2027-01-01",
+  "compiled": "12:29 PM ET",
+  "day": "FRI JAN 1",
+  "items": [
+   {
+    "title": "25 Years Of Adult Swim IDs; Public Domain Day; Distribution Winners & Losers",
+    "url": "https://www.cartoonbrew.com/newsletter/25-years-of-adult-swim-ids-public-domain-day-distribution-winners-losers-271328.html",
+    "source": "Cartoon Brew",
+    "category": "animation",
+    "prov": [],
+    "canada": false,
+    "date": "Jan 1"
+   },
+   {
+    "title": "Oscar Shortlist Interviews: Director Stephen P. Neary’s Favorite Shot From ‘Living With A Visionary’ (EXCLUSIVE)",
+    "url": "https://www.cartoonbrew.com/awards/stephen-p-neary-favorite-shot-living-with-a-visionary-271325.html",
+    "source": "Cartoon Brew",
+    "category": "animation",
+    "prov": [],
+    "canada": false,
+    "date": "Jan 1"
+   },
+   {
+    "title": "Pantone 2027 Aqua Splash: HEX, RGB, and meaning",
+    "url": "https://www.redsharknews.com/after-two-years-of-neutrals-pantone-picks-aqua-splash-for-2027",
+    "source": "RedShark News",
+    "category": "story",
+    "prov": [],
+    "canada": false,
+    "date": "Jan 1"
+   },
+   {
+    "title": "101 New Year's Day Movie Ideas Across All Genres",
+    "url": "https://nofilmschool.com/new-years-day-movie-ideas",
+    "source": "No Film School",
+    "category": "story",
+    "prov": [],
+    "canada": false,
+    "date": "Jan 1"
+   },
+   {
+    "title": "Canada promotes the Canada Creative Credit tax credit for artists",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0RlS1dTb2MzYkdfM2xsd3F6bEhtODQzNGtQMGkzSXY1eXlTam5zYnhZT1RhRmVtOHd2aEdoSlZGZ2h5X1VmcURRbjJWLXY3bURHX1pEeFRxd0VBZFlmQUFFX3lzSUFkZFdQb0F0ZWFQYl9EZnVVYmVHTVhKeHJFdU1lUTR4ME0yUTY5blVqYWZLakNsUHljbGxoSGVkVnozcUw0Z2dR?oc=5",
+    "source": "Foro3D",
+    "category": "canada",
+    "prov": [],
+    "canada": true,
+    "date": "Jan 1"
+   },
+   {
+    "title": "Episode 139: In Conversation with Jennifer Lame, ACE",
+    "url": "https://cceditors.ca/2027/01/episode-139-in-conversation-with-jennifer-lame-ace/",
+    "source": "Canadian Cinema Editors",
+    "category": "story",
+    "prov": [],
+    "canada": true,
+    "date": "Jan 1"
    }
   ],
   "reconstructed": false
